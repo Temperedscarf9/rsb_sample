@@ -1,0 +1,1196 @@
+{
+	"objects": [
+		{
+			"objclass": "LevelDefinition",
+			"objdata": {
+				"LevelNumber": 6,
+				"LevelPowerupSet": "LevelPowerupsDisabled",
+				"Loot": "RTID(DefaultLoot@LevelModules)",
+				"Modules": [
+					"RTID(StandardIntro@LevelModules)",
+					"RTID(LevelEscalationModule@CurrentLevel)",
+					"RTID(DefaultSunDropper@LevelModules)",
+					"RTID(SeedBank@CurrentLevel)",
+					"RTID(FrontLawnMowers@LevelModules)",
+					"RTID(NewWaves@CurrentLevel)",
+					"RTID(DefaultZombieWinCondition@LevelModules)",
+					"RTID(ProtectThePlant@CurrentLevel)",
+					"RTID(ZombiesDeadWinCon@LevelModules)"
+				],
+				"HardModeModules": [
+					"RTID(Hard_LevelEscalationModule@CurrentLevel)",
+					"RTID(Hard_ChallengeModule@CurrentLevel)",
+					"RTID(Hard_SeedBank@CurrentLevel)",
+					"RTID(Hard_Gravestones@CurrentLevel)"
+				],
+				"Name": "[LTE_LEVEL_NAME_LUNARZOOYEAR]",
+				"LevelPowerupSet": "LevelPowerupsDisabled",
+				"StageModule": "RTID(LunarStage@LevelModules)",
+				"StartingSun": 1000,
+				"SuppressPlantfoodPurchase": true
+			}
+		},
+		{
+			"aliases": [
+				"SeedBank"
+			],
+			"objclass": "SeedBankProperties",
+			"objdata": {
+				"PlantExcludeList": [
+					"spearmint",
+					"peppermint",
+					"appeasemint",
+					"concealmint",
+					"filamint",
+					"wintermint",
+					"bombardmint",
+					"armamint",
+					"ailmint",
+					"reinforcemint",
+					"containmint",
+					"enchantmint",
+					"enchantmint",
+					"enforcemint",
+					"enlightenmint",
+					"thymewarp",
+					"blover"
+				],
+				"PresetPlantList": [
+					{
+						"Level": -1,
+						"PlantType": "phatbeet"
+					},
+					{
+						"Level": -1,
+						"PlantType": "coldsnapdragon"
+					}
+				],
+				"SelectionMethod": "chooser"
+			}
+		},
+		{
+			"aliases": [
+				"Hard_SeedBank"
+			],
+			"objclass": "SeedBankProperties",
+			"objdata": {
+				"PlantExcludeList": [
+					"spearmint",
+					"peppermint",
+					"appeasemint",
+					"concealmint",
+					"filamint",
+					"wintermint",
+					"bombardmint",
+					"armamint",
+					"ailmint",
+					"reinforcemint",
+					"containmint",
+					"enchantmint",
+					"enchantmint",
+					"enforcemint",
+					"enlightenmint",
+					"thymewarp",
+					"blover"
+				],
+				"PresetPlantList": [
+					{
+						"Level": -1,
+						"PlantType": "phatbeet"
+					}
+				],
+				"SelectionMethod": "chooser"
+			}
+		},
+		{
+			"aliases": [
+				"Hard_ChallengeModule"
+			],
+			"objclass": "StarChallengeModuleProperties",
+			"objdata": {
+				"Challenges": [
+					[
+						"RTID(SaveMowers@LevelModules)"
+					]
+				],
+				"ChallengesAlwaysAvailable": true
+			}
+		},
+		{
+			"aliases": [
+				"LevelEscalationModule"
+			],
+			"objclass": "LevelEscalationModuleProperties",
+			"objdata": {
+				"FlagCount": 3,
+				"PlantfoodToSpawnCount": 0,
+				"PointIncrementPerWave": 50,
+				"StartingPoints": -100,
+				"WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)",
+				"WavesPerFlag": 3,
+				"ZombiePool": [
+					"RTID(lunar@ZombieTypes)",
+					"RTID(lunar_armor1@ZombieTypes)",
+					"RTID(lunar_camel_twohump@ZombieTypes)",
+					"RTID(prospector@ZombieTypes)",
+					"RTID(ra@ZombieTypes)"
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Hard_LevelEscalationModule"
+			],
+			"objclass": "LevelEscalationModuleProperties",
+			"objdata": {
+				"FlagCount": 4,
+				"PlantfoodToSpawnCount": 2,
+				"PointIncrementPerWave": 100,
+				"StartingPoints": 200,
+				"WaveManagerProps": "RTID(Hard_WaveManagerProps@CurrentLevel)",
+				"WavesPerFlag": 3,
+				"ZombiePool": [
+					"RTID(chicken_farmer@ZombieTypes)",
+					"RTID(lunar@ZombieTypes)",
+					"RTID(lunar_armor1@ZombieTypes)",
+					"RTID(lunar_camel_twohump@ZombieTypes)",
+					"RTID(pirate_captain@ZombieTypes)",
+					"RTID(piano@ZombieTypes)",
+					"RTID(roman_gargantuar@ZombieTypes)"
+				]
+			}
+		},
+		{
+			"aliases": [
+				"WaveManagerProps"
+			],
+			"objclass": "WaveManagerProperties",
+			"objdata": {
+				"MaxNextWaveHealthPercentage": 0.8,
+				"MinNextWaveHealthPercentage": 0.7,
+				"Waves": [
+					[
+						"RTID(Wave1@CurrentLevel)"
+					],
+					[
+						"RTID(Wave2@CurrentLevel)",
+						"RTID(Wave2Event@CurrentLevel)"
+					],
+					[
+						"RTID(Wave3@CurrentLevel)"
+					],
+					[
+						"RTID(Wave4@CurrentLevel)",
+						"RTID(Wave4Event@CurrentLevel)"
+					],
+					[
+						"RTID(Wave5@CurrentLevel)"
+					],
+					[
+						"RTID(Wave6@CurrentLevel)",
+						"RTID(Wave6Event@CurrentLevel)"
+					],
+					[
+						"RTID(Wave7@CurrentLevel)"
+					],
+					[
+						"RTID(Wave8@CurrentLevel)",
+						"RTID(Wave8Event@CurrentLevel)"
+					],
+					[
+						"RTID(Wave9@CurrentLevel)",
+						"RTID(Wave9Event@CurrentLevel)"
+					]
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave1"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+					{
+						"Row": "2",
+						"Type": "RTID(lunar@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave2"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(iceage@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave3"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(cowboy@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(iceage@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave4"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(iceage@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(chicken_farmer@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(cowboy@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave5"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(cowboy@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(iceage@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave6"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(iceage@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(cowboy@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(iceage_weaselhoarder@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave7"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(cowboy@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(iceage@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave8"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+					{
+						"Type": "RTID(cowboy@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(chicken_farmer@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(iceage@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave9"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(iceage@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(iceage_gargantuar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(iceage_weaselhoarder@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave2Event"
+			],
+			"objclass": "StormZombieSpawnerProps",
+			"objdata": {
+				"ColumnEnd": 6,
+				"ColumnStart": 5,
+				"GroupSize": 2,
+				"TimeBetweenGroups": 200,
+				"Waves": "",
+				"Type": "sandstorm",
+				"Zombies": [
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave4Event"
+			],
+			"objclass": "StormZombieSpawnerProps",
+			"objdata": {
+				"ColumnEnd": 6,
+				"ColumnStart": 5,
+				"GroupSize": 3,
+				"TimeBetweenGroups": 200,
+				"Waves": "",
+				"Type": "sandstorm",
+				"Zombies": [
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave6Event"
+			],
+			"objclass": "StormZombieSpawnerProps",
+			"objdata": {
+				"ColumnEnd": 6,
+				"ColumnStart": 5,
+				"GroupSize": 3,
+				"TimeBetweenGroups": 200,
+				"Waves": "",
+				"Type": "sandstorm",
+				"Zombies": [
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave8Event"
+			],
+			"objclass": "StormZombieSpawnerProps",
+			"objdata": {
+				"ColumnEnd": 6,
+				"ColumnStart": 5,
+				"GroupSize": 4,
+				"TimeBetweenGroups": 200,
+				"Waves": "",
+				"Type": "sandstorm",
+				"Zombies": [
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave9Event"
+			],
+			"objclass": "StormZombieSpawnerProps",
+			"objdata": {
+				"ColumnEnd": 6,
+				"ColumnStart": 5,
+				"GroupSize": 5,
+				"TimeBetweenGroups": 200,
+				"Waves": "",
+				"Type": "sandstorm",
+				"Zombies": [
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Hard_WaveManagerProps"
+			],
+			"objclass": "WaveManagerProperties",
+			"objdata": {
+				"MaxNextWaveHealthPercentage": 0.8,
+				"MinNextWaveHealthPercentage": 0.7,
+				"Waves": [
+					[
+						"RTID(Hard_Wave1@CurrentLevel)"
+					],
+					[
+						"RTID(Hard_Wave2@CurrentLevel)",
+						"RTID(Hard_Wave2Event@CurrentLevel)"
+					],
+					[
+						"RTID(Hard_Wave3@CurrentLevel)"
+					],
+					[
+						"RTID(Hard_Wave4@CurrentLevel)",
+						"RTID(Hard_Wave4Event@CurrentLevel)"
+					],
+					[
+						"RTID(Hard_Wave5@CurrentLevel)"
+					],
+					[
+						"RTID(Hard_Wave6@CurrentLevel)",
+						"RTID(Hard_Wave6Event@CurrentLevel)"
+					],
+					[
+						"RTID(Hard_Wave7@CurrentLevel)"
+					],
+					[
+						"RTID(Hard_Wave8@CurrentLevel)",
+						"RTID(Hard_Wave8Event@CurrentLevel)"
+					],
+					[
+						"RTID(Hard_Wave9@CurrentLevel)",
+						"RTID(Hard_Wave9Event@CurrentLevel)"
+					],
+					[
+						"RTID(Hard_Wave10@CurrentLevel)"
+					],
+					[
+						"RTID(Hard_Wave11@CurrentLevel)",
+						"RTID(Hard_Wave11Event@CurrentLevel)"
+					],
+					[
+						"RTID(Hard_Wave12@CurrentLevel)",
+						"RTID(Hard_Wave12Event@CurrentLevel)"
+					]
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Hard_Wave1"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+					{
+						"Row": "2",
+						"Type": "RTID(lunar@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Hard_Wave2"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(iceage@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Hard_Wave3"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(cowboy@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(iceage@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Hard_Wave4"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(iceage@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(chicken_farmer@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(cowboy@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Hard_Wave5"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(cowboy@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(iceage@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Hard_Wave6"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(iceage@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(cowboy@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(iceage_weaselhoarder@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Hard_Wave7"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(cowboy@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(iceage@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Hard_Wave8"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+					{
+						"Type": "RTID(cowboy@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(chicken_farmer@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(iceage@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Hard_Wave9"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(iceage@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(iceage_gargantuar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(iceage_weaselhoarder@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Hard_Wave10"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(cowboy@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(iceage@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Hard_Wave11"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+					{
+						"Type": "RTID(cowboy@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(chicken_farmer@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(iceage@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Hard_Wave12"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(iceage@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(iceage_gargantuar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(iceage_weaselhoarder@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Hard_Gravestones"
+			],
+			"objclass": "GravestoneProperties",
+			"objdata": {
+				"ForceSpawnData": [
+					{
+						"GridX": 7,
+						"GridY": 0
+					},
+					{
+						"GridX": 8,
+						"GridY": 0
+					},
+					{
+						"GridX": 7,
+						"GridY": 1
+					},
+					{
+						"GridX": 8,
+						"GridY": 1
+					},
+					{
+						"GridX": 7,
+						"GridY": 2
+					},
+					{
+						"GridX": 8,
+						"GridY": 2
+					},
+					{
+						"GridX": 7,
+						"GridY": 3
+					},
+					{
+						"GridX": 8,
+						"GridY": 3
+					},
+					{
+						"GridX": 7,
+						"GridY": 4
+					},
+					{
+						"GridX": 8,
+						"GridY": 4
+					},
+					{
+						"GridX": 6,
+						"GridY": 1
+					},
+					{
+						"GridX": 6,
+						"GridY": 2
+					},
+					{
+						"GridX": 6,
+						"GridY": 3
+					},
+					{
+						"GridX": 6,
+						"GridY": 4
+					},
+					{
+						"GridX": 6,
+						"GridY": 0
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"NewWaves"
+			],
+			"objclass": "WaveManagerModuleProperties",
+			"objdata": {
+			}
+		},
+		{
+			"aliases": [
+				"Hard_Wave2Event"
+			],
+			"objclass": "StormZombieSpawnerProps",
+			"objdata": {
+				"ColumnEnd": 6,
+				"ColumnStart": 5,
+				"GroupSize": 2,
+				"TimeBetweenGroups": 200,
+				"Waves": "",
+				"Type": "sandstorm",
+				"Zombies": [
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Hard_Wave4Event"
+			],
+			"objclass": "StormZombieSpawnerProps",
+			"objdata": {
+				"ColumnEnd": 6,
+				"ColumnStart": 5,
+				"GroupSize": 3,
+				"TimeBetweenGroups": 200,
+				"Waves": "",
+				"Type": "sandstorm",
+				"Zombies": [
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Hard_Wave6Event"
+			],
+			"objclass": "StormZombieSpawnerProps",
+			"objdata": {
+				"ColumnEnd": 6,
+				"ColumnStart": 5,
+				"GroupSize": 3,
+				"TimeBetweenGroups": 200,
+				"Waves": "",
+				"Type": "sandstorm",
+				"Zombies": [
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Hard_Wave8Event"
+			],
+			"objclass": "StormZombieSpawnerProps",
+			"objdata": {
+				"ColumnEnd": 6,
+				"ColumnStart": 5,
+				"GroupSize": 4,
+				"TimeBetweenGroups": 200,
+				"Waves": "",
+				"Type": "sandstorm",
+				"Zombies": [
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Hard_Wave9Event"
+			],
+			"objclass": "StormZombieSpawnerProps",
+			"objdata": {
+				"ColumnEnd": 6,
+				"ColumnStart": 5,
+				"GroupSize": 5,
+				"TimeBetweenGroups": 200,
+				"Waves": "",
+				"Type": "sandstorm",
+				"Zombies": [
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Hard_Wave11Event"
+			],
+			"objclass": "StormZombieSpawnerProps",
+			"objdata": {
+				"ColumnEnd": 6,
+				"ColumnStart": 5,
+				"GroupSize": 4,
+				"TimeBetweenGroups": 200,
+				"Waves": "",
+				"Type": "sandstorm",
+				"Zombies": [
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Hard_Wave12Event"
+			],
+			"objclass": "StormZombieSpawnerProps",
+			"objdata": {
+				"ColumnEnd": 6,
+				"ColumnStart": 5,
+				"GroupSize": 5,
+				"TimeBetweenGroups": 200,
+				"Waves": "",
+				"Type": "sandstorm",
+				"Zombies": [
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(lunar_superfanimp@ZombieTypes)"
+					}
+				]
+			}
+		}
+	],
+	"version": 1
+}

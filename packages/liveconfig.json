@@ -1,0 +1,95 @@
+{
+	"version": 1,
+	"objects": [
+		{
+			"objclass": "PVZLiveConfig",
+			"objdata": {
+				"LODEventTime": 25201,
+				"#comment1": "Valid values: custom_halloween, custom_holiday [xmas], custom_valentines, custom_thingsandstuff",
+				"SeasonalCostumeLayers": "custom_thingsandstuff",
+				"EASquaredAwaitAdRewardTimeout": 0.5,
+				"EASquaredServerRetriesRemaining": 3,
+				"EASquaredNextServerRetryTime": 2,
+				"#comment": "Valid values: TitleScreen1 - 10 or EmptyString",
+				"LoadingBackdropName": "TitleScreen3",
+				"NimbleAgeGateTimeOut": 10,
+				"DraperAdDisplayTimeout": 5,
+				"ECSCurrencyConvertMulti": 10.0,
+				"OptionsScreenVariant": "sunflowertopper",
+				"#commment - variants available": [
+					"sunflowertopper",
+					"zombosstopper",
+					"holidaysunflowertopper",
+					"zombosstopperanim"
+				],
+				"NimbleIdentityAwards": [
+					{
+						"Award": "gems",
+						"AwardQuantity": 20,
+						"Category": "Nucleus",
+						"Probability": 1
+					}
+				],
+				"FindMoreOffersWeights": {
+					"Coin": 2,
+					"Gem": 2,
+					"MTX": 1
+				},
+				"AdParamsPushMinDiffSeconds": 150,
+				"IFSegment": "IfbundleEligible",
+				"IFPeriod": 2592000,
+				"IFQuickStoreAutoPopupCap": 3,
+				"TestIdSeedKey": "bangersandmash",
+				"EnabledTogglesDev": [
+					"JoustRequestMatchRetry",
+					"JoustStaggeredRolloutInDev",
+					"TieredExplosions",
+					"ThymedEventsComingSoonAutoOpen",
+					"TriggeredLTE",
+					"EnableECS",
+					"IFQuickStoreAutoOpen"
+				],
+				"EnabledTogglesLive": [
+					"AutoForfeitStreak",
+					"Calendar",
+					"DisableLootGems",
+					"DraperLocalNotes",
+					"PreloadIronSourceInterstitialAndroid",
+					"PreloadIronSourceInterstitialApple",
+					"EnableAccountDeletionForAndroid",
+					"EnableAccountDeletionForApple",
+					"EnableFindMoreDialog",
+					"EnableRewardedOffersForAndroid",
+					"EnableRewardedOffersForApple",
+					"ForceDownloadCdn",
+					"HideRankAndRarityFilters",
+					"Joust",
+					"PCPReceiptValidation",
+					"Quests",
+					"RentedPlantStore",
+					"RentPlantsInSeedChooser",
+					"Rift",
+					"ShortenPowerupTutorial",
+					"ShowLTEInterstitials",
+					"ShowWorldMapInterstitials",
+					"StorePurchaseButtonsColored",
+					"ThymedEvents",
+					"ThymedEventsAutoOpen",
+					"ThymedEventsComingSoonAutoOpen",
+					"EnableRentAPlantAdventure",
+					"EnableRentAPlantJoust",
+					"EnableRentAPlantRift",
+					"EnableRentAPlantLTE",
+					"EnableRentAPlantRerollButton",
+					"TriggeredLTE",
+					"DisableProfileDeletion",
+					"EnableECS",
+					"IFQuickStoreAutoOpen"
+				],
+				"ECSEnabledEvents": [
+					"lte_featured"
+				]
+			}
+		}
+	]
+}

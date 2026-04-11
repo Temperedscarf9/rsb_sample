@@ -1,0 +1,523 @@
+{
+	"objects": [
+		{
+			"objclass": "LevelDefinition",
+			"objdata": {
+				"Description": "[PLAYERS_TRIP_TO_RIFT]",
+				"DisablePlantBoosts": false,
+				"LevelPowerupSet": "LevelPowerupsDisabled",
+				"GridItemLevel": 1,
+				"LevelNumber": 100,
+				"Loot": "RTID(NoLoot@LevelModules)",
+				"Modules": [
+					"RTID(FastSunDropper@LevelModules)",
+					"RTID(BeachMowers@LevelModules)",
+					"RTID(SeedBank@CurrentLevel)",
+					"RTID(DefaultZombieWinCondition@LevelModules)",
+					"RTID(NewWaves@CurrentLevel)",
+					"RTID(LastStand@CurrentLevel)",
+					"RTID(LevelDifficultyScaling@CurrentLevel)",
+					"RTID(SeedPacketHalfTimeModule@LevelModules)",
+					"RTID(ZombossBattle@CurrentLevel)",
+					"RTID(WaveDuplicator@CurrentLevel)",
+					"RTID(PerkActivator@CurrentLevel)",
+					"RTID(LilypadPlacement@CurrentLevel)",
+					"RTID(Tide@CurrentLevel)",
+					"RTID(DefaultZombossRiftPointOfLoss@LevelModules)"
+				],
+				"Name": "",
+				"NormalPresentTable": "dark_normal_01",
+				"ShinyPresentTable": "dark_shiny_01",
+				"VictoryModule": "RTID(RiftOutro@LevelModules)",
+				"LossModule": "RTID(RiftOutro@LevelModules)",
+				"StageModule": "RTID(BeachStage@LevelModules)",
+				"LevelMutator": "RTID(LevelMutator@CurrentLevel)",
+				"SuppressAccountUpgrades": true,
+				"SuppressDynamicTutorial": true,
+				"SuppressPlantfoodPurchase": false
+			}
+		},
+		{
+			"aliases": [
+				"Tide"
+			],
+			"objclass": "TideProperties",
+			"objdata": {
+				"StartingWaveLocation": 7.0
+			}
+		},
+		{
+			"aliases": [
+				"PerkActivator"
+			],
+			"objclass": "PerkHandlerModuleProperties",
+			"objdata": {
+			}
+		},
+		{
+			"aliases": [
+				"LevelMutator"
+			],
+			"objclass": "LevelMutatorModuleProperties",
+			"objdata": {
+				"MutatorTables": [
+					"RTID(MutatorPropsRiftZomboss_Rift@LevelMutatorTables)",
+					"RTID(MutatorRiftZombossBattery1@LevelMutatorTables)",
+					"RTID(MutatorGridRiftMold4@LevelMutatorTables)"
+				]
+			}
+		},
+		{
+			"aliases": [
+				"WaveDuplicator"
+			],
+			"objclass": "WaveDuplicatorModuleProperties",
+			"objdata": {
+				"PeriodOfWavesToLoop": 5,
+				"WaveSetsToAppend": 20
+			}
+		},
+		{
+			"aliases": [
+				"LilypadPlacement"
+			],
+			"objclass": "InitialPlantProperties",
+			"objdata": {
+				"InitialPlantPlacements": [
+					{
+						"GridX": 2,
+						"GridY": 0,
+						"TypeName": "lilypad"
+					},
+					{
+						"GridX": 2,
+						"GridY": 2,
+						"TypeName": "lilypad"
+					},
+					{
+						"GridX": 2,
+						"GridY": 4,
+						"TypeName": "lilypad"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"ZombossBattle"
+			],
+			"objclass": "ZombossRiftBattleModuleProperties",
+			"objdata": {
+				"ReservedColumnCount": 2,
+				"ZombossDeathColumn": 5,
+				"ZombossDeathRow": 3,
+				"ZombossMechType": "zombossmech_beach_rift",
+				"ZombossSpawnGridPosition": {
+					"mX": 6,
+					"mY": 3
+				}
+			}
+		},
+		{
+			"aliases": [
+				"SeedBank"
+			],
+			"objclass": "SeedBankProperties",
+			"objdata": {
+				"PlantExcludeList": [
+				],
+				"PresetPlantList": [
+					{
+						"PlantType": "lilypad",
+						"Level": -1
+					}
+				],
+				"SelectionMethod": "chooser"
+			}
+		},
+		{
+			"aliases": [
+				"LastStand"
+			],
+			"objclass": "LastStandMinigameProperties",
+			"objdata": {
+				"StartingPlantfood": 0,
+				"StartingSun": 2400,
+				"PreSeedchooserFlow": "rift"
+			}
+		},
+		{
+			"aliases": [
+				"LevelDifficultyScaling"
+			],
+			"objclass": "LevelDifficultyScalingModuleProperties",
+			"objdata": {
+				"DifficultyRulesType": "RiftDifficulty",
+				"ZombieLevelSwaps": [
+					{
+						"Level": 0,
+						"Swaps": [
+							{
+								"From": "RTID(beach_snorkel@ZombieTypes)",
+								"To": [
+									"RTID(beach_snorkel@ZombieTypes)",
+									"RTID(iceage_imp@ZombieTypes)"
+								]
+							},
+							{
+								"From": "RTID(iceage_troglobite_1block@ZombieTypes)",
+								"To": [
+									"RTID(iceage_troglobite_1block@ZombieTypes)",
+									"RTID(beach_surfer@ZombieTypes)"
+								]
+							}
+						]
+					},
+					{
+						"Level": 4,
+						"Swaps": [
+							{
+								"From": "RTID(beach_snorkel@ZombieTypes)",
+								"To": [
+									"RTID(beach_snorkel@ZombieTypes)",
+									"RTID(iceage_imp@ZombieTypes)",
+									"RTID(iceage_armor1@ZombieTypes)"
+								]
+							},
+							{
+								"From": "RTID(iceage_troglobite_1block@ZombieTypes)",
+								"To": [
+									"RTID(iceage_troglobite_1block@ZombieTypes)",
+									"RTID(beach_surfer@ZombieTypes)",
+									"RTID(iceage_imp@ZombieTypes)"
+								]
+							},
+							{
+								"From": "RTID(beach_gargantuar@ZombieTypes)",
+								"To": [
+									"RTID(roman_gargantuar@ZombieTypes)"
+								]
+							}
+						]
+					},
+					{
+						"Level": 7,
+						"Swaps": [
+							{
+								"From": "RTID(beach_snorkel@ZombieTypes)",
+								"To": [
+									"RTID(ra@ZombieTypes)",
+									"RTID(iceage_imp@ZombieTypes)",
+									"RTID(beach_surfer@ZombieTypes)"
+								]
+							},
+							{
+								"From": "RTID(iceage_troglobite_1block@ZombieTypes)",
+								"To": [
+									"RTID(iceage_troglobite_2block@ZombieTypes)",
+									"RTID(iceage_imp@ZombieTypes)"
+								]
+							},
+							{
+								"From": "RTID(future_protector@ZombieTypes)",
+								"To": [
+									"RTID(iceage_imp@ZombieTypes)",
+									"RTID(iceage_troglobite_1block@ZombieTypes)",
+									"RTID(beach_octopus@ZombieTypes)"
+								]
+							},
+							{
+								"From": "RTID(beach_gargantuar@ZombieTypes)",
+								"To": [
+									"RTID(roman_gargantuar@ZombieTypes)"
+								]
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"NewWaves"
+			],
+			"objclass": "WaveManagerModuleProperties",
+			"objdata": {
+				"DynamicZombies": [
+					{
+					},
+					{
+					},
+					{
+					},
+					{
+						"MaxPoints": 4000,
+						"PointIncrementPerWave": 100,
+						"StartingPoints": 100,
+						"StartingWave": 0,
+						"ZombiePool": [
+							"RTID(iceage_armor1@ZombieTypes)"
+						]
+					},
+					{
+					},
+					{
+					},
+					{
+					}
+				],
+				"WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+			}
+		},
+		{
+			"aliases": [
+				"WaveManagerProps"
+			],
+			"objclass": "WaveManagerProperties",
+			"objdata": {
+				"FlagWaveInterval": 100,
+				"WaveCount": 100,
+				"WaveSpendingPointIncrement": 100,
+				"WaveSpendingPoints": 100,
+				"Waves": [
+					[
+						"RTID(Wave1@CurrentLevel)"
+					],
+					[
+						"RTID(Wave2@CurrentLevel)",
+						"RTID(Wave2SunDropperEvent0@CurrentLevel)"
+					],
+					[
+						"RTID(Wave3@CurrentLevel)"
+					],
+					[
+						"RTID(Wave4@CurrentLevel)",
+						"RTID(Wave4SunDropperEvent0@CurrentLevel)"
+					],
+					[
+						"RTID(Wave5@CurrentLevel)"
+					],
+					[
+						"RTID(Wave6@CurrentLevel)",
+						"RTID(Wave6SunDropperEvent0@CurrentLevel)"
+					],
+					[
+						"RTID(Wave7@CurrentLevel)",
+						"RTID(Wave7RaidingPartyEvent0@CurrentLevel)"
+					],
+					[
+						"RTID(Wave8@CurrentLevel)",
+						"RTID(Wave8SunDropperEvent0@CurrentLevel)"
+					],
+					[
+						"RTID(Wave9@CurrentLevel)"
+					],
+					[
+						"RTID(Wave10@CurrentLevel)",
+						"RTID(Wave10SunDropperEvent0@CurrentLevel)"
+					]
+				],
+				"WavesAlwaysRandomized": true
+			}
+		},
+		{
+			"aliases": [
+				"Wave1"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(beach_snorkel@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave2"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(iceage_troglobite_1block@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave3"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(beach_snorkel@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(iceage_troglobite_1block@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave4"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(beach_snorkel@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(iceage_troglobite_1block@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave5"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(beach_snorkel@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave6"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Row": "2",
+						"Type": "RTID(future_protector@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave7"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+			}
+		},
+		{
+			"aliases": [
+				"Wave8"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Row": "2",
+						"Type": "RTID(iceage_troglobite_1block@ZombieTypes)"
+					},
+					{
+						"Row": "4",
+						"Type": "RTID(iceage_troglobite_1block@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave9"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Row": "1",
+						"Type": "RTID(beach_snorkel@ZombieTypes)"
+					},
+					{
+						"Row": "4",
+						"Type": "RTID(beach_snorkel@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave10"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(beach_gargantuar@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave2SunDropperEvent0"
+			],
+			"objclass": "SunDropperWaveActionProps",
+			"objdata": {
+				"SunAmountToDrop": 150
+			}
+		},
+		{
+			"aliases": [
+				"Wave4SunDropperEvent0"
+			],
+			"objclass": "SunDropperWaveActionProps",
+			"objdata": {
+				"SunAmountToDrop": 150
+			}
+		},
+		{
+			"aliases": [
+				"Wave6SunDropperEvent0"
+			],
+			"objclass": "SunDropperWaveActionProps",
+			"objdata": {
+				"SunAmountToDrop": 150
+			}
+		},
+		{
+			"aliases": [
+				"Wave8SunDropperEvent0"
+			],
+			"objclass": "SunDropperWaveActionProps",
+			"objdata": {
+				"SunAmountToDrop": 150
+			}
+		},
+		{
+			"aliases": [
+				"Wave10SunDropperEvent0"
+			],
+			"objclass": "SunDropperWaveActionProps",
+			"objdata": {
+				"SunAmountToDrop": 150
+			}
+		},
+		{
+			"aliases": [
+				"Wave7RaidingPartyEvent0"
+			],
+			"objclass": "RaidingPartyZombieSpawnerProps",
+			"objdata": {
+				"GroupSize": "1",
+				"SwashbucklerCount": 10,
+				"TimeBetweenGroups": 1
+			}
+		}
+	],
+	"version": 1
+}

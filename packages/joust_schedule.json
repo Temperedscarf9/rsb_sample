@@ -1,0 +1,4350 @@
+{
+	"objects": [
+		{
+			"aliases": [
+				"JoustSchedule"
+			],
+			"objclass": "JoustSchedule",
+			"objdata": {
+				"TournamentDefinitions": [
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_wintermint",
+							"wood_win_streak_wintermint",
+							"brick_win_streak_wintermint",
+							"iron_win_streak_wintermint",
+							"silver_win_streak_wintermint",
+							"gold_win_streak_wintermint",
+							"jade_win_streak_wintermint",
+							"crystal_win_streak_wintermint"
+						],
+						"SeasonID": 1735578000,
+						"StartDate": 1737392400,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1a",
+							"wood_rewards_1a",
+							"brick_rewards_1a",
+							"iron_rewards_1a",
+							"silver_rewards_1a",
+							"gold_rewards_1a",
+							"jade_rewards_1a",
+							"crystal_rewards_1a"
+						],
+						"FeaturedPlant": "frostbonnet",
+						"LevelTag": "aoe",
+						"MinLevelIndexForTag": 0,
+						"MaxLevelIndexForTag": 5,
+						"FamilyResistances": [
+							{
+								"FamilyType": "wintermint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "armamint",
+								"DamageResistance": 0.5,
+								"ConditionResistance": 0.5
+							},
+							{
+								"FamilyType": "appeasemint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_enchantmint_seasons",
+							"wood_win_streak_enchantmint_seasons",
+							"brick_win_streak_enchantmint_seasons",
+							"iron_win_streak_enchantmint_seasons",
+							"silver_win_streak_enchantmint_seasons",
+							"gold_win_streak_enchantmint_seasons",
+							"jade_win_streak_enchantmint_seasons",
+							"crystal_win_streak_enchantmint_seasons"
+						],
+						"SeasonID": 1737997200,
+						"StartDate": 1737997200,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1",
+							"wood_rewards_1",
+							"brick_rewards_1",
+							"iron_rewards_1",
+							"silver_rewards_1",
+							"gold_rewards_1",
+							"jade_rewards_1",
+							"crystal_rewards_1"
+						],
+						"FeaturedPlant": "znakelily",
+						"LevelTag": "transform",
+						"MinLevelIndexForTag": 0,
+						"MaxLevelIndexForTag": 5,
+						"FamilyResistances": [
+							{
+								"FamilyType": "enchantmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "armamint",
+								"DamageResistance": 0.5,
+								"ConditionResistance": 0.5
+							},
+							{
+								"FamilyType": "appeasemint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_enchantmint",
+							"wood_win_streak_enchantmint",
+							"brick_win_streak_enchantmint",
+							"iron_win_streak_enchantmint",
+							"silver_win_streak_enchantmint",
+							"gold_win_streak_enchantmint",
+							"jade_win_streak_enchantmint",
+							"crystal_win_streak_enchantmint"
+						],
+						"SeasonID": 1737997200,
+						"StartDate": 1738602000,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1a",
+							"wood_rewards_1a",
+							"brick_rewards_1a",
+							"iron_rewards_1a",
+							"silver_rewards_1a",
+							"gold_rewards_1a",
+							"jade_rewards_1a",
+							"crystal_rewards_1a"
+						],
+						"FeaturedPlant": "maybee",
+						"LevelTag": "shooter",
+						"MinLevelIndexForTag": 0,
+						"MaxLevelIndexForTag": 5,
+						"FamilyResistances": [
+							{
+								"FamilyType": "enchantmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "appeasemint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "reinforcemint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_enchantmint_boost",
+							"wood_win_streak_enchantmint_boost",
+							"brick_win_streak_enchantmint_boost",
+							"iron_win_streak_enchantmint_boost",
+							"silver_win_streak_enchantmint_boost",
+							"gold_win_streak_enchantmint_boost",
+							"jade_win_streak_enchantmint_boost",
+							"crystal_win_streak_enchantmint_boost"
+						],
+						"SeasonID": 1737997200,
+						"StartDate": 1738861200,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1b",
+							"wood_rewards_1b",
+							"brick_rewards_1b",
+							"iron_rewards_1b",
+							"silver_rewards_1b",
+							"gold_rewards_1b",
+							"jade_rewards_1b",
+							"crystal_rewards_1b"
+						],
+						"FeaturedPlant": "maybee",
+						"LevelTag": "shooter_boost",
+						"MinLevelIndexForTag": 0,
+						"MaxLevelIndexForTag": 5,
+						"FamilyResistances": [
+							{
+								"FamilyType": "enchantmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "appeasemint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "reinforcemint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_enchantmint",
+							"wood_win_streak_enchantmint",
+							"brick_win_streak_enchantmint",
+							"iron_win_streak_enchantmint",
+							"silver_win_streak_enchantmint",
+							"gold_win_streak_enchantmint",
+							"jade_win_streak_enchantmint",
+							"crystal_win_streak_enchantmint"
+						],
+						"SeasonID": 1737997200,
+						"StartDate": 1739206800,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1a",
+							"wood_rewards_1a",
+							"brick_rewards_1a",
+							"iron_rewards_1a",
+							"silver_rewards_1a",
+							"gold_rewards_1a",
+							"jade_rewards_1a",
+							"crystal_rewards_1a"
+						],
+						"FeaturedPlant": "zoybeanpod",
+						"LevelTag": "aoe",
+						"MinLevelIndexForTag": 0,
+						"MaxLevelIndexForTag": 5,
+						"FamilyResistances": [
+							{
+								"FamilyType": "enchantmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "bombardmint",
+								"DamageResistance": 0.5,
+								"ConditionResistance": 0.5
+							},
+							{
+								"FamilyType": "containmint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_enchantmint_boost",
+							"wood_win_streak_enchantmint_boost",
+							"brick_win_streak_enchantmint_boost",
+							"iron_win_streak_enchantmint_boost",
+							"silver_win_streak_enchantmint_boost",
+							"gold_win_streak_enchantmint_boost",
+							"jade_win_streak_enchantmint_boost",
+							"crystal_win_streak_enchantmint_boost"
+						],
+						"SeasonID": 1737997200,
+						"StartDate": 1739466000,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1b",
+							"wood_rewards_1b",
+							"brick_rewards_1b",
+							"iron_rewards_1b",
+							"silver_rewards_1b",
+							"gold_rewards_1b",
+							"jade_rewards_1b",
+							"crystal_rewards_1b"
+						],
+						"FeaturedPlant": "zoybeanpod",
+						"LevelTag": "aoe_boost",
+						"MinLevelIndexForTag": 0,
+						"MaxLevelIndexForTag": 5,
+						"FamilyResistances": [
+							{
+								"FamilyType": "enchantmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "bombardmint",
+								"DamageResistance": 0.5,
+								"ConditionResistance": 0.5
+							},
+							{
+								"FamilyType": "containmint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_seasons_double_enchantmint",
+							"wood_win_streak_seasons_double_enchantmint",
+							"brick_win_streak_seasons_double_enchantmint",
+							"iron_win_streak_seasons_double_enchantmint",
+							"silver_win_streak_seasons_double_enchantmint",
+							"gold_win_streak_seasons_double_enchantmint",
+							"jade_win_streak_seasons_double_enchantmint",
+							"crystal_win_streak_seasons_double_enchantmint"
+						],
+						"SeasonID": 1737997200,
+						"StartDate": 1739811600,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1",
+							"wood_rewards_1",
+							"brick_rewards_1",
+							"iron_rewards_1",
+							"silver_rewards_1",
+							"gold_rewards_1",
+							"jade_rewards_1",
+							"crystal_rewards_1"
+						],
+						"FeaturedPlant": "znakelily",
+						"LevelTag": "transform_boss",
+						"MinLevelIndexForTag": 0,
+						"MaxLevelIndexForTag": 0,
+						"FamilyResistances": [
+							{
+								"FamilyType": "enchantmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "armamint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "filamint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_spearmint_seasons",
+							"wood_win_streak_spearmint_seasons",
+							"brick_win_streak_spearmint_seasons",
+							"iron_win_streak_spearmint_seasons",
+							"silver_win_streak_spearmint_seasons",
+							"gold_win_streak_spearmint_seasons",
+							"jade_win_streak_spearmint_seasons",
+							"crystal_win_streak_spearmint_seasons"
+						],
+						"SeasonID": 1740416400,
+						"StartDate": 1740416400,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1",
+							"wood_rewards_1",
+							"brick_rewards_1",
+							"iron_rewards_1",
+							"silver_rewards_1",
+							"gold_rewards_1",
+							"jade_rewards_1",
+							"crystal_rewards_1"
+						],
+						"FeaturedPlant": "sweetheartsnare",
+						"LevelTag": "trap_1",
+						"MinLevelIndexForTag": 0,
+						"MaxLevelIndexForTag": 0,
+						"FamilyResistances": [
+							{
+								"FamilyType": "spearmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "armamint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "containmint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_spearmint",
+							"wood_win_streak_spearmint",
+							"brick_win_streak_spearmint",
+							"iron_win_streak_spearmint",
+							"silver_win_streak_spearmint",
+							"gold_win_streak_spearmint",
+							"jade_win_streak_spearmint",
+							"crystal_win_streak_spearmint"
+						],
+						"SeasonID": 1740416400,
+						"StartDate": 1741021200,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1a",
+							"wood_rewards_1a",
+							"brick_rewards_1a",
+							"iron_rewards_1a",
+							"silver_rewards_1a",
+							"gold_rewards_1a",
+							"jade_rewards_1a",
+							"crystal_rewards_1a"
+						],
+						"FeaturedPlant": "heathseeker",
+						"LevelTag": "aoe",
+						"MinLevelIndexForTag": 0,
+						"MaxLevelIndexForTag": 0,
+						"FamilyResistances": [
+							{
+								"FamilyType": "spearmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "filamint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "bombardmint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_spearmint_boost",
+							"wood_win_streak_spearmint_boost",
+							"brick_win_streak_spearmint_boost",
+							"iron_win_streak_spearmint_boost",
+							"silver_win_streak_spearmint_boost",
+							"gold_win_streak_spearmint_boost",
+							"jade_win_streak_spearmint_boost",
+							"crystal_win_streak_spearmint_boost"
+						],
+						"SeasonID": 1740416400,
+						"StartDate": 1741280400,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1b",
+							"wood_rewards_1b",
+							"brick_rewards_1b",
+							"iron_rewards_1b",
+							"silver_rewards_1b",
+							"gold_rewards_1b",
+							"jade_rewards_1b",
+							"crystal_rewards_1b"
+						],
+						"FeaturedPlant": "heathseeker",
+						"LevelTag": "aoe_boost",
+						"MinLevelIndexForTag": 0,
+						"MaxLevelIndexForTag": 0,
+						"FamilyResistances": [
+							{
+								"FamilyType": "spearmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "filamint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "bombardmint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_spearmint",
+							"wood_win_streak_spearmint",
+							"brick_win_streak_spearmint",
+							"iron_win_streak_spearmint",
+							"silver_win_streak_spearmint",
+							"gold_win_streak_spearmint",
+							"jade_win_streak_spearmint",
+							"crystal_win_streak_spearmint"
+						],
+						"SeasonID": 1740416400,
+						"StartDate": 1741626000,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1a",
+							"wood_rewards_1a",
+							"brick_rewards_1a",
+							"iron_rewards_1a",
+							"silver_rewards_1a",
+							"gold_rewards_1a",
+							"jade_rewards_1a",
+							"crystal_rewards_1a"
+						],
+						"FeaturedPlant": "bramblebush",
+						"LevelTag": "trap_0",
+						"MinLevelIndexForTag": 0,
+						"MaxLevelIndexForTag": 0,
+						"FamilyResistances": [
+							{
+								"FamilyType": "spearmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "enforcemint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "reinforcemint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_spearmint_boost",
+							"wood_win_streak_spearmint_boost",
+							"brick_win_streak_spearmint_boost",
+							"iron_win_streak_spearmint_boost",
+							"silver_win_streak_spearmint_boost",
+							"gold_win_streak_spearmint_boost",
+							"jade_win_streak_spearmint_boost",
+							"crystal_win_streak_spearmint_boost"
+						],
+						"SeasonID": 1740416400,
+						"StartDate": 1741885200,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1b",
+							"wood_rewards_1b",
+							"brick_rewards_1b",
+							"iron_rewards_1b",
+							"silver_rewards_1b",
+							"gold_rewards_1b",
+							"jade_rewards_1b",
+							"crystal_rewards_1b"
+						],
+						"FeaturedPlant": "bramblebush",
+						"LevelTag": "trap_0_boost",
+						"MinLevelIndexForTag": 0,
+						"MaxLevelIndexForTag": 0,
+						"FamilyResistances": [
+							{
+								"FamilyType": "spearmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "enforcemint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "reinforcemint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_seasons_double_spearmint",
+							"wood_win_streak_seasons_double_spearmint",
+							"brick_win_streak_seasons_double_spearmint",
+							"iron_win_streak_seasons_double_spearmint",
+							"silver_win_streak_seasons_double_spearmint",
+							"gold_win_streak_seasons_double_spearmint",
+							"jade_win_streak_seasons_double_spearmint",
+							"crystal_win_streak_seasons_double_spearmint"
+						],
+						"SeasonID": 1740416400,
+						"StartDate": 1742230800,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1",
+							"wood_rewards_1",
+							"brick_rewards_1",
+							"iron_rewards_1",
+							"silver_rewards_1",
+							"gold_rewards_1",
+							"jade_rewards_1",
+							"crystal_rewards_1"
+						],
+						"FeaturedPlant": "sweetheartsnare",
+						"LevelTag": "trap_boss",
+						"MinLevelIndexForTag": 0,
+						"MaxLevelIndexForTag": 0,
+						"FamilyResistances": [
+							{
+								"FamilyType": "spearmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "enforcemint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "reinforcemint",
+								"DamageResistance": 0.5,
+								"ConditionResistance": 0.5
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_enforcemint_seasons",
+							"wood_win_streak_enforcemint_seasons",
+							"brick_win_streak_enforcemint_seasons",
+							"iron_win_streak_enforcemint_seasons",
+							"silver_win_streak_enforcemint_seasons",
+							"gold_win_streak_enforcemint_seasons",
+							"jade_win_streak_enforcemint_seasons",
+							"crystal_win_streak_enforcemint_seasons"
+						],
+						"SeasonID": 1742835600,
+						"StartDate": 1742835600,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1",
+							"wood_rewards_1",
+							"brick_rewards_1",
+							"iron_rewards_1",
+							"silver_rewards_1",
+							"gold_rewards_1",
+							"jade_rewards_1",
+							"crystal_rewards_1"
+						],
+						"FeaturedPlant": "hammeruit",
+						"LevelTag": "melee_0",
+						"MinLevelIndexForTag": 0,
+						"MaxLevelIndexForTag": 0,
+						"FamilyResistances": [
+							{
+								"FamilyType": "enforcemint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "filamint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "reinforcemint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_enforcemint",
+							"wood_win_streak_enforcemint",
+							"brick_win_streak_enforcemint",
+							"iron_win_streak_enforcemint",
+							"silver_win_streak_enforcemint",
+							"gold_win_streak_enforcemint",
+							"jade_win_streak_enforcemint",
+							"crystal_win_streak_enforcemint"
+						],
+						"SeasonID": 1742835600,
+						"StartDate": 1743440400,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1a",
+							"wood_rewards_1a",
+							"brick_rewards_1a",
+							"iron_rewards_1a",
+							"silver_rewards_1a",
+							"gold_rewards_1a",
+							"jade_rewards_1a",
+							"crystal_rewards_1a"
+						],
+						"FeaturedPlant": "headbutter",
+						"LevelTag": "melee_1",
+						"MinLevelIndexForTag": 0,
+						"MaxLevelIndexForTag": 0,
+						"FamilyResistances": [
+							{
+								"FamilyType": "enforcemint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "containmint",
+								"DamageResistance": 0.5,
+								"ConditionResistance": 0.5
+							},
+							{
+								"FamilyType": "wintermint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_enforcemint_boost",
+							"wood_win_streak_enforcemint_boost",
+							"brick_win_streak_enforcemint_boost",
+							"iron_win_streak_enforcemint_boost",
+							"silver_win_streak_enforcemint_boost",
+							"gold_win_streak_enforcemint_boost",
+							"jade_win_streak_enforcemint_boost",
+							"crystal_win_streak_enforcemint_boost"
+						],
+						"SeasonID": 1742835600,
+						"StartDate": 1743699600,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1b",
+							"wood_rewards_1b",
+							"brick_rewards_1b",
+							"iron_rewards_1b",
+							"silver_rewards_1b",
+							"gold_rewards_1b",
+							"jade_rewards_1b",
+							"crystal_rewards_1b"
+						],
+						"FeaturedPlant": "headbutter",
+						"LevelTag": "melee_1_boost",
+						"MinLevelIndexForTag": 0,
+						"MaxLevelIndexForTag": 0,
+						"FamilyResistances": [
+							{
+								"FamilyType": "enforcemint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "containmint",
+								"DamageResistance": 0.5,
+								"ConditionResistance": 0.5
+							},
+							{
+								"FamilyType": "wintermint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_enforcemint",
+							"wood_win_streak_enforcemint",
+							"brick_win_streak_enforcemint",
+							"iron_win_streak_enforcemint",
+							"silver_win_streak_enforcemint",
+							"gold_win_streak_enforcemint",
+							"jade_win_streak_enforcemint",
+							"crystal_win_streak_enforcemint"
+						],
+						"SeasonID": 1742835600,
+						"StartDate": 1744045200,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1a",
+							"wood_rewards_1a",
+							"brick_rewards_1a",
+							"iron_rewards_1a",
+							"silver_rewards_1a",
+							"gold_rewards_1a",
+							"jade_rewards_1a",
+							"crystal_rewards_1a"
+						],
+						"FeaturedPlant": "snappea",
+						"LevelTag": "melee_2",
+						"MinLevelIndexForTag": 0,
+						"MaxLevelIndexForTag": 0,
+						"FamilyResistances": [
+							{
+								"FamilyType": "enforcemint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "appeasemint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "enchantmint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_enforcemint_boost",
+							"wood_win_streak_enforcemint_boost",
+							"brick_win_streak_enforcemint_boost",
+							"iron_win_streak_enforcemint_boost",
+							"silver_win_streak_enforcemint_boost",
+							"gold_win_streak_enforcemint_boost",
+							"jade_win_streak_enforcemint_boost",
+							"crystal_win_streak_enforcemint_boost"
+						],
+						"SeasonID": 1742835600,
+						"StartDate": 1744304400,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1b",
+							"wood_rewards_1b",
+							"brick_rewards_1b",
+							"iron_rewards_1b",
+							"silver_rewards_1b",
+							"gold_rewards_1b",
+							"jade_rewards_1b",
+							"crystal_rewards_1b"
+						],
+						"FeaturedPlant": "snappea",
+						"LevelTag": "melee_2_boost",
+						"MinLevelIndexForTag": 0,
+						"MaxLevelIndexForTag": 0,
+						"FamilyResistances": [
+							{
+								"FamilyType": "enforcemint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "appeasemint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "enchantmint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_seasons_double_enforcemint",
+							"wood_win_streak_seasons_double_enforcemint",
+							"brick_win_streak_seasons_double_enforcemint",
+							"iron_win_streak_seasons_double_enforcemint",
+							"silver_win_streak_seasons_double_enforcemint",
+							"gold_win_streak_seasons_double_enforcemint",
+							"jade_win_streak_seasons_double_enforcemint",
+							"crystal_win_streak_seasons_double_enforcemint"
+						],
+						"SeasonID": 1742835600,
+						"StartDate": 1744650000,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1",
+							"wood_rewards_1",
+							"brick_rewards_1",
+							"iron_rewards_1",
+							"silver_rewards_1",
+							"gold_rewards_1",
+							"jade_rewards_1",
+							"crystal_rewards_1"
+						],
+						"FeaturedPlant": "hammeruit",
+						"LevelTag": "melee_boss",
+						"MinLevelIndexForTag": 0,
+						"MaxLevelIndexForTag": 0,
+						"FamilyResistances": [
+							{
+								"FamilyType": "enforcemint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "peppermint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "containmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_spearmint_seasons",
+							"wood_win_streak_spearmint_seasons",
+							"brick_win_streak_spearmint_seasons",
+							"iron_win_streak_spearmint_seasons",
+							"silver_win_streak_spearmint_seasons",
+							"gold_win_streak_spearmint_seasons",
+							"jade_win_streak_spearmint_seasons",
+							"crystal_win_streak_spearmint_seasons"
+						],
+						"SeasonID": 1745254800,
+						"StartDate": 1745254800,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1",
+							"wood_rewards_1",
+							"brick_rewards_1",
+							"iron_rewards_1",
+							"silver_rewards_1",
+							"gold_rewards_1",
+							"jade_rewards_1",
+							"crystal_rewards_1"
+						],
+						"FeaturedPlant": "dartichoke",
+						"LevelTag": "piercing",
+						"MinLevelIndexForTag": 0,
+						"MaxLevelIndexForTag": 0,
+						"FamilyResistances": [
+							{
+								"FamilyType": "spearmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "ailmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "peppermint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_reinforcemint",
+							"wood_win_streak_reinforcemint",
+							"brick_win_streak_reinforcemint",
+							"iron_win_streak_reinforcemint",
+							"silver_win_streak_reinforcemint",
+							"gold_win_streak_reinforcemint",
+							"jade_win_streak_reinforcemint",
+							"crystal_win_streak_reinforcemint"
+						],
+						"SeasonID": 1745254800,
+						"StartDate": 1745859600,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1a",
+							"wood_rewards_1a",
+							"brick_rewards_1a",
+							"iron_rewards_1a",
+							"silver_rewards_1a",
+							"gold_rewards_1a",
+							"jade_rewards_1a",
+							"crystal_rewards_1a"
+						],
+						"FeaturedPlant": "aloe",
+						"LevelTag": "wall",
+						"MinLevelIndexForTag": 0,
+						"MaxLevelIndexForTag": 0,
+						"FamilyResistances": [
+							{
+								"FamilyType": "reinforcemint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "containmint",
+								"DamageResistance": 0.5,
+								"ConditionResistance": 0.5
+							},
+							{
+								"FamilyType": "wintermint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_reinforcemint_boost",
+							"wood_win_streak_reinforcemint_boost",
+							"brick_win_streak_reinforcemint_boost",
+							"iron_win_streak_reinforcemint_boost",
+							"silver_win_streak_reinforcemint_boost",
+							"gold_win_streak_reinforcemint_boost",
+							"jade_win_streak_reinforcemint_boost",
+							"crystal_win_streak_reinforcemint_boost"
+						],
+						"SeasonID": 1745254800,
+						"StartDate": 1746118800,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1b",
+							"wood_rewards_1b",
+							"brick_rewards_1b",
+							"iron_rewards_1b",
+							"silver_rewards_1b",
+							"gold_rewards_1b",
+							"jade_rewards_1b",
+							"crystal_rewards_1b"
+						],
+						"FeaturedPlant": "aloe",
+						"LevelTag": "wall_boost",
+						"MinLevelIndexForTag": 0,
+						"MaxLevelIndexForTag": 0,
+						"FamilyResistances": [
+							{
+								"FamilyType": "reinforcemint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "containmint",
+								"DamageResistance": 0.5,
+								"ConditionResistance": 0.5
+							},
+							{
+								"FamilyType": "wintermint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_spearmint",
+							"wood_win_streak_spearmint",
+							"brick_win_streak_spearmint",
+							"iron_win_streak_spearmint",
+							"silver_win_streak_spearmint",
+							"gold_win_streak_spearmint",
+							"jade_win_streak_spearmint",
+							"crystal_win_streak_spearmint"
+						],
+						"SeasonID": 1745254800,
+						"StartDate": 1746464400,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1a",
+							"wood_rewards_1a",
+							"brick_rewards_1a",
+							"iron_rewards_1a",
+							"silver_rewards_1a",
+							"gold_rewards_1a",
+							"jade_rewards_1a",
+							"crystal_rewards_1a"
+						],
+						"FeaturedPlant": "bamboospartan",
+						"LevelTag": "melee",
+						"MinLevelIndexForTag": 3,
+						"MaxLevelIndexForTag": 3,
+						"FamilyResistances": [
+							{
+								"FamilyType": "spearmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "peppermint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "appeasemint",
+								"DamageResistance": 0.5,
+								"ConditionResistance": 0.5
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_spearmint_boost",
+							"wood_win_streak_spearmint_boost",
+							"brick_win_streak_spearmint_boost",
+							"iron_win_streak_spearmint_boost",
+							"silver_win_streak_spearmint_boost",
+							"gold_win_streak_spearmint_boost",
+							"jade_win_streak_spearmint_boost",
+							"crystal_win_streak_spearmint_boost"
+						],
+						"SeasonID": 1745254800,
+						"StartDate": 1746723600,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1b",
+							"wood_rewards_1b",
+							"brick_rewards_1b",
+							"iron_rewards_1b",
+							"silver_rewards_1b",
+							"gold_rewards_1b",
+							"jade_rewards_1b",
+							"crystal_rewards_1b"
+						],
+						"FeaturedPlant": "bamboospartan",
+						"LevelTag": "melee_boost",
+						"MinLevelIndexForTag": 3,
+						"MaxLevelIndexForTag": 3,
+						"FamilyResistances": [
+							{
+								"FamilyType": "spearmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "peppermint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "appeasemint",
+								"DamageResistance": 0.5,
+								"ConditionResistance": 0.5
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_seasons_double_reinforcemint",
+							"wood_win_streak_seasons_double_reinforcemint",
+							"brick_win_streak_seasons_double_reinforcemint",
+							"iron_win_streak_seasons_double_reinforcemint",
+							"silver_win_streak_seasons_double_reinforcemint",
+							"gold_win_streak_seasons_double_reinforcemint",
+							"jade_win_streak_seasons_double_reinforcemint",
+							"crystal_win_streak_seasons_double_reinforcemint"
+						],
+						"SeasonID": 1745254800,
+						"StartDate": 1747069200,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1",
+							"wood_rewards_1",
+							"brick_rewards_1",
+							"iron_rewards_1",
+							"silver_rewards_1",
+							"gold_rewards_1",
+							"jade_rewards_1",
+							"crystal_rewards_1"
+						],
+						"FeaturedPlant": "beansprout",
+						"LevelTag": "wall_boss",
+						"MinLevelIndexForTag": 0,
+						"MaxLevelIndexForTag": 0,
+						"FamilyResistances": [
+							{
+								"FamilyType": "reinforcemint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "enlightenmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "containmint",
+								"DamageResistance": 0.5,
+								"ConditionResistance": 0.5
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_armamint_seasons",
+							"wood_win_streak_armamint_seasons",
+							"brick_win_streak_armamint_seasons",
+							"iron_win_streak_armamint_seasons",
+							"silver_win_streak_armamint_seasons",
+							"gold_win_streak_armamint_seasons",
+							"jade_win_streak_armamint_seasons",
+							"crystal_win_streak_armamint_seasons"
+						],
+						"SeasonID": 1747674000,
+						"StartDate": 1747674000,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1",
+							"wood_rewards_1",
+							"brick_rewards_1",
+							"iron_rewards_1",
+							"silver_rewards_1",
+							"gold_rewards_1",
+							"jade_rewards_1",
+							"crystal_rewards_1"
+						],
+						"FeaturedPlant": "cornfetti",
+						"LevelTag": "shooter",
+						"MinLevelIndexForTag": 0,
+						"MaxLevelIndexForTag": 0,
+						"FamilyResistances": [
+							{
+								"FamilyType": "armamint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "reinforcemint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "appeasemint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_armamint",
+							"wood_win_streak_armamint",
+							"brick_win_streak_armamint",
+							"iron_win_streak_armamint",
+							"silver_win_streak_armamint",
+							"gold_win_streak_armamint",
+							"jade_win_streak_armamint",
+							"crystal_win_streak_armamint"
+						],
+						"SeasonID": 1747674000,
+						"StartDate": 1748278800,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1a",
+							"wood_rewards_1a",
+							"brick_rewards_1a",
+							"iron_rewards_1a",
+							"silver_rewards_1a",
+							"gold_rewards_1a",
+							"jade_rewards_1a",
+							"crystal_rewards_1a"
+						],
+						"FeaturedPlant": "banana",
+						"LevelTag": "lobber",
+						"MinLevelIndexForTag": 0,
+						"MaxLevelIndexForTag": 0,
+						"FamilyResistances": [
+							{
+								"FamilyType": "armamint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "ailmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "bombardmint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_armamint_boost",
+							"wood_win_streak_armamint_boost",
+							"brick_win_streak_armamint_boost",
+							"iron_win_streak_armamint_boost",
+							"silver_win_streak_armamint_boost",
+							"gold_win_streak_armamint_boost",
+							"jade_win_streak_armamint_boost",
+							"crystal_win_streak_armamint_boost"
+						],
+						"SeasonID": 1747674000,
+						"StartDate": 1748538000,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1b",
+							"wood_rewards_1b",
+							"brick_rewards_1b",
+							"iron_rewards_1b",
+							"silver_rewards_1b",
+							"gold_rewards_1b",
+							"jade_rewards_1b",
+							"crystal_rewards_1b"
+						],
+						"FeaturedPlant": "banana",
+						"LevelTag": "lobber_boost",
+						"MinLevelIndexForTag": 0,
+						"MaxLevelIndexForTag": 0,
+						"FamilyResistances": [
+							{
+								"FamilyType": "armamint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "ailmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "bombardmint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_armamint",
+							"wood_win_streak_armamint",
+							"brick_win_streak_armamint",
+							"iron_win_streak_armamint",
+							"silver_win_streak_armamint",
+							"gold_win_streak_armamint",
+							"jade_win_streak_armamint",
+							"crystal_win_streak_armamint"
+						],
+						"SeasonID": 1747674000,
+						"StartDate": 1748883600,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1a",
+							"wood_rewards_1a",
+							"brick_rewards_1a",
+							"iron_rewards_1a",
+							"silver_rewards_1a",
+							"gold_rewards_1a",
+							"jade_rewards_1a",
+							"crystal_rewards_1a"
+						],
+						"FeaturedPlant": "mangofier",
+						"LevelTag": "lobber",
+						"MinLevelIndexForTag": 1,
+						"MaxLevelIndexForTag": 2,
+						"FamilyResistances": [
+							{
+								"FamilyType": "armamint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "appeasemint",
+								"DamageResistance": 0.5,
+								"ConditionResistance": 0.5
+							},
+							{
+								"FamilyType": "bombardmint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_armamint_boost",
+							"wood_win_streak_armamint_boost",
+							"brick_win_streak_armamint_boost",
+							"iron_win_streak_armamint_boost",
+							"silver_win_streak_armamint_boost",
+							"gold_win_streak_armamint_boost",
+							"jade_win_streak_armamint_boost",
+							"crystal_win_streak_armamint_boost"
+						],
+						"SeasonID": 1747674000,
+						"StartDate": 1749142800,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1b",
+							"wood_rewards_1b",
+							"brick_rewards_1b",
+							"iron_rewards_1b",
+							"silver_rewards_1b",
+							"gold_rewards_1b",
+							"jade_rewards_1b",
+							"crystal_rewards_1b"
+						],
+						"FeaturedPlant": "mangofier",
+						"LevelTag": "lobber_boost",
+						"MinLevelIndexForTag": 1,
+						"MaxLevelIndexForTag": 2,
+						"FamilyResistances": [
+							{
+								"FamilyType": "armamint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "appeasemint",
+								"DamageResistance": 0.5,
+								"ConditionResistance": 0.5
+							},
+							{
+								"FamilyType": "bombardmint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_seasons_double_armamint",
+							"wood_win_streak_seasons_double_armamint",
+							"brick_win_streak_seasons_double_armamint",
+							"iron_win_streak_seasons_double_armamint",
+							"silver_win_streak_seasons_double_armamint",
+							"gold_win_streak_seasons_double_armamint",
+							"jade_win_streak_seasons_double_armamint",
+							"crystal_win_streak_seasons_double_armamint"
+						],
+						"SeasonID": 1747674000,
+						"StartDate": 1749488400,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1",
+							"wood_rewards_1",
+							"brick_rewards_1",
+							"iron_rewards_1",
+							"silver_rewards_1",
+							"gold_rewards_1",
+							"jade_rewards_1",
+							"crystal_rewards_1"
+						],
+						"FeaturedPlant": "cornfetti",
+						"LevelTag": "shooter_boss",
+						"MinLevelIndexForTag": 0,
+						"MaxLevelIndexForTag": 0,
+						"FamilyResistances": [
+							{
+								"FamilyType": "armamint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "containmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "peppermint",
+								"DamageResistance": 0.5,
+								"ConditionResistance": 0.5
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_appeasemint_seasons",
+							"wood_win_streak_appeasemint_seasons",
+							"brick_win_streak_appeasemint_seasons",
+							"iron_win_streak_appeasemint_seasons",
+							"silver_win_streak_appeasemint_seasons",
+							"gold_win_streak_appeasemint_seasons",
+							"jade_win_streak_appeasemint_seasons",
+							"crystal_win_streak_appeasemint_seasons"
+						],
+						"SeasonID": 1750093200,
+						"StartDate": 1750093200,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1",
+							"wood_rewards_1",
+							"brick_rewards_1",
+							"iron_rewards_1",
+							"silver_rewards_1",
+							"gold_rewards_1",
+							"jade_rewards_1",
+							"crystal_rewards_1"
+						],
+						"FeaturedPlant": "seashooter",
+						"LevelTag": "water",
+						"MinLevelIndexForTag": 0,
+						"MaxLevelIndexForTag": 0,
+						"FamilyResistances": [
+							{
+								"FamilyType": "appeasemint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "peppermint",
+								"DamageResistance": 0.5,
+								"ConditionResistance": 0.5
+							},
+							{
+								"FamilyType": "wintermint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_appeasemint",
+							"wood_win_streak_appeasemint",
+							"brick_win_streak_appeasemint",
+							"iron_win_streak_appeasemint",
+							"silver_win_streak_appeasemint",
+							"gold_win_streak_appeasemint",
+							"jade_win_streak_appeasemint",
+							"crystal_win_streak_appeasemint"
+						],
+						"SeasonID": 1750093200,
+						"StartDate": 1750698000,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1a",
+							"wood_rewards_1a",
+							"brick_rewards_1a",
+							"iron_rewards_1a",
+							"silver_rewards_1a",
+							"gold_rewards_1a",
+							"jade_rewards_1a",
+							"crystal_rewards_1a"
+						],
+						"FeaturedPlant": "dandelion",
+						"LevelTag": "multilane",
+						"MinLevelIndexForTag": 0,
+						"MaxLevelIndexForTag": 0,
+						"FamilyResistances": [
+							{
+								"FamilyType": "appeasemint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "concealmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "enchantmint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_appeasemint_boost",
+							"wood_win_streak_appeasemint_boost",
+							"brick_win_streak_appeasemint_boost",
+							"iron_win_streak_appeasemint_boost",
+							"silver_win_streak_appeasemint_boost",
+							"gold_win_streak_appeasemint_boost",
+							"jade_win_streak_appeasemint_boost",
+							"crystal_win_streak_appeasemint_boost"
+						],
+						"SeasonID": 1750093200,
+						"StartDate": 1750957200,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1b",
+							"wood_rewards_1b",
+							"brick_rewards_1b",
+							"iron_rewards_1b",
+							"silver_rewards_1b",
+							"gold_rewards_1b",
+							"jade_rewards_1b",
+							"crystal_rewards_1b"
+						],
+						"FeaturedPlant": "dandelion",
+						"LevelTag": "multilane_boost",
+						"MinLevelIndexForTag": 0,
+						"MaxLevelIndexForTag": 0,
+						"FamilyResistances": [
+							{
+								"FamilyType": "appeasemint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "concealmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "enchantmint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_appeasemint",
+							"wood_win_streak_appeasemint",
+							"brick_win_streak_appeasemint",
+							"iron_win_streak_appeasemint",
+							"silver_win_streak_appeasemint",
+							"gold_win_streak_appeasemint",
+							"jade_win_streak_appeasemint",
+							"crystal_win_streak_appeasemint"
+						],
+						"SeasonID": 1750093200,
+						"StartDate": 1751302800,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1a",
+							"wood_rewards_1a",
+							"brick_rewards_1a",
+							"iron_rewards_1a",
+							"silver_rewards_1a",
+							"gold_rewards_1a",
+							"jade_rewards_1a",
+							"crystal_rewards_1a"
+						],
+						"FeaturedPlant": "tumbleweed",
+						"LevelTag": "multilane",
+						"MinLevelIndexForTag": 1,
+						"MaxLevelIndexForTag": 1,
+						"FamilyResistances": [
+							{
+								"FamilyType": "appeasemint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "containmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "peppermint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_appeasemint_boost",
+							"wood_win_streak_appeasemint_boost",
+							"brick_win_streak_appeasemint_boost",
+							"iron_win_streak_appeasemint_boost",
+							"silver_win_streak_appeasemint_boost",
+							"gold_win_streak_appeasemint_boost",
+							"jade_win_streak_appeasemint_boost",
+							"crystal_win_streak_appeasemint_boost"
+						],
+						"SeasonID": 1750093200,
+						"StartDate": 1751562000,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1b",
+							"wood_rewards_1b",
+							"brick_rewards_1b",
+							"iron_rewards_1b",
+							"silver_rewards_1b",
+							"gold_rewards_1b",
+							"jade_rewards_1b",
+							"crystal_rewards_1b"
+						],
+						"FeaturedPlant": "tumbleweed",
+						"LevelTag": "multilane_boost",
+						"MinLevelIndexForTag": 1,
+						"MaxLevelIndexForTag": 1,
+						"FamilyResistances": [
+							{
+								"FamilyType": "appeasemint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "containmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "peppermint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_seasons_double_appeasemint",
+							"wood_win_streak_seasons_double_appeasemint",
+							"brick_win_streak_seasons_double_appeasemint",
+							"iron_win_streak_seasons_double_appeasemint",
+							"silver_win_streak_seasons_double_appeasemint",
+							"gold_win_streak_seasons_double_appeasemint",
+							"jade_win_streak_seasons_double_appeasemint",
+							"crystal_win_streak_seasons_double_appeasemint"
+						],
+						"SeasonID": 1750093200,
+						"StartDate": 1751907600,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1",
+							"wood_rewards_1",
+							"brick_rewards_1",
+							"iron_rewards_1",
+							"silver_rewards_1",
+							"gold_rewards_1",
+							"jade_rewards_1",
+							"crystal_rewards_1"
+						],
+						"FeaturedPlant": "seashooter",
+						"LevelTag": "water_boss",
+						"MinLevelIndexForTag": 0,
+						"MaxLevelIndexForTag": 0,
+						"FamilyResistances": [
+							{
+								"FamilyType": "appeasemint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "bombardmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "ailmint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_enlightenmint_seasons",
+							"wood_win_streak_enlightenmint_seasons",
+							"brick_win_streak_enlightenmint_seasons",
+							"iron_win_streak_enlightenmint_seasons",
+							"silver_win_streak_enlightenmint_seasons",
+							"gold_win_streak_enlightenmint_seasons",
+							"jade_win_streak_enlightenmint_seasons",
+							"crystal_win_streak_enlightenmint_seasons"
+						],
+						"SeasonID": 1752512400,
+						"StartDate": 1752512400,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1",
+							"wood_rewards_1",
+							"brick_rewards_1",
+							"iron_rewards_1",
+							"silver_rewards_1",
+							"gold_rewards_1",
+							"jade_rewards_1",
+							"crystal_rewards_1"
+						],
+						"FeaturedPlant": "sundewtangler",
+						"LevelTag": "trap",
+						"MinLevelIndexForTag": 1,
+						"MaxLevelIndexForTag": 1,
+						"FamilyResistances": [
+							{
+								"FamilyType": "enlightenmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "enforcemint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "reinforcemint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_filamint",
+							"wood_win_streak_filamint",
+							"brick_win_streak_filamint",
+							"iron_win_streak_filamint",
+							"silver_win_streak_filamint",
+							"gold_win_streak_filamint",
+							"jade_win_streak_filamint",
+							"crystal_win_streak_filamint"
+						],
+						"SeasonID": 1752512400,
+						"StartDate": 1753117200,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1a",
+							"wood_rewards_1a",
+							"brick_rewards_1a",
+							"iron_rewards_1a",
+							"silver_rewards_1a",
+							"gold_rewards_1a",
+							"jade_rewards_1a",
+							"crystal_rewards_1a"
+						],
+						"FeaturedPlant": "ultomato",
+						"LevelTag": "shooter",
+						"MinLevelIndexForTag": 1,
+						"MaxLevelIndexForTag": 1,
+						"FamilyResistances": [
+							{
+								"FamilyType": "filamint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "spearmint",
+								"DamageResistance": 0.5,
+								"ConditionResistance": 0.5
+							},
+							{
+								"FamilyType": "enchantmint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_filamint_boost",
+							"wood_win_streak_filamint_boost",
+							"brick_win_streak_filamint_boost",
+							"iron_win_streak_filamint_boost",
+							"silver_win_streak_filamint_boost",
+							"gold_win_streak_filamint_boost",
+							"jade_win_streak_filamint_boost",
+							"crystal_win_streak_filamint_boost"
+						],
+						"SeasonID": 1752512400,
+						"StartDate": 1753376400,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1b",
+							"wood_rewards_1b",
+							"brick_rewards_1b",
+							"iron_rewards_1b",
+							"silver_rewards_1b",
+							"gold_rewards_1b",
+							"jade_rewards_1b",
+							"crystal_rewards_1b"
+						],
+						"FeaturedPlant": "ultomato",
+						"LevelTag": "shooter_boost",
+						"MinLevelIndexForTag": 1,
+						"MaxLevelIndexForTag": 1,
+						"FamilyResistances": [
+							{
+								"FamilyType": "filamint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "spearmint",
+								"DamageResistance": 0.5,
+								"ConditionResistance": 0.5
+							},
+							{
+								"FamilyType": "enchantmint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_enlightenmint",
+							"wood_win_streak_enlightenmint",
+							"brick_win_streak_enlightenmint",
+							"iron_win_streak_enlightenmint",
+							"silver_win_streak_enlightenmint",
+							"gold_win_streak_enlightenmint",
+							"jade_win_streak_enlightenmint",
+							"crystal_win_streak_enlightenmint"
+						],
+						"SeasonID": 1752512400,
+						"StartDate": 1753722000,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1a",
+							"wood_rewards_1a",
+							"brick_rewards_1a",
+							"iron_rewards_1a",
+							"silver_rewards_1a",
+							"gold_rewards_1a",
+							"jade_rewards_1a",
+							"crystal_rewards_1a"
+						],
+						"FeaturedPlant": "solartomato",
+						"LevelTag": "aoe",
+						"MinLevelIndexForTag": 5,
+						"MaxLevelIndexForTag": 5,
+						"FamilyResistances": [
+							{
+								"FamilyType": "enlightenmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "containmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "peppermint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_enlightenmint_boost",
+							"wood_win_streak_enlightenmint_boost",
+							"brick_win_streak_enlightenmint_boost",
+							"iron_win_streak_enlightenmint_boost",
+							"silver_win_streak_enlightenmint_boost",
+							"gold_win_streak_enlightenmint_boost",
+							"jade_win_streak_enlightenmint_boost",
+							"crystal_win_streak_enlightenmint_boost"
+						],
+						"SeasonID": 1752512400,
+						"StartDate": 1753981200,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1b",
+							"wood_rewards_1b",
+							"brick_rewards_1b",
+							"iron_rewards_1b",
+							"silver_rewards_1b",
+							"gold_rewards_1b",
+							"jade_rewards_1b",
+							"crystal_rewards_1b"
+						],
+						"FeaturedPlant": "solartomato",
+						"LevelTag": "aoe_boost",
+						"MinLevelIndexForTag": 5,
+						"MaxLevelIndexForTag": 5,
+						"FamilyResistances": [
+							{
+								"FamilyType": "enlightenmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "containmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "peppermint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_seasons_double_filamint",
+							"wood_win_streak_seasons_double_filamint",
+							"brick_win_streak_seasons_double_filamint",
+							"iron_win_streak_seasons_double_filamint",
+							"silver_win_streak_seasons_double_filamint",
+							"gold_win_streak_seasons_double_filamint",
+							"jade_win_streak_seasons_double_filamint",
+							"crystal_win_streak_seasons_double_filamint"
+						],
+						"SeasonID": 1752512400,
+						"StartDate": 1754326800,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1",
+							"wood_rewards_1",
+							"brick_rewards_1",
+							"iron_rewards_1",
+							"silver_rewards_1",
+							"gold_rewards_1",
+							"jade_rewards_1",
+							"crystal_rewards_1"
+						],
+						"FeaturedPlant": "electricpeel",
+						"LevelTag": "piercing_boss",
+						"MinLevelIndexForTag": 0,
+						"MaxLevelIndexForTag": 0,
+						"FamilyResistances": [
+							{
+								"FamilyType": "filamint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "reinforcemint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "spearmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_enforcemint_seasons",
+							"wood_win_streak_enforcemint_seasons",
+							"brick_win_streak_enforcemint_seasons",
+							"iron_win_streak_enforcemint_seasons",
+							"silver_win_streak_enforcemint_seasons",
+							"gold_win_streak_enforcemint_seasons",
+							"jade_win_streak_enforcemint_seasons",
+							"crystal_win_streak_enforcemint_seasons"
+						],
+						"SeasonID": 1754931600,
+						"StartDate": 1754931600,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1",
+							"wood_rewards_1",
+							"brick_rewards_1",
+							"iron_rewards_1",
+							"silver_rewards_1",
+							"gold_rewards_1",
+							"jade_rewards_1",
+							"crystal_rewards_1"
+						],
+						"FeaturedPlant": "devourbloom",
+						"LevelTag": "trap",
+						"MinLevelIndexForTag": 2,
+						"MaxLevelIndexForTag": 2,
+						"FamilyResistances": [
+							{
+								"FamilyType": "enforcemint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "appeasemint",
+								"DamageResistance": 0.5,
+								"ConditionResistance": 0.5
+							},
+							{
+								"FamilyType": "enchantmint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_enforcemint",
+							"wood_win_streak_enforcemint",
+							"brick_win_streak_enforcemint",
+							"iron_win_streak_enforcemint",
+							"silver_win_streak_enforcemint",
+							"gold_win_streak_enforcemint",
+							"jade_win_streak_enforcemint",
+							"crystal_win_streak_enforcemint"
+						],
+						"SeasonID": 1754931600,
+						"StartDate": 1755536400,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1a",
+							"wood_rewards_1a",
+							"brick_rewards_1a",
+							"iron_rewards_1a",
+							"silver_rewards_1a",
+							"gold_rewards_1a",
+							"jade_rewards_1a",
+							"crystal_rewards_1a"
+						],
+						"FeaturedPlant": "rhubarbarian",
+						"LevelTag": "melee",
+						"MinLevelIndexForTag": 5,
+						"MaxLevelIndexForTag": 5,
+						"FamilyResistances": [
+							{
+								"FamilyType": "enforcemint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "armamint",
+								"DamageResistance": 0.5,
+								"ConditionResistance": 0.5
+							},
+							{
+								"FamilyType": "bombardmint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_enforcemint_boost",
+							"wood_win_streak_enforcemint_boost",
+							"brick_win_streak_enforcemint_boost",
+							"iron_win_streak_enforcemint_boost",
+							"silver_win_streak_enforcemint_boost",
+							"gold_win_streak_enforcemint_boost",
+							"jade_win_streak_enforcemint_boost",
+							"crystal_win_streak_enforcemint_boost"
+						],
+						"SeasonID": 1754931600,
+						"StartDate": 1755795600,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1b",
+							"wood_rewards_1b",
+							"brick_rewards_1b",
+							"iron_rewards_1b",
+							"silver_rewards_1b",
+							"gold_rewards_1b",
+							"jade_rewards_1b",
+							"crystal_rewards_1b"
+						],
+						"FeaturedPlant": "rhubarbarian",
+						"LevelTag": "melee_boost",
+						"MinLevelIndexForTag": 5,
+						"MaxLevelIndexForTag": 5,
+						"FamilyResistances": [
+							{
+								"FamilyType": "enforcemint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "armamint",
+								"DamageResistance": 0.5,
+								"ConditionResistance": 0.5
+							},
+							{
+								"FamilyType": "bombardmint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_enforcemint",
+							"wood_win_streak_enforcemint",
+							"brick_win_streak_enforcemint",
+							"iron_win_streak_enforcemint",
+							"silver_win_streak_enforcemint",
+							"gold_win_streak_enforcemint",
+							"jade_win_streak_enforcemint",
+							"crystal_win_streak_enforcemint"
+						],
+						"SeasonID": 1754931600,
+						"StartDate": 1756141200,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1a",
+							"wood_rewards_1a",
+							"brick_rewards_1a",
+							"iron_rewards_1a",
+							"silver_rewards_1a",
+							"gold_rewards_1a",
+							"jade_rewards_1a",
+							"crystal_rewards_1a"
+						],
+						"FeaturedPlant": "wasabiwhip",
+						"LevelTag": "melee",
+						"MinLevelIndexForTag": 4,
+						"MaxLevelIndexForTag": 4,
+						"FamilyResistances": [
+							{
+								"FamilyType": "enforcemint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "appeasemint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "peppermint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_enforcemint_boost",
+							"wood_win_streak_enforcemint_boost",
+							"brick_win_streak_enforcemint_boost",
+							"iron_win_streak_enforcemint_boost",
+							"silver_win_streak_enforcemint_boost",
+							"gold_win_streak_enforcemint_boost",
+							"jade_win_streak_enforcemint_boost",
+							"crystal_win_streak_enforcemint_boost"
+						],
+						"SeasonID": 1754931600,
+						"StartDate": 1756400400,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1b",
+							"wood_rewards_1b",
+							"brick_rewards_1b",
+							"iron_rewards_1b",
+							"silver_rewards_1b",
+							"gold_rewards_1b",
+							"jade_rewards_1b",
+							"crystal_rewards_1b"
+						],
+						"FeaturedPlant": "wasabiwhip",
+						"LevelTag": "melee_boost",
+						"MinLevelIndexForTag": 4,
+						"MaxLevelIndexForTag": 4,
+						"FamilyResistances": [
+							{
+								"FamilyType": "enforcemint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "appeasemint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "peppermint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_seasons_double_enforcemint",
+							"wood_win_streak_seasons_double_enforcemint",
+							"brick_win_streak_seasons_double_enforcemint",
+							"iron_win_streak_seasons_double_enforcemint",
+							"silver_win_streak_seasons_double_enforcemint",
+							"gold_win_streak_seasons_double_enforcemint",
+							"jade_win_streak_seasons_double_enforcemint",
+							"crystal_win_streak_seasons_double_enforcemint"
+						],
+						"SeasonID": 1754931600,
+						"StartDate": 1756746000,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1",
+							"wood_rewards_1",
+							"brick_rewards_1",
+							"iron_rewards_1",
+							"silver_rewards_1",
+							"gold_rewards_1",
+							"jade_rewards_1",
+							"crystal_rewards_1"
+						],
+						"FeaturedPlant": "devourbloom",
+						"LevelTag": "trap_boss",
+						"MinLevelIndexForTag": 1,
+						"MaxLevelIndexForTag": 1,
+						"FamilyResistances": [
+							{
+								"FamilyType": "enforcemint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "reinforcemint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "concealmint",
+								"DamageResistance": 0.5,
+								"ConditionResistance": 0.5
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_containmint_seasons",
+							"wood_win_streak_containmint_seasons",
+							"brick_win_streak_containmint_seasons",
+							"iron_win_streak_containmint_seasons",
+							"silver_win_streak_containmint_seasons",
+							"gold_win_streak_containmint_seasons",
+							"jade_win_streak_containmint_seasons",
+							"crystal_win_streak_containmint_seasons"
+						],
+						"SeasonID": 1757350800,
+						"StartDate": 1757350800,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1",
+							"wood_rewards_1",
+							"brick_rewards_1",
+							"iron_rewards_1",
+							"silver_rewards_1",
+							"gold_rewards_1",
+							"jade_rewards_1",
+							"crystal_rewards_1"
+						],
+						"FeaturedPlant": "sourshot",
+						"LevelTag": "wall",
+						"MinLevelIndexForTag": 1,
+						"MaxLevelIndexForTag": 1,
+						"FamilyResistances": [
+							{
+								"FamilyType": "containmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "appeasemint",
+								"DamageResistance": 0.5,
+								"ConditionResistance": 0.5
+							},
+							{
+								"FamilyType": "spearmint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_containmint",
+							"wood_win_streak_containmint",
+							"brick_win_streak_containmint",
+							"iron_win_streak_containmint",
+							"silver_win_streak_containmint",
+							"gold_win_streak_containmint",
+							"jade_win_streak_containmint",
+							"crystal_win_streak_containmint"
+						],
+						"SeasonID": 1757350800,
+						"StartDate": 1757955600,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1a",
+							"wood_rewards_1a",
+							"brick_rewards_1a",
+							"iron_rewards_1a",
+							"silver_rewards_1a",
+							"gold_rewards_1a",
+							"jade_rewards_1a",
+							"crystal_rewards_1a"
+						],
+						"FeaturedPlant": "blastspinner",
+						"LevelTag": "lobber",
+						"MinLevelIndexForTag": 1,
+						"MaxLevelIndexForTag": 1,
+						"FamilyResistances": [
+							{
+								"FamilyType": "containmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "bombardmint",
+								"DamageResistance": 0.5,
+								"ConditionResistance": 0.5
+							},
+							{
+								"FamilyType": "wintermint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_containmint_boost",
+							"wood_win_streak_containmint_boost",
+							"brick_win_streak_containmint_boost",
+							"iron_win_streak_containmint_boost",
+							"silver_win_streak_containmint_boost",
+							"gold_win_streak_containmint_boost",
+							"jade_win_streak_containmint_boost",
+							"crystal_win_streak_containmint_boost"
+						],
+						"SeasonID": 1757350800,
+						"StartDate": 1758214800,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1b",
+							"wood_rewards_1b",
+							"brick_rewards_1b",
+							"iron_rewards_1b",
+							"silver_rewards_1b",
+							"gold_rewards_1b",
+							"jade_rewards_1b",
+							"crystal_rewards_1b"
+						],
+						"FeaturedPlant": "blastspinner",
+						"LevelTag": "lobber_boost",
+						"MinLevelIndexForTag": 1,
+						"MaxLevelIndexForTag": 1,
+						"FamilyResistances": [
+							{
+								"FamilyType": "containmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "bombardmint",
+								"DamageResistance": 0.5,
+								"ConditionResistance": 0.5
+							},
+							{
+								"FamilyType": "wintermint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_containmint",
+							"wood_win_streak_containmint",
+							"brick_win_streak_containmint",
+							"iron_win_streak_containmint",
+							"silver_win_streak_containmint",
+							"gold_win_streak_containmint",
+							"jade_win_streak_containmint",
+							"crystal_win_streak_containmint"
+						],
+						"SeasonID": 1757350800,
+						"StartDate": 1758560400,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1a",
+							"wood_rewards_1a",
+							"brick_rewards_1a",
+							"iron_rewards_1a",
+							"silver_rewards_1a",
+							"gold_rewards_1a",
+							"jade_rewards_1a",
+							"crystal_rewards_1a"
+						],
+						"FeaturedPlant": "cranjelly",
+						"LevelTag": "multilane",
+						"MinLevelIndexForTag": 3,
+						"MaxLevelIndexForTag": 3,
+						"FamilyResistances": [
+							{
+								"FamilyType": "containmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "peppermint",
+								"DamageResistance": 0.5,
+								"ConditionResistance": 0.5
+							},
+							{
+								"FamilyType": "reinforcemint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_containmint_boost",
+							"wood_win_streak_containmint_boost",
+							"brick_win_streak_containmint_boost",
+							"iron_win_streak_containmint_boost",
+							"silver_win_streak_containmint_boost",
+							"gold_win_streak_containmint_boost",
+							"jade_win_streak_containmint_boost",
+							"crystal_win_streak_containmint_boost"
+						],
+						"SeasonID": 1757350800,
+						"StartDate": 1758819600,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1b",
+							"wood_rewards_1b",
+							"brick_rewards_1b",
+							"iron_rewards_1b",
+							"silver_rewards_1b",
+							"gold_rewards_1b",
+							"jade_rewards_1b",
+							"crystal_rewards_1b"
+						],
+						"FeaturedPlant": "cranjelly",
+						"LevelTag": "multilane_boost",
+						"MinLevelIndexForTag": 3,
+						"MaxLevelIndexForTag": 3,
+						"FamilyResistances": [
+							{
+								"FamilyType": "containmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "peppermint",
+								"DamageResistance": 0.5,
+								"ConditionResistance": 0.5
+							},
+							{
+								"FamilyType": "reinforcemint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_seasons_double_containmint",
+							"wood_win_streak_seasons_double_containmint",
+							"brick_win_streak_seasons_double_containmint",
+							"iron_win_streak_seasons_double_containmint",
+							"silver_win_streak_seasons_double_containmint",
+							"gold_win_streak_seasons_double_containmint",
+							"jade_win_streak_seasons_double_containmint",
+							"crystal_win_streak_seasons_double_containmint"
+						],
+						"SeasonID": 1757350800,
+						"StartDate": 1759165200,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1",
+							"wood_rewards_1",
+							"brick_rewards_1",
+							"iron_rewards_1",
+							"silver_rewards_1",
+							"gold_rewards_1",
+							"jade_rewards_1",
+							"crystal_rewards_1"
+						],
+						"FeaturedPlant": "sourshot",
+						"LevelTag": "shooter_boss",
+						"MinLevelIndexForTag": 2,
+						"MaxLevelIndexForTag": 2,
+						"FamilyResistances": [
+							{
+								"FamilyType": "appeasemint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "containmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "spearmint",
+								"DamageResistance": 0.5,
+								"ConditionResistance": 0.5
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_ailmint_seasons",
+							"wood_win_streak_ailmint_seasons",
+							"brick_win_streak_ailmint_seasons",
+							"iron_win_streak_ailmint_seasons",
+							"silver_win_streak_ailmint_seasons",
+							"gold_win_streak_ailmint_seasons",
+							"jade_win_streak_ailmint_seasons",
+							"crystal_win_streak_ailmint_seasons"
+						],
+						"SeasonID": 1759770000,
+						"StartDate": 1759770000,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1",
+							"wood_rewards_1",
+							"brick_rewards_1",
+							"iron_rewards_1",
+							"silver_rewards_1",
+							"gold_rewards_1",
+							"jade_rewards_1",
+							"crystal_rewards_1"
+						],
+						"FeaturedPlant": "nightcap",
+						"LevelTag": "multilane",
+						"MinLevelIndexForTag": 2,
+						"MaxLevelIndexForTag": 2,
+						"FamilyResistances": [
+							{
+								"FamilyType": "ailmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "enforcemint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "spearmint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_wintermint",
+							"wood_win_streak_wintermint",
+							"brick_win_streak_wintermint",
+							"iron_win_streak_wintermint",
+							"silver_win_streak_wintermint",
+							"gold_win_streak_wintermint",
+							"jade_win_streak_wintermint",
+							"crystal_win_streak_wintermint"
+						],
+						"SeasonID": 1759770000,
+						"StartDate": 1760374800,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1a",
+							"wood_rewards_1a",
+							"brick_rewards_1a",
+							"iron_rewards_1a",
+							"silver_rewards_1a",
+							"gold_rewards_1a",
+							"jade_rewards_1a",
+							"crystal_rewards_1a"
+						],
+						"FeaturedPlant": "iceshroom",
+						"LevelTag": "melee",
+						"MinLevelIndexForTag": 6,
+						"MaxLevelIndexForTag": 6,
+						"FamilyResistances": [
+							{
+								"FamilyType": "wintermint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "bombardmint",
+								"DamageResistance": 0.5,
+								"ConditionResistance": 0.5
+							},
+							{
+								"FamilyType": "peppermint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_wintermint_boost",
+							"wood_win_streak_wintermint_boost",
+							"brick_win_streak_wintermint_boost",
+							"iron_win_streak_wintermint_boost",
+							"silver_win_streak_wintermint_boost",
+							"gold_win_streak_wintermint_boost",
+							"jade_win_streak_wintermint_boost",
+							"crystal_win_streak_wintermint_boost"
+						],
+						"SeasonID": 1759770000,
+						"StartDate": 1760634000,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1b",
+							"wood_rewards_1b",
+							"brick_rewards_1b",
+							"iron_rewards_1b",
+							"silver_rewards_1b",
+							"gold_rewards_1b",
+							"jade_rewards_1b",
+							"crystal_rewards_1b"
+						],
+						"FeaturedPlant": "iceshroom",
+						"LevelTag": "melee_boost",
+						"MinLevelIndexForTag": 6,
+						"MaxLevelIndexForTag": 6,
+						"FamilyResistances": [
+							{
+								"FamilyType": "wintermint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "bombardmint",
+								"DamageResistance": 0.5,
+								"ConditionResistance": 0.5
+							},
+							{
+								"FamilyType": "peppermint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_reinforcemint",
+							"wood_win_streak_reinforcemint",
+							"brick_win_streak_reinforcemint",
+							"iron_win_streak_reinforcemint",
+							"silver_win_streak_reinforcemint",
+							"gold_win_streak_reinforcemint",
+							"jade_win_streak_reinforcemint",
+							"crystal_win_streak_reinforcemint"
+						],
+						"SeasonID": 1759770000,
+						"StartDate": 1760979600,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1a",
+							"wood_rewards_1a",
+							"brick_rewards_1a",
+							"iron_rewards_1a",
+							"silver_rewards_1a",
+							"gold_rewards_1a",
+							"jade_rewards_1a",
+							"crystal_rewards_1a"
+						],
+						"FeaturedPlant": "guardshroom",
+						"LevelTag": "water",
+						"MinLevelIndexForTag": 1,
+						"MaxLevelIndexForTag": 1,
+						"FamilyResistances": [
+							{
+								"FamilyType": "reinforcemint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "ailmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "bombardmint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_reinforcemint_boost",
+							"wood_win_streak_reinforcemint_boost",
+							"brick_win_streak_reinforcemint_boost",
+							"iron_win_streak_reinforcemint_boost",
+							"silver_win_streak_reinforcemint_boost",
+							"gold_win_streak_reinforcemint_boost",
+							"jade_win_streak_reinforcemint_boost",
+							"crystal_win_streak_reinforcemint_boost"
+						],
+						"SeasonID": 1759770000,
+						"StartDate": 1761238800,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1b",
+							"wood_rewards_1b",
+							"brick_rewards_1b",
+							"iron_rewards_1b",
+							"silver_rewards_1b",
+							"gold_rewards_1b",
+							"jade_rewards_1b",
+							"crystal_rewards_1b"
+						],
+						"FeaturedPlant": "guardshroom",
+						"LevelTag": "water_boost",
+						"MinLevelIndexForTag": 1,
+						"MaxLevelIndexForTag": 1,
+						"FamilyResistances": [
+							{
+								"FamilyType": "reinforcemint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "ailmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "bombardmint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_seasons_double_ailmint",
+							"wood_win_streak_seasons_double_ailmint",
+							"brick_win_streak_seasons_double_ailmint",
+							"iron_win_streak_seasons_double_ailmint",
+							"silver_win_streak_seasons_double_ailmint",
+							"gold_win_streak_seasons_double_ailmint",
+							"jade_win_streak_seasons_double_ailmint",
+							"crystal_win_streak_seasons_double_ailmint"
+						],
+						"SeasonID": 1759770000,
+						"StartDate": 1761584400,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1",
+							"wood_rewards_1",
+							"brick_rewards_1",
+							"iron_rewards_1",
+							"silver_rewards_1",
+							"gold_rewards_1",
+							"jade_rewards_1",
+							"crystal_rewards_1"
+						],
+						"FeaturedPlant": "scaredyshroom",
+						"LevelTag": "shooter_boss",
+						"MinLevelIndexForTag": 1,
+						"MaxLevelIndexForTag": 1,
+						"FamilyResistances": [
+							{
+								"FamilyType": "ailmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "appeasemint",
+								"DamageResistance": 1.5,
+								"ConditionResistance": 1.5
+							},
+							{
+								"FamilyType": "spearmint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_enchantmint_seasons",
+							"wood_win_streak_enchantmint_seasons",
+							"brick_win_streak_enchantmint_seasons",
+							"iron_win_streak_enchantmint_seasons",
+							"silver_win_streak_enchantmint_seasons",
+							"gold_win_streak_enchantmint_seasons",
+							"jade_win_streak_enchantmint_seasons",
+							"crystal_win_streak_enchantmint_seasons"
+						],
+						"SeasonID": 1762189200,
+						"StartDate": 1762189200,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1",
+							"wood_rewards_1",
+							"brick_rewards_1",
+							"iron_rewards_1",
+							"silver_rewards_1",
+							"gold_rewards_1",
+							"jade_rewards_1",
+							"crystal_rewards_1"
+						],
+						"FeaturedPlant": "brainstem",
+						"LevelTag": "aoe",
+						"MinLevelIndexForTag": 6,
+						"MaxLevelIndexForTag": 6,
+						"FamilyResistances": [
+							{
+								"FamilyType": "enchantmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "appeasemint",
+								"DamageResistance": 1.5,
+								"ConditionResistance": 1.5
+							},
+							{
+								"FamilyType": "ailmint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_enchantmint",
+							"wood_win_streak_enchantmint",
+							"brick_win_streak_enchantmint",
+							"iron_win_streak_enchantmint",
+							"silver_win_streak_enchantmint",
+							"gold_win_streak_enchantmint",
+							"jade_win_streak_enchantmint",
+							"crystal_win_streak_enchantmint"
+						],
+						"SeasonID": 1762189200,
+						"StartDate": 1762794000,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1a",
+							"wood_rewards_1a",
+							"brick_rewards_1a",
+							"iron_rewards_1a",
+							"silver_rewards_1a",
+							"gold_rewards_1a",
+							"jade_rewards_1a",
+							"crystal_rewards_1a"
+						],
+						"FeaturedPlant": "hocus",
+						"LevelTag": "shooter",
+						"MinLevelIndexForTag": 6,
+						"MaxLevelIndexForTag": 6,
+						"FamilyResistances": [
+							{
+								"FamilyType": "enchantmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "containmint",
+								"DamageResistance": 1.5,
+								"ConditionResistance": 1.5
+							},
+							{
+								"FamilyType": "armamint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_enchantmint_boost",
+							"wood_win_streak_enchantmint_boost",
+							"brick_win_streak_enchantmint_boost",
+							"iron_win_streak_enchantmint_boost",
+							"silver_win_streak_enchantmint_boost",
+							"gold_win_streak_enchantmint_boost",
+							"jade_win_streak_enchantmint_boost",
+							"crystal_win_streak_enchantmint_boost"
+						],
+						"SeasonID": 1762189200,
+						"StartDate": 1763053200,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1b",
+							"wood_rewards_1b",
+							"brick_rewards_1b",
+							"iron_rewards_1b",
+							"silver_rewards_1b",
+							"gold_rewards_1b",
+							"jade_rewards_1b",
+							"crystal_rewards_1b"
+						],
+						"FeaturedPlant": "hocus",
+						"LevelTag": "shooter_boost",
+						"MinLevelIndexForTag": 6,
+						"MaxLevelIndexForTag": 6,
+						"FamilyResistances": [
+							{
+								"FamilyType": "enchantmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "containmint",
+								"DamageResistance": 1.5,
+								"ConditionResistance": 1.5
+							},
+							{
+								"FamilyType": "armamint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_enchantmint",
+							"wood_win_streak_enchantmint",
+							"brick_win_streak_enchantmint",
+							"iron_win_streak_enchantmint",
+							"silver_win_streak_enchantmint",
+							"gold_win_streak_enchantmint",
+							"jade_win_streak_enchantmint",
+							"crystal_win_streak_enchantmint"
+						],
+						"SeasonID": 1762189200,
+						"StartDate": 1763398800,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1a",
+							"wood_rewards_1a",
+							"brick_rewards_1a",
+							"iron_rewards_1a",
+							"silver_rewards_1a",
+							"gold_rewards_1a",
+							"jade_rewards_1a",
+							"crystal_rewards_1a"
+						],
+						"FeaturedPlant": "levitater",
+						"LevelTag": "wall",
+						"MinLevelIndexForTag": 1,
+						"MaxLevelIndexForTag": 1,
+						"FamilyResistances": [
+							{
+								"FamilyType": "enchantmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "wintermint",
+								"DamageResistance": 0.5,
+								"ConditionResistance": 0.5
+							},
+							{
+								"FamilyType": "containmint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_enchantmint_boost",
+							"wood_win_streak_enchantmint_boost",
+							"brick_win_streak_enchantmint_boost",
+							"iron_win_streak_enchantmint_boost",
+							"silver_win_streak_enchantmint_boost",
+							"gold_win_streak_enchantmint_boost",
+							"jade_win_streak_enchantmint_boost",
+							"crystal_win_streak_enchantmint_boost"
+						],
+						"SeasonID": 1762189200,
+						"StartDate": 1763658000,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1b",
+							"wood_rewards_1b",
+							"brick_rewards_1b",
+							"iron_rewards_1b",
+							"silver_rewards_1b",
+							"gold_rewards_1b",
+							"jade_rewards_1b",
+							"crystal_rewards_1b"
+						],
+						"FeaturedPlant": "levitater",
+						"LevelTag": "wall_boost",
+						"MinLevelIndexForTag": 1,
+						"MaxLevelIndexForTag": 1,
+						"FamilyResistances": [
+							{
+								"FamilyType": "enchantmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "wintermint",
+								"DamageResistance": 0.5,
+								"ConditionResistance": 0.5
+							},
+							{
+								"FamilyType": "containmint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_seasons_double_enchantmint",
+							"wood_win_streak_seasons_double_enchantmint",
+							"brick_win_streak_seasons_double_enchantmint",
+							"iron_win_streak_seasons_double_enchantmint",
+							"silver_win_streak_seasons_double_enchantmint",
+							"gold_win_streak_seasons_double_enchantmint",
+							"jade_win_streak_seasons_double_enchantmint",
+							"crystal_win_streak_seasons_double_enchantmint"
+						],
+						"SeasonID": 1762189200,
+						"StartDate": 1764003600,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1",
+							"wood_rewards_1",
+							"brick_rewards_1",
+							"iron_rewards_1",
+							"silver_rewards_1",
+							"gold_rewards_1",
+							"jade_rewards_1",
+							"crystal_rewards_1"
+						],
+						"FeaturedPlant": "brainstem",
+						"LevelTag": "trap_boss",
+						"MinLevelIndexForTag": 2,
+						"MaxLevelIndexForTag": 2,
+						"FamilyResistances": [
+							{
+								"FamilyType": "enchantmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "reinforcemint",
+								"DamageResistance": 1.5,
+								"ConditionResistance": 1.5
+							},
+							{
+								"FamilyType": "bombardmint",
+								"DamageResistance": 0.5,
+								"ConditionResistance": 0.5
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_enlightenmint_seasons",
+							"wood_win_streak_enlightenmint_seasons",
+							"brick_win_streak_enlightenmint_seasons",
+							"iron_win_streak_enlightenmint_seasons",
+							"silver_win_streak_enlightenmint_seasons",
+							"gold_win_streak_enlightenmint_seasons",
+							"jade_win_streak_enlightenmint_seasons",
+							"crystal_win_streak_enlightenmint_seasons"
+						],
+						"SeasonID": 1764608400,
+						"StartDate": 1764608400,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1",
+							"wood_rewards_1",
+							"brick_rewards_1",
+							"iron_rewards_1",
+							"silver_rewards_1",
+							"gold_rewards_1",
+							"jade_rewards_1",
+							"crystal_rewards_1"
+						],
+						"FeaturedPlant": "lemonaid",
+						"LevelTag": "sunproducer",
+						"MinLevelIndexForTag": 0,
+						"MaxLevelIndexForTag": 0,
+						"FamilyResistances": [
+							{
+								"FamilyType": "enlightenmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "appeasemint",
+								"DamageResistance": 1.5,
+								"ConditionResistance": 1.5
+							},
+							{
+								"FamilyType": "ailmint",
+								"DamageResistance": 0.5,
+								"ConditionResistance": 0.5
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_enlightenmint",
+							"wood_win_streak_enlightenmint",
+							"brick_win_streak_enlightenmint",
+							"iron_win_streak_enlightenmint",
+							"silver_win_streak_enlightenmint",
+							"gold_win_streak_enlightenmint",
+							"jade_win_streak_enlightenmint",
+							"crystal_win_streak_enlightenmint"
+						],
+						"SeasonID": 1764608400,
+						"StartDate": 1765213200,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1a",
+							"wood_rewards_1a",
+							"brick_rewards_1a",
+							"iron_rewards_1a",
+							"silver_rewards_1a",
+							"gold_rewards_1a",
+							"jade_rewards_1a",
+							"crystal_rewards_1a"
+						],
+						"FeaturedPlant": "solarsage",
+						"LevelTag": "transform",
+						"MinLevelIndexForTag": 4,
+						"MaxLevelIndexForTag": 4,
+						"FamilyResistances": [
+							{
+								"FamilyType": "enlightenmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "containmint",
+								"DamageResistance": 1.5,
+								"ConditionResistance": 1.5
+							},
+							{
+								"FamilyType": "armamint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_enlightenmint_boost",
+							"wood_win_streak_enlightenmint_boost",
+							"brick_win_streak_enlightenmint_boost",
+							"iron_win_streak_enlightenmint_boost",
+							"silver_win_streak_enlightenmint_boost",
+							"gold_win_streak_enlightenmint_boost",
+							"jade_win_streak_enlightenmint_boost",
+							"crystal_win_streak_enlightenmint_boost"
+						],
+						"SeasonID": 1764608400,
+						"StartDate": 1765472400,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1b",
+							"wood_rewards_1b",
+							"brick_rewards_1b",
+							"iron_rewards_1b",
+							"silver_rewards_1b",
+							"gold_rewards_1b",
+							"jade_rewards_1b",
+							"crystal_rewards_1b"
+						],
+						"FeaturedPlant": "solarsage",
+						"LevelTag": "transform_boost",
+						"MinLevelIndexForTag": 4,
+						"MaxLevelIndexForTag": 4,
+						"FamilyResistances": [
+							{
+								"FamilyType": "enlightenmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "containmint",
+								"DamageResistance": 1.5,
+								"ConditionResistance": 1.5
+							},
+							{
+								"FamilyType": "armamint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_enlightenmint",
+							"wood_win_streak_enlightenmint",
+							"brick_win_streak_enlightenmint",
+							"iron_win_streak_enlightenmint",
+							"silver_win_streak_enlightenmint",
+							"gold_win_streak_enlightenmint",
+							"jade_win_streak_enlightenmint",
+							"crystal_win_streak_enlightenmint"
+						],
+						"SeasonID": 1764608400,
+						"StartDate": 1765818000,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1a",
+							"wood_rewards_1a",
+							"brick_rewards_1a",
+							"iron_rewards_1a",
+							"silver_rewards_1a",
+							"gold_rewards_1a",
+							"jade_rewards_1a",
+							"crystal_rewards_1a"
+						],
+						"FeaturedPlant": "shinevine",
+						"LevelTag": "wall",
+						"MinLevelIndexForTag": 1,
+						"MaxLevelIndexForTag": 1,
+						"FamilyResistances": [
+							{
+								"FamilyType": "enlightenmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "peppermint",
+								"DamageResistance": 1.5,
+								"ConditionResistance": 1.5
+							},
+							{
+								"FamilyType": "wintermint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_enlightenmint_boost",
+							"wood_win_streak_enlightenmint_boost",
+							"brick_win_streak_enlightenmint_boost",
+							"iron_win_streak_enlightenmint_boost",
+							"silver_win_streak_enlightenmint_boost",
+							"gold_win_streak_enlightenmint_boost",
+							"jade_win_streak_enlightenmint_boost",
+							"crystal_win_streak_enlightenmint_boost"
+						],
+						"SeasonID": 1764608400,
+						"StartDate": 1766077200,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1b",
+							"wood_rewards_1b",
+							"brick_rewards_1b",
+							"iron_rewards_1b",
+							"silver_rewards_1b",
+							"gold_rewards_1b",
+							"jade_rewards_1b",
+							"crystal_rewards_1b"
+						],
+						"FeaturedPlant": "shinevine",
+						"LevelTag": "wall_boost",
+						"MinLevelIndexForTag": 1,
+						"MaxLevelIndexForTag": 1,
+						"FamilyResistances": [
+							{
+								"FamilyType": "enlightenmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "peppermint",
+								"DamageResistance": 1.5,
+								"ConditionResistance": 1.5
+							},
+							{
+								"FamilyType": "wintermint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_seasons_double_enlightenmint",
+							"wood_win_streak_seasons_double_enlightenmint",
+							"brick_win_streak_seasons_double_enlightenmint",
+							"iron_win_streak_seasons_double_enlightenmint",
+							"silver_win_streak_seasons_double_enlightenmint",
+							"gold_win_streak_seasons_double_enlightenmint",
+							"jade_win_streak_seasons_double_enlightenmint",
+							"crystal_win_streak_seasons_double_enlightenmint"
+						],
+						"SeasonID": 1764608400,
+						"StartDate": 1766422800,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1",
+							"wood_rewards_1",
+							"brick_rewards_1",
+							"iron_rewards_1",
+							"silver_rewards_1",
+							"gold_rewards_1",
+							"jade_rewards_1",
+							"crystal_rewards_1"
+						],
+						"FeaturedPlant": "lemonaid",
+						"LevelTag": "sunproducer_boss",
+						"MinLevelIndexForTag": 0,
+						"MaxLevelIndexForTag": 0,
+						"FamilyResistances": [
+							{
+								"FamilyType": "enlightenmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "reinforcemint",
+								"DamageResistance": 1.5,
+								"ConditionResistance": 1.5
+							},
+							{
+								"FamilyType": "bombardmint",
+								"DamageResistance": 0.5,
+								"ConditionResistance": 0.5
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_peppermint_seasons",
+							"wood_win_streak_peppermint_seasons",
+							"brick_win_streak_peppermint_seasons",
+							"iron_win_streak_peppermint_seasons",
+							"silver_win_streak_peppermint_seasons",
+							"gold_win_streak_peppermint_seasons",
+							"jade_win_streak_peppermint_seasons",
+							"crystal_win_streak_peppermint_seasons"
+						],
+						"SeasonID": 1767027600,
+						"StartDate": 1767027600,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1",
+							"wood_rewards_1",
+							"brick_rewards_1",
+							"iron_rewards_1",
+							"silver_rewards_1",
+							"gold_rewards_1",
+							"jade_rewards_1",
+							"crystal_rewards_1"
+						],
+						"FeaturedPlant": "inferno",
+						"LevelTag": "piercing",
+						"MinLevelIndexForTag": 0,
+						"MaxLevelIndexForTag": 0,
+						"FamilyResistances": [
+							{
+								"FamilyType": "peppermint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "spearmint",
+								"DamageResistance": 1.5,
+								"ConditionResistance": 1.5
+							},
+							{
+								"FamilyType": "reinforcemint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_wintermint",
+							"wood_win_streak_wintermint",
+							"brick_win_streak_wintermint",
+							"iron_win_streak_wintermint",
+							"silver_win_streak_wintermint",
+							"gold_win_streak_wintermint",
+							"jade_win_streak_wintermint",
+							"crystal_win_streak_wintermint"
+						],
+						"SeasonID": 1767027600,
+						"StartDate": 1767632400,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1a",
+							"wood_rewards_1a",
+							"brick_rewards_1a",
+							"iron_rewards_1a",
+							"silver_rewards_1a",
+							"gold_rewards_1a",
+							"jade_rewards_1a",
+							"crystal_rewards_1a"
+						],
+						"FeaturedPlant": "boingsetta",
+						"LevelTag": "aoe",
+						"MinLevelIndexForTag": 6,
+						"MaxLevelIndexForTag": 6,
+						"FamilyResistances": [
+							{
+								"FamilyType": "wintermint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "enlightenmint",
+								"DamageResistance": 1.5,
+								"ConditionResistance": 1.5
+							},
+							{
+								"FamilyType": "armamint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_wintermint_boost",
+							"wood_win_streak_wintermint_boost",
+							"brick_win_streak_wintermint_boost",
+							"iron_win_streak_wintermint_boost",
+							"silver_win_streak_wintermint_boost",
+							"gold_win_streak_wintermint_boost",
+							"jade_win_streak_wintermint_boost",
+							"crystal_win_streak_wintermint_boost"
+						],
+						"SeasonID": 1767027600,
+						"StartDate": 1767891600,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1b",
+							"wood_rewards_1b",
+							"brick_rewards_1b",
+							"iron_rewards_1b",
+							"silver_rewards_1b",
+							"gold_rewards_1b",
+							"jade_rewards_1b",
+							"crystal_rewards_1b"
+						],
+						"FeaturedPlant": "boingsetta",
+						"LevelTag": "aoe_boost",
+						"MinLevelIndexForTag": 6,
+						"MaxLevelIndexForTag": 6,
+						"FamilyResistances": [
+							{
+								"FamilyType": "wintermint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "enlightenmint",
+								"DamageResistance": 1.5,
+								"ConditionResistance": 1.5
+							},
+							{
+								"FamilyType": "armamint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_peppermint",
+							"wood_win_streak_peppermint",
+							"brick_win_streak_peppermint",
+							"iron_win_streak_peppermint",
+							"silver_win_streak_peppermint",
+							"gold_win_streak_peppermint",
+							"jade_win_streak_peppermint",
+							"crystal_win_streak_peppermint"
+						],
+						"SeasonID": 1767027600,
+						"StartDate": 1768237200,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1a",
+							"wood_rewards_1a",
+							"brick_rewards_1a",
+							"iron_rewards_1a",
+							"silver_rewards_1a",
+							"gold_rewards_1a",
+							"jade_rewards_1a",
+							"crystal_rewards_1a"
+						],
+						"FeaturedPlant": "meteorflower",
+						"LevelTag": "multilane",
+						"MinLevelIndexForTag": 2,
+						"MaxLevelIndexForTag": 2,
+						"FamilyResistances": [
+							{
+								"FamilyType": "peppermint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "reinforcemint",
+								"DamageResistance": 0.5,
+								"ConditionResistance": 0.5
+							},
+							{
+								"FamilyType": "bombardmint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_peppermint_boost",
+							"wood_win_streak_peppermint_boost",
+							"brick_win_streak_peppermint_boost",
+							"iron_win_streak_peppermint_boost",
+							"silver_win_streak_peppermint_boost",
+							"gold_win_streak_peppermint_boost",
+							"jade_win_streak_peppermint_boost",
+							"crystal_win_streak_peppermint_boost"
+						],
+						"SeasonID": 1767027600,
+						"StartDate": 1768496400,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1b",
+							"wood_rewards_1b",
+							"brick_rewards_1b",
+							"iron_rewards_1b",
+							"silver_rewards_1b",
+							"gold_rewards_1b",
+							"jade_rewards_1b",
+							"crystal_rewards_1b"
+						],
+						"FeaturedPlant": "meteorflower",
+						"LevelTag": "multilane_boost",
+						"MinLevelIndexForTag": 2,
+						"MaxLevelIndexForTag": 2,
+						"FamilyResistances": [
+							{
+								"FamilyType": "peppermint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "reinforcemint",
+								"DamageResistance": 0.5,
+								"ConditionResistance": 0.5
+							},
+							{
+								"FamilyType": "bombardmint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_seasons_double_wintermint",
+							"wood_win_streak_seasons_double_wintermint",
+							"brick_win_streak_seasons_double_wintermint",
+							"iron_win_streak_seasons_double_wintermint",
+							"silver_win_streak_seasons_double_wintermint",
+							"gold_win_streak_seasons_double_wintermint",
+							"jade_win_streak_seasons_double_wintermint",
+							"crystal_win_streak_seasons_double_wintermint"
+						],
+						"SeasonID": 1767027600,
+						"StartDate": 1768842000,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1",
+							"wood_rewards_1",
+							"brick_rewards_1",
+							"iron_rewards_1",
+							"silver_rewards_1",
+							"gold_rewards_1",
+							"jade_rewards_1",
+							"crystal_rewards_1"
+						],
+						"FeaturedPlant": "iceweed",
+						"LevelTag": "trap_boss",
+						"MinLevelIndexForTag": 2,
+						"MaxLevelIndexForTag": 2,
+						"FamilyResistances": [
+							{
+								"FamilyType": "wintermint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "enchantmint",
+								"DamageResistance": 1.5,
+								"ConditionResistance": 1.5
+							},
+							{
+								"FamilyType": "ailmint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_enchantmint_seasons",
+							"wood_win_streak_enchantmint_seasons",
+							"brick_win_streak_enchantmint_seasons",
+							"iron_win_streak_enchantmint_seasons",
+							"silver_win_streak_enchantmint_seasons",
+							"gold_win_streak_enchantmint_seasons",
+							"jade_win_streak_enchantmint_seasons",
+							"crystal_win_streak_enchantmint_seasons"
+						],
+						"SeasonID": 1769446800,
+						"StartDate": 1769446800,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1",
+							"wood_rewards_1",
+							"brick_rewards_1",
+							"iron_rewards_1",
+							"silver_rewards_1",
+							"gold_rewards_1",
+							"jade_rewards_1",
+							"crystal_rewards_1"
+						],
+						"FeaturedPlant": "rose",
+						"LevelTag": "transform",
+						"MinLevelIndexForTag": 5,
+						"MaxLevelIndexForTag": 5,
+						"FamilyResistances": [
+							{
+								"FamilyType": "enchantmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "appeasemint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							},
+							{
+								"FamilyType": "ailmint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_enchantmint",
+							"wood_win_streak_enchantmint",
+							"brick_win_streak_enchantmint",
+							"iron_win_streak_enchantmint",
+							"silver_win_streak_enchantmint",
+							"gold_win_streak_enchantmint",
+							"jade_win_streak_enchantmint",
+							"crystal_win_streak_enchantmint"
+						],
+						"SeasonID": 1769446800,
+						"StartDate": 1770051600,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1a",
+							"wood_rewards_1a",
+							"brick_rewards_1a",
+							"iron_rewards_1a",
+							"silver_rewards_1a",
+							"gold_rewards_1a",
+							"jade_rewards_1a",
+							"crystal_rewards_1a"
+						],
+						"FeaturedPlant": "maybee",
+						"LevelTag": "shooter",
+						"MinLevelIndexForTag": 6,
+						"MaxLevelIndexForTag": 6,
+						"FamilyResistances": [
+							{
+								"FamilyType": "enchantmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "containmint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							},
+							{
+								"FamilyType": "armamint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_enchantmint_boost",
+							"wood_win_streak_enchantmint_boost",
+							"brick_win_streak_enchantmint_boost",
+							"iron_win_streak_enchantmint_boost",
+							"silver_win_streak_enchantmint_boost",
+							"gold_win_streak_enchantmint_boost",
+							"jade_win_streak_enchantmint_boost",
+							"crystal_win_streak_enchantmint_boost"
+						],
+						"SeasonID": 1769446800,
+						"StartDate": 1770310800,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1b",
+							"wood_rewards_1b",
+							"brick_rewards_1b",
+							"iron_rewards_1b",
+							"silver_rewards_1b",
+							"gold_rewards_1b",
+							"jade_rewards_1b",
+							"crystal_rewards_1b"
+						],
+						"FeaturedPlant": "maybee",
+						"LevelTag": "shooter_boost",
+						"MinLevelIndexForTag": 6,
+						"MaxLevelIndexForTag": 6,
+						"FamilyResistances": [
+							{
+								"FamilyType": "enchantmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "containmint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							},
+							{
+								"FamilyType": "armamint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_enchantmint",
+							"wood_win_streak_enchantmint",
+							"brick_win_streak_enchantmint",
+							"iron_win_streak_enchantmint",
+							"silver_win_streak_enchantmint",
+							"gold_win_streak_enchantmint",
+							"jade_win_streak_enchantmint",
+							"crystal_win_streak_enchantmint"
+						],
+						"SeasonID": 1769446800,
+						"StartDate": 1770656400,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1a",
+							"wood_rewards_1a",
+							"brick_rewards_1a",
+							"iron_rewards_1a",
+							"silver_rewards_1a",
+							"gold_rewards_1a",
+							"jade_rewards_1a",
+							"crystal_rewards_1a"
+						],
+						"FeaturedPlant": "zoybeanpod",
+						"LevelTag": "trap",
+						"MinLevelIndexForTag": 2,
+						"MaxLevelIndexForTag": 2,
+						"FamilyResistances": [
+							{
+								"FamilyType": "enchantmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "wintermint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							},
+							{
+								"FamilyType": "containmint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_enchantmint_boost",
+							"wood_win_streak_enchantmint_boost",
+							"brick_win_streak_enchantmint_boost",
+							"iron_win_streak_enchantmint_boost",
+							"silver_win_streak_enchantmint_boost",
+							"gold_win_streak_enchantmint_boost",
+							"jade_win_streak_enchantmint_boost",
+							"crystal_win_streak_enchantmint_boost"
+						],
+						"SeasonID": 1769446800,
+						"StartDate": 1770915600,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1b",
+							"wood_rewards_1b",
+							"brick_rewards_1b",
+							"iron_rewards_1b",
+							"silver_rewards_1b",
+							"gold_rewards_1b",
+							"jade_rewards_1b",
+							"crystal_rewards_1b"
+						],
+						"FeaturedPlant": "zoybeanpod",
+						"LevelTag": "trap_boost",
+						"MinLevelIndexForTag": 2,
+						"MaxLevelIndexForTag": 2,
+						"FamilyResistances": [
+							{
+								"FamilyType": "enchantmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "wintermint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							},
+							{
+								"FamilyType": "containmint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					},
+					{
+						"CrownRewardKey": "CrownSet_Normal",
+						"HideDetailsInFutureSchedule": false,
+						"LeaderboardDefinitionKey": "Leaderboard_3Promo",
+						"LevelSetKey": "",
+						"ProgressiveRewardKeys": [
+							"ftue_win_streak_1",
+							"soil_win_streak_seasons_double_enchantmint",
+							"wood_win_streak_seasons_double_enchantmint",
+							"brick_win_streak_seasons_double_enchantmint",
+							"iron_win_streak_seasons_double_enchantmint",
+							"silver_win_streak_seasons_double_enchantmint",
+							"gold_win_streak_seasons_double_enchantmint",
+							"jade_win_streak_seasons_double_enchantmint",
+							"crystal_win_streak_seasons_double_enchantmint"
+						],
+						"SeasonID": 1769446800,
+						"StartDate": 1771261200,
+						"TournamentRewardKeys": [
+							"ftue_rewards_1",
+							"soil_rewards_1",
+							"wood_rewards_1",
+							"brick_rewards_1",
+							"iron_rewards_1",
+							"silver_rewards_1",
+							"gold_rewards_1",
+							"jade_rewards_1",
+							"crystal_rewards_1"
+						],
+						"FeaturedPlant": "rose",
+						"LevelTag": "transform_boss",
+						"MinLevelIndexForTag": 1,
+						"MaxLevelIndexForTag": 1,
+						"FamilyResistances": [
+							{
+								"FamilyType": "enchantmint",
+								"DamageResistance": 2.0,
+								"ConditionResistance": 2.0
+							},
+							{
+								"FamilyType": "reinforcemint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							},
+							{
+								"FamilyType": "bombardmint",
+								"DamageResistance": 0.0,
+								"ConditionResistance": 0.0
+							}
+						]
+					}
+				]
+			}
+		}
+	],
+	"version": 1
+}

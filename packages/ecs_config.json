@@ -1,0 +1,844 @@
+{
+	"#comment": "ECS Configuration",
+	"version": 1,
+	"objects": [
+		{
+			"objclass": "ECSProperties",
+			"aliases": [
+				"ECSConfig"
+			],
+			"objdata": {
+				"HowToPlayScreenDataList": [
+					{
+						"EventId": 2,
+						"HowToPlayData": {
+							"Version": 1,
+							"Entries": [
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_0",
+									"Subtitle": "[ECS_HOW_TO_PLAY_1]",
+									"Description": "[ECS_HOWTOPLAY_1_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_1",
+									"Subtitle": "[ECS_HOW_TO_PLAY_2]",
+									"Description": "[ECS_HOWTOPLAY_2_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_2",
+									"Subtitle": "[ECS_HOW_TO_PLAY_3]",
+									"Description": "[ECS_HOWTOPLAY_3_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_3",
+									"Subtitle": "[ECS_HOW_TO_PLAY_4]",
+									"Description": "[ECS_HOWTOPLAY_4_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_4",
+									"Subtitle": "[ECS_HOW_TO_PLAY_5]",
+									"Description": "[ECS_HOWTOPLAY_5_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_5",
+									"Subtitle": "[ECS_HOW_TO_PLAY_6]",
+									"Description": "[ECS_HOWTOPLAY_6_DESCRIPTION]"
+								}
+							]
+						},
+						"DynamicEntries": [
+							{
+								"DynamicImages": [
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_TOMBASTIC_1",
+										"ImageWidgetName": "OverlayImage1"
+									},
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_TOMBASTIC_2",
+										"ImageWidgetName": "OverlayImage2"
+									}
+								]
+							},
+							{
+								"DynamicImages": [
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_TOMBASTIC_1",
+										"ImageWidgetName": "OverlayImage1"
+									},
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_TOMBASTIC_2",
+										"ImageWidgetName": "OverlayImage3"
+									}
+								]
+							},
+							{
+								"DynamicImages": [
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_TOMBASTIC_1",
+										"ImageWidgetName": "OverlayImage4"
+									},
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_3",
+										"ImageWidgetName": "OverlayImage5"
+									}
+								]
+							},
+							{
+								"DynamicImages": [
+								]
+							},
+							{
+								"DynamicImages": [
+								]
+							},
+							{
+								"DynamicImages": [
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_TOMBASTIC_1",
+										"ImageWidgetName": "OverlayImage4"
+									}
+								]
+							}
+						]
+					},
+					{
+						"EventId": 3,
+						"HowToPlayData": {
+							"Version": 1,
+							"Entries": [
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_0",
+									"Subtitle": "[ECS_HOW_TO_PLAY_1]",
+									"Description": "[ECS_HOWTOPLAY_1_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_1",
+									"Subtitle": "[ECS_HOW_TO_PLAY_2]",
+									"Description": "[ECS_HOWTOPLAY_2_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_2",
+									"Subtitle": "[ECS_HOW_TO_PLAY_3]",
+									"Description": "[ECS_HOWTOPLAY_3_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_3",
+									"Subtitle": "[ECS_HOW_TO_PLAY_4]",
+									"Description": "[ECS_HOWTOPLAY_4_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_4",
+									"Subtitle": "[ECS_HOW_TO_PLAY_5]",
+									"Description": "[ECS_HOWTOPLAY_5_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_5",
+									"Subtitle": "[ECS_HOW_TO_PLAY_6]",
+									"Description": "[ECS_HOWTOPLAY_6_DESCRIPTION]"
+								}
+							]
+						},
+						"DynamicEntries": [
+							{
+								"DynamicImages": [
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_HARVEST_1",
+										"ImageWidgetName": "OverlayImage1"
+									},
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_HARVEST_2",
+										"ImageWidgetName": "OverlayImage2"
+									}
+								]
+							},
+							{
+								"DynamicImages": [
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_HARVEST_1",
+										"ImageWidgetName": "OverlayImage1"
+									},
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_HARVEST_2",
+										"ImageWidgetName": "OverlayImage3"
+									}
+								]
+							},
+							{
+								"DynamicImages": [
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_HARVEST_1",
+										"ImageWidgetName": "OverlayImage4"
+									},
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_3",
+										"ImageWidgetName": "OverlayImage5"
+									}
+								]
+							},
+							{
+								"DynamicImages": [
+								]
+							},
+							{
+								"DynamicImages": [
+								]
+							},
+							{
+								"DynamicImages": [
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_HARVEST_1",
+										"ImageWidgetName": "OverlayImage4"
+									}
+								]
+							}
+						]
+					},
+					{
+						"EventId": 4,
+						"HowToPlayData": {
+							"Version": 1,
+							"Entries": [
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_0",
+									"Subtitle": "[ECS_HOW_TO_PLAY_1]",
+									"Description": "[ECS_HOWTOPLAY_1_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_1",
+									"Subtitle": "[ECS_HOW_TO_PLAY_2]",
+									"Description": "[ECS_HOWTOPLAY_2_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_2",
+									"Subtitle": "[ECS_HOW_TO_PLAY_3]",
+									"Description": "[ECS_HOWTOPLAY_3_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_3",
+									"Subtitle": "[ECS_HOW_TO_PLAY_4]",
+									"Description": "[ECS_HOWTOPLAY_4_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_4",
+									"Subtitle": "[ECS_HOW_TO_PLAY_5]",
+									"Description": "[ECS_HOWTOPLAY_5_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_5",
+									"Subtitle": "[ECS_HOW_TO_PLAY_6]",
+									"Description": "[ECS_HOWTOPLAY_6_DESCRIPTION]"
+								}
+							]
+						},
+						"DynamicEntries": [
+							{
+								"DynamicImages": [
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_BIGTOP_1",
+										"ImageWidgetName": "OverlayImage1"
+									},
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_BIGTOP_2",
+										"ImageWidgetName": "OverlayImage2"
+									}
+								]
+							},
+							{
+								"DynamicImages": [
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_BIGTOP_1",
+										"ImageWidgetName": "OverlayImage1"
+									},
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_BIGTOP_2",
+										"ImageWidgetName": "OverlayImage3"
+									}
+								]
+							},
+							{
+								"DynamicImages": [
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_BIGTOP_1",
+										"ImageWidgetName": "OverlayImage4"
+									},
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_3",
+										"ImageWidgetName": "OverlayImage5"
+									}
+								]
+							},
+							{
+								"DynamicImages": [
+								]
+							},
+							{
+								"DynamicImages": [
+								]
+							},
+							{
+								"DynamicImages": [
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_BIGTOP_1",
+										"ImageWidgetName": "OverlayImage4"
+									}
+								]
+							}
+						]
+					},
+					{
+						"EventId": 5,
+						"HowToPlayData": {
+							"Version": 1,
+							"Entries": [
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_0",
+									"Subtitle": "[ECS_HOW_TO_PLAY_1]",
+									"Description": "[ECS_HOWTOPLAY_1_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_1",
+									"Subtitle": "[ECS_HOW_TO_PLAY_2]",
+									"Description": "[ECS_HOWTOPLAY_2_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_2",
+									"Subtitle": "[ECS_HOW_TO_PLAY_3]",
+									"Description": "[ECS_HOWTOPLAY_3_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_3",
+									"Subtitle": "[ECS_HOW_TO_PLAY_4]",
+									"Description": "[ECS_HOWTOPLAY_4_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_4",
+									"Subtitle": "[ECS_HOW_TO_PLAY_5]",
+									"Description": "[ECS_HOWTOPLAY_5_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_5",
+									"Subtitle": "[ECS_HOW_TO_PLAY_6]",
+									"Description": "[ECS_HOWTOPLAY_6_DESCRIPTION]"
+								}
+							]
+						},
+						"DynamicEntries": [
+							{
+								"DynamicImages": [
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_LAWNOFDOOM_1",
+										"ImageWidgetName": "OverlayImage1"
+									},
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_LAWNOFDOOM_2",
+										"ImageWidgetName": "OverlayImage2"
+									}
+								]
+							},
+							{
+								"DynamicImages": [
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_LAWNOFDOOM_1",
+										"ImageWidgetName": "OverlayImage1"
+									},
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_LAWNOFDOOM_2",
+										"ImageWidgetName": "OverlayImage3"
+									}
+								]
+							},
+							{
+								"DynamicImages": [
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_LAWNOFDOOM_1",
+										"ImageWidgetName": "OverlayImage4"
+									},
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_3",
+										"ImageWidgetName": "OverlayImage5"
+									}
+								]
+							},
+							{
+								"DynamicImages": [
+								]
+							},
+							{
+								"DynamicImages": [
+								]
+							},
+							{
+								"DynamicImages": [
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_LAWNOFDOOM_1",
+										"ImageWidgetName": "OverlayImage4"
+									}
+								]
+							}
+						]
+					},
+					{
+						"EventId": 6,
+						"HowToPlayData": {
+							"Version": 1,
+							"Entries": [
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_0",
+									"Subtitle": "[ECS_HOW_TO_PLAY_1]",
+									"Description": "[ECS_HOWTOPLAY_1_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_1",
+									"Subtitle": "[ECS_HOW_TO_PLAY_2]",
+									"Description": "[ECS_HOWTOPLAY_2_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_2",
+									"Subtitle": "[ECS_HOW_TO_PLAY_3]",
+									"Description": "[ECS_HOWTOPLAY_3_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_3",
+									"Subtitle": "[ECS_HOW_TO_PLAY_4]",
+									"Description": "[ECS_HOWTOPLAY_4_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_4",
+									"Subtitle": "[ECS_HOW_TO_PLAY_5]",
+									"Description": "[ECS_HOWTOPLAY_5_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_5",
+									"Subtitle": "[ECS_HOW_TO_PLAY_6]",
+									"Description": "[ECS_HOWTOPLAY_6_DESCRIPTION]"
+								}
+							]
+						},
+						"DynamicEntries": [
+							{
+								"DynamicImages": [
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_FOODFIGHT_1",
+										"ImageWidgetName": "OverlayImage1"
+									},
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_FOODFIGHT_2",
+										"ImageWidgetName": "OverlayImage2"
+									}
+								]
+							},
+							{
+								"DynamicImages": [
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_FOODFIGHT_1",
+										"ImageWidgetName": "OverlayImage1"
+									},
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_FOODFIGHT_2",
+										"ImageWidgetName": "OverlayImage3"
+									}
+								]
+							},
+							{
+								"DynamicImages": [
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_FOODFIGHT_1",
+										"ImageWidgetName": "OverlayImage4"
+									},
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_3",
+										"ImageWidgetName": "OverlayImage5"
+									}
+								]
+							},
+							{
+								"DynamicImages": [
+								]
+							},
+							{
+								"DynamicImages": [
+								]
+							},
+							{
+								"DynamicImages": [
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_FOODFIGHT_1",
+										"ImageWidgetName": "OverlayImage4"
+									}
+								]
+							}
+						]
+					},
+					{
+						"EventId": 7,
+						"HowToPlayData": {
+							"Version": 1,
+							"Entries": [
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_0",
+									"Subtitle": "[ECS_HOW_TO_PLAY_1]",
+									"Description": "[ECS_HOWTOPLAY_1_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_1",
+									"Subtitle": "[ECS_HOW_TO_PLAY_2]",
+									"Description": "[ECS_HOWTOPLAY_2_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_2",
+									"Subtitle": "[ECS_HOW_TO_PLAY_3]",
+									"Description": "[ECS_HOWTOPLAY_3_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_3",
+									"Subtitle": "[ECS_HOW_TO_PLAY_4]",
+									"Description": "[ECS_HOWTOPLAY_4_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_4",
+									"Subtitle": "[ECS_HOW_TO_PLAY_5]",
+									"Description": "[ECS_HOWTOPLAY_5_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_5",
+									"Subtitle": "[ECS_HOW_TO_PLAY_6]",
+									"Description": "[ECS_HOWTOPLAY_6_DESCRIPTION]"
+								}
+							]
+						},
+						"DynamicEntries": [
+							{
+								"DynamicImages": [
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_FEASTIVUS_1",
+										"ImageWidgetName": "OverlayImage1"
+									},
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_FEASTIVUS_2",
+										"ImageWidgetName": "OverlayImage2"
+									}
+								]
+							},
+							{
+								"DynamicImages": [
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_FEASTIVUS_1",
+										"ImageWidgetName": "OverlayImage1"
+									},
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_FEASTIVUS_2",
+										"ImageWidgetName": "OverlayImage3"
+									}
+								]
+							},
+							{
+								"DynamicImages": [
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_FEASTIVUS_1",
+										"ImageWidgetName": "OverlayImage4"
+									},
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_3",
+										"ImageWidgetName": "OverlayImage5"
+									}
+								]
+							},
+							{
+								"DynamicImages": [
+								]
+							},
+							{
+								"DynamicImages": [
+								]
+							},
+							{
+								"DynamicImages": [
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_FEASTIVUS_1",
+										"ImageWidgetName": "OverlayImage4"
+									}
+								]
+							}
+						]
+					},
+					{
+						"EventId": 8,
+						"HowToPlayData": {
+							"Version": 1,
+							"Entries": [
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_0",
+									"Subtitle": "[ECS_HOW_TO_PLAY_1]",
+									"Description": "[ECS_HOWTOPLAY_1_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_1",
+									"Subtitle": "[ECS_HOW_TO_PLAY_2]",
+									"Description": "[ECS_HOWTOPLAY_2_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_2",
+									"Subtitle": "[ECS_HOW_TO_PLAY_3]",
+									"Description": "[ECS_HOWTOPLAY_3_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_3",
+									"Subtitle": "[ECS_HOW_TO_PLAY_4]",
+									"Description": "[ECS_HOWTOPLAY_4_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_4",
+									"Subtitle": "[ECS_HOW_TO_PLAY_5]",
+									"Description": "[ECS_HOWTOPLAY_5_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_5",
+									"Subtitle": "[ECS_HOW_TO_PLAY_6]",
+									"Description": "[ECS_HOWTOPLAY_6_DESCRIPTION]"
+								}
+							]
+						},
+						"DynamicEntries": [
+							{
+								"DynamicImages": [
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_MGPADVENTURES_1",
+										"ImageWidgetName": "OverlayImage1"
+									},
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_MGPADVENTURES_2",
+										"ImageWidgetName": "OverlayImage2"
+									}
+								]
+							},
+							{
+								"DynamicImages": [
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_MGPADVENTURES_1",
+										"ImageWidgetName": "OverlayImage1"
+									},
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_MGPADVENTURES_2",
+										"ImageWidgetName": "OverlayImage3"
+									}
+								]
+							},
+							{
+								"DynamicImages": [
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_MGPADVENTURES_1",
+										"ImageWidgetName": "OverlayImage4"
+									},
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_3",
+										"ImageWidgetName": "OverlayImage5"
+									}
+								]
+							},
+							{
+								"DynamicImages": [
+								]
+							},
+							{
+								"DynamicImages": [
+								]
+							},
+							{
+								"DynamicImages": [
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_MGPADVENTURES_1",
+										"ImageWidgetName": "OverlayImage4"
+									}
+								]
+							}
+						]
+					},
+					{
+						"EventId": 11,
+						"HowToPlayData": {
+							"Version": 1,
+							"Entries": [
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_0",
+									"Subtitle": "[ECS_HOW_TO_PLAY_1]",
+									"Description": "[ECS_HOWTOPLAY_1_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_1",
+									"Subtitle": "[ECS_HOW_TO_PLAY_2]",
+									"Description": "[ECS_HOWTOPLAY_2_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_2",
+									"Subtitle": "[ECS_HOW_TO_PLAY_3]",
+									"Description": "[ECS_HOWTOPLAY_3_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_3",
+									"Subtitle": "[ECS_HOW_TO_PLAY_4]",
+									"Description": "[ECS_HOWTOPLAY_4_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_4",
+									"Subtitle": "[ECS_HOW_TO_PLAY_5]",
+									"Description": "[ECS_HOWTOPLAY_5_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_5",
+									"Subtitle": "[ECS_HOW_TO_PLAY_6]",
+									"Description": "[ECS_HOWTOPLAY_6_DESCRIPTION]"
+								}
+							]
+						},
+						"DynamicEntries": [
+							{
+								"DynamicImages": [
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_LUNARZOOYEAR_1",
+										"ImageWidgetName": "OverlayImage1"
+									},
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_LUNARZOOYEAR_2",
+										"ImageWidgetName": "OverlayImage2"
+									}
+								]
+							},
+							{
+								"DynamicImages": [
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_LUNARZOOYEAR_1",
+										"ImageWidgetName": "OverlayImage1"
+									},
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_LUNARZOOYEAR_2",
+										"ImageWidgetName": "OverlayImage3"
+									}
+								]
+							},
+							{
+								"DynamicImages": [
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_LUNARZOOYEAR_1",
+										"ImageWidgetName": "OverlayImage4"
+									},
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_3",
+										"ImageWidgetName": "OverlayImage5"
+									}
+								]
+							},
+							{
+								"DynamicImages": [
+								]
+							},
+							{
+								"DynamicImages": [
+								]
+							},
+							{
+								"DynamicImages": [
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_LUNARZOOYEAR_1",
+										"ImageWidgetName": "OverlayImage4"
+									}
+								]
+							}
+						]
+					},
+					{
+						"EventId": 9,
+						"HowToPlayData": {
+							"Version": 1,
+							"Entries": [
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_0",
+									"Subtitle": "[ECS_HOW_TO_PLAY_1]",
+									"Description": "[ECS_HOWTOPLAY_1_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_1",
+									"Subtitle": "[ECS_HOW_TO_PLAY_2]",
+									"Description": "[ECS_HOWTOPLAY_2_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_2",
+									"Subtitle": "[ECS_HOW_TO_PLAY_3]",
+									"Description": "[ECS_HOWTOPLAY_3_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_3",
+									"Subtitle": "[ECS_HOW_TO_PLAY_4]",
+									"Description": "[ECS_HOWTOPLAY_4_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_4",
+									"Subtitle": "[ECS_HOW_TO_PLAY_5]",
+									"Description": "[ECS_HOWTOPLAY_5_DESCRIPTION]"
+								},
+								{
+									"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_SLIDE_5",
+									"Subtitle": "[ECS_HOW_TO_PLAY_6]",
+									"Description": "[ECS_HOWTOPLAY_6_DESCRIPTION]"
+								}
+							]
+						},
+						"DynamicEntries": [
+							{
+								"DynamicImages": [
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_VALENBRAINZ_1",
+										"ImageWidgetName": "OverlayImage1"
+									},
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_VALENBRAINZ_2",
+										"ImageWidgetName": "OverlayImage2"
+									}
+								]
+							},
+							{
+								"DynamicImages": [
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_VALENBRAINZ_1",
+										"ImageWidgetName": "OverlayImage1"
+									},
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_VALENBRAINZ_2",
+										"ImageWidgetName": "OverlayImage3"
+									}
+								]
+							},
+							{
+								"DynamicImages": [
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_VALENBRAINZ_1",
+										"ImageWidgetName": "OverlayImage4"
+									},
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_3",
+										"ImageWidgetName": "OverlayImage5"
+									}
+								]
+							},
+							{
+								"DynamicImages": [
+								]
+							},
+							{
+								"DynamicImages": [
+								]
+							},
+							{
+								"DynamicImages": [
+									{
+										"ImageId": "IMAGE_UI_THYMED_EVENTS_ECS_INFOGRAPHICS_VALENBRAINZ_1",
+										"ImageWidgetName": "OverlayImage4"
+									}
+								]
+							}
+						]
+					}
+				]
+			}
+		}
+	]
+}

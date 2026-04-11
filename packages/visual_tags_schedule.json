@@ -1,0 +1,61 @@
+{
+	"#comment": "Visual tags Configuration",
+	"version": 1,
+	"objects": [
+		{
+			"objclass": "VisualTagsSchedule",
+			"aliases": [
+				"VisualTagsSchedule"
+			],
+			"objdata": {
+				"VisualTags": [
+					{
+						"eventId": "arena",
+						"StartDate": 1766422800,
+						"EndDate": 1767632400,
+						"Desc": "[VT_SPECIAL_EVENT]",
+						"AnchorParent": "JoustButtonContainer",
+						"Anchor": {
+							"AnchorPoint": "center",
+							"ParentAnchorPoint": "center",
+							"OffsetY": {
+								"Value": "155.0"
+							}
+						}
+					},
+					{
+						"eventId": "rift",
+						"StartDate": 1764435660,
+						"EndDate": 1764508340,
+						"Desc": "[VT_SPECIAL_EVENT]",
+						"AnchorParent": "RiftButtonContainer",
+						"Anchor": {
+							"AnchorPoint": "center",
+							"ParentAnchorPoint": "center",
+							"OffsetY": {
+								"Value": "155.0"
+							}
+						}
+					},
+					{
+						"eventId": "lod",
+						"StartDate": 1766422800,
+						"EndDate": 1767596400,
+						"Desc": "[VT_SPECIAL_EVENT]",
+						"AnchorParent": "",
+						"Anchor": {
+							"AnchorPoint": "bottomleft",
+							"ParentAnchorPoint": "bottomleft",
+							"OffsetX": {
+								"Value": "235.0"
+							},
+							"OffsetY": {
+								"Value": "-100.0"
+							}
+						}
+					}
+				]
+			}
+		}
+	]
+}

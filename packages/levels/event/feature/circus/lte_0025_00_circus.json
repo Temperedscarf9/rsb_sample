@@ -1,0 +1,681 @@
+{
+	"#comment": "Level Of The Day Default",
+	"objects": [
+		{
+			"objclass": "LevelDefinition",
+			"objdata": {
+				"FirstOutroNarrative": "CIRCUSACT5_LTE_2025_3",
+				"DraperPromo": "none",
+				"LevelNumber": 10,
+				"LevelPowerupSet": "LevelPowerupsDisabled",
+				"Loot": "RTID(DefaultLoot@LevelModules)",
+				"Modules": [
+					"RTID(StandardIntro@LevelModules)",
+					"RTID(LevelEscalationModule@CurrentLevel)",
+					"RTID(CarnivalMowers@LevelModules)",
+					"RTID(NewWaves@CurrentLevel)",
+					"RTID(DefaultZombieWinCondition@LevelModules)",
+					"RTID(Gravestones@CurrentLevel)",
+					"RTID(FrozenPlantPlacement@CurrentLevel)",
+					"RTID(SeedBank@CurrentLevel)",
+					"RTID(ZombiesDeadWinCon@LevelModules)"
+				],
+				"HardModeModules": [
+					"RTID(Hard_LevelEscalationModule@CurrentLevel)",
+					"RTID(Hard_ChallengeModule@CurrentLevel)",
+					"RTID(Hard_FrozenPlantPlacement@CurrentLevel)",
+					"RTID(Hard_Gravestones@CurrentLevel)",
+					"RTID(Hard_SeedBank@CurrentLevel)"
+				],
+				"Name": "[LTE_LEVEL_NAME_CIRCUSACTTHREE]",
+				"StageModule": "RTID(CarnivalStage@LevelModules)",
+				"StartingSun": 500
+			}
+		},
+		{
+			"aliases": [
+				"Hard_ChallengeModule"
+			],
+			"objclass": "StarChallengeModuleProperties",
+			"objdata": {
+				"Challenges": [
+					[
+						"RTID(Hard_ZombieDistance@CurrentLevel)"
+					]
+				],
+				"ChallengesAlwaysAvailable": true
+			}
+		},
+		{
+			"aliases": [
+				"Hard_ZombieDistance"
+			],
+			"objclass": "StarChallengeZombieDistanceProps",
+			"objdata": {
+				"TargetDistance": 2.5
+			}
+		},
+		{
+			"aliases": [
+				"SeedBank"
+			],
+			"objclass": "SeedBankProperties",
+			"objdata": {
+				"PlantExcludeList": [
+					"spearmint",
+					"peppermint",
+					"appeasemint",
+					"concealmint",
+					"filamint",
+					"wintermint",
+					"bombardmint",
+					"armamint",
+					"ailmint",
+					"reinforcemint",
+					"containmint",
+					"enchantmint",
+					"enchantmint",
+					"enforcemint",
+					"enlightenmint",
+					"blover"
+				],
+				"PresetPlantList": [
+					{
+						"Level": "10",
+						"PlantType": "sourshot"
+					},
+					{
+						"Level": -1,
+						"PlantType": "explodeovine"
+					}
+				],
+				"SelectionMethod": "chooser"
+			}
+		},
+		{
+			"aliases": [
+				"Hard_SeedBank"
+			],
+			"objclass": "SeedBankProperties",
+			"objdata": {
+				"PlantExcludeList": [
+					"spearmint",
+					"peppermint",
+					"appeasemint",
+					"concealmint",
+					"filamint",
+					"wintermint",
+					"bombardmint",
+					"armamint",
+					"ailmint",
+					"reinforcemint",
+					"containmint",
+					"enchantmint",
+					"enchantmint",
+					"enforcemint",
+					"enlightenmint",
+					"blover"
+				],
+				"PresetPlantList": [
+					{
+						"Level": "5",
+						"PlantType": "sourshot"
+					},
+					{
+						"Level": -1,
+						"PlantType": "pyrevine"
+					}
+				],
+				"SelectionMethod": "chooser"
+			}
+		},
+		{
+			"aliases": [
+				"FrozenPlantPlacement"
+			],
+			"objclass": "InitialPlantProperties",
+			"objdata": {
+				"InitialPlantPlacements": [
+					{
+						"GridX": 2,
+						"GridY": 1,
+						"Level": "4",
+						"TypeName": "explodeovine"
+					},
+					{
+						"GridX": 2,
+						"GridY": 3,
+						"Level": "4",
+						"TypeName": "explodeovine"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Hard_FrozenPlantPlacement"
+			],
+			"objclass": "InitialPlantProperties",
+			"objdata": {
+				"InitialPlantPlacements": [
+					{
+						"GridX": 2,
+						"GridY": 1,
+						"Level": "-1",
+						"TypeName": "pyrevine"
+					},
+					{
+						"GridX": 2,
+						"GridY": 3,
+						"Level": "-1",
+						"TypeName": "pyrevine"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"LevelEscalationModule"
+			],
+			"objclass": "LevelEscalationModuleProperties",
+			"objdata": {
+				"FlagCount": 3,
+				"PlantfoodToSpawnCount": 2,
+				"PointIncrementPerWave": 100,
+				"StartingPoints": 50,
+				"WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)",
+				"WavesPerFlag": 3,
+				"ZombiePool": [
+					"RTID(carnie@ZombieTypes)",
+					"RTID(carnie_armor1@ZombieTypes)",
+					"RTID(carnie_armor2@ZombieTypes)",
+					"RTID(bighead_balloon@ZombieTypes)"
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Gravestones"
+			],
+			"objclass": "GravestoneProperties",
+			"objdata": {
+				"GravestoneCount": 8,
+				"SpawnColumnEnd": 9,
+				"SpawnColumnStart": 4
+			}
+		},
+		{
+			"aliases": [
+				"WaveManagerProps"
+			],
+			"objclass": "WaveManagerProperties",
+			"objdata": {
+				"MaxNextWaveHealthPercentage": 0.9,
+				"MinNextWaveHealthPercentage": 0.8,
+				"Waves": [
+					[
+						"RTID(Wave1@CurrentLevel)"
+					],
+					[
+						"RTID(Wave2@CurrentLevel)"
+					],
+					[
+						"RTID(Wave3@CurrentLevel)"
+					],
+					[
+						"RTID(Wave4@CurrentLevel)"
+					],
+					[
+						"RTID(Wave5@CurrentLevel)"
+					],
+					[
+						"RTID(Wave6@CurrentLevel)"
+					],
+					[
+						"RTID(Wave7@CurrentLevel)"
+					],
+					[
+						"RTID(Wave8@CurrentLevel)"
+					]
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave1"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Row": "3",
+						"Type": "RTID(carnie@ZombieTypes)"
+					},
+					{
+						"Row": "3",
+						"Type": "RTID(carnie@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave2"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(carnie@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(carnie_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(carnie@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave3"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Row": "3",
+						"Type": "RTID(carnie@ZombieTypes)"
+					},
+					{
+						"Row": "3",
+						"Type": "RTID(carnie@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave4"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(carnie@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(carnie_armor1@ZombieTypes)"
+					},
+					{
+						"Row": "3",
+						"Type": "RTID(carnie@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave5"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(carnie@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(carnie_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(carnie@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave6"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Row": "2",
+						"Type": "RTID(carnie@ZombieTypes)"
+					},
+					{
+						"Row": "4",
+						"Type": "RTID(carnie@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave7"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(carnie@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(carnie@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave8"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(carnie_gargantuar@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Hard_LevelEscalationModule"
+			],
+			"objclass": "LevelEscalationModuleProperties",
+			"objdata": {
+				"FlagCount": 3,
+				"PlantfoodToSpawnCount": 2,
+				"PointIncrementPerWave": 150,
+				"StartingPoints": 150,
+				"WaveManagerProps": "RTID(Hard_WaveManagerProps@CurrentLevel)",
+				"WavesPerFlag": 3,
+				"ZombiePool": [
+					"RTID(carnie@ZombieTypes)",
+					"RTID(carnie_armor1@ZombieTypes)",
+					"RTID(carnie_armor2@ZombieTypes)",
+					"RTID(bighead_balloon@ZombieTypes)"
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Hard_Gravestones"
+			],
+			"objclass": "GravestoneProperties",
+			"objdata": {
+				"GravestoneCount": 8,
+				"SpawnColumnEnd": 9,
+				"SpawnColumnStart": 3
+			}
+		},
+		{
+			"aliases": [
+				"Hard_WaveManagerProps"
+			],
+			"objclass": "WaveManagerProperties",
+			"objdata": {
+				"MaxNextWaveHealthPercentage": 0.9,
+				"MinNextWaveHealthPercentage": 0.8,
+				"Waves": [
+					[
+						"RTID(Hard_Wave1@CurrentLevel)"
+					],
+					[
+						"RTID(Hard_Wave2@CurrentLevel)"
+					],
+					[
+						"RTID(Hard_Wave3@CurrentLevel)",
+						"RTID(Hard_Wave3StormEvent0@CurrentLevel)"
+					],
+					[
+						"RTID(Hard_Wave4@CurrentLevel)"
+					],
+					[
+						"RTID(Hard_Wave5@CurrentLevel)"
+					],
+					[
+						"RTID(Hard_Wave6@CurrentLevel)"
+					],
+					[
+						"RTID(Hard_Wave7@CurrentLevel)",
+						"RTID(Hard_Wave7StormEvent0@CurrentLevel)"
+					],
+					[
+						"RTID(Hard_Wave8@CurrentLevel)",
+						"RTID(Hard_Wave8StormEvent0@CurrentLevel)"
+					]
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Hard_Wave1"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Row": "3",
+						"Type": "RTID(carnie@ZombieTypes)"
+					},
+					{
+						"Row": "3",
+						"Type": "RTID(carnie_armor1@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Hard_Wave2"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(carnie_imp_split@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(carnie_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(carnie_imp_split@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Hard_Wave3"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Row": "1",
+						"Type": "RTID(carnie_imp_twins@ZombieTypes)"
+					},
+					{
+						"Row": "5",
+						"Type": "RTID(carnie_imp_twins@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Hard_Wave4"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Row": "1",
+						"Type": "RTID(carnie_imp_split@ZombieTypes)"
+					},
+					{
+						"Row": "2",
+						"Type": "RTID(carnie_imp_split@ZombieTypes)"
+					},
+					{
+						"Row": "3",
+						"Type": "RTID(carnie_imp_split@ZombieTypes)"
+					},
+					{
+						"Row": "4",
+						"Type": "RTID(carnie_imp_split@ZombieTypes)"
+					},
+					{
+						"Row": "5",
+						"Type": "RTID(carnie_imp_split@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Hard_Wave5"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(carnie_stiltwalker@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(carnie_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(carnie_stiltwalker@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Hard_Wave6"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Row": "2",
+						"Type": "RTID(carnie_imp_twins@ZombieTypes)"
+					},
+					{
+						"Row": "4",
+						"Type": "RTID(carnie_imp_twins@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Hard_Wave7"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(carnie_magician@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(carnie_magician@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Hard_Wave8"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(carnie_gargantuar@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Hard_Wave3StormEvent0"
+			],
+			"objclass": "StormZombieSpawnerProps",
+			"objdata": {
+				"ColumnEnd": 7,
+				"ColumnStart": 5,
+				"GroupSize": "2",
+				"TimeBetweenGroups": "2",
+				"Type": "sandstorm",
+				"Zombies": [
+					{
+						"Type": "RTID(dark_imp_dragon@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(carnie_imp_twins@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Hard_Wave7StormEvent0"
+			],
+			"objclass": "StormZombieSpawnerProps",
+			"objdata": {
+				"ColumnEnd": 5,
+				"ColumnStart": 4,
+				"GroupSize": "3",
+				"TimeBetweenGroups": "3",
+				"Type": "sandstorm",
+				"Zombies": [
+					{
+						"Type": "RTID(carnie_gargantuar@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(carnie_magician@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(carnie_stiltwalker@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Hard_Wave8StormEvent0"
+			],
+			"objclass": "StormZombieSpawnerProps",
+			"objdata": {
+				"ColumnEnd": 5,
+				"ColumnStart": 4,
+				"GroupSize": "2",
+				"TimeBetweenGroups": "3",
+				"Type": "sandstorm",
+				"Zombies": [
+					{
+						"Type": "RTID(carnie_magician@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(carnie_stiltwalker@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"NewWaves"
+			],
+			"objclass": "WaveManagerModuleProperties",
+			"objdata": {
+			}
+		}
+	],
+	"version": 1
+}

@@ -1,0 +1,1385 @@
+{
+	"objects": [
+		{
+			"aliases": [
+				"DailyQuestSchedule"
+			],
+			"objclass": "DailyQuestSchedule",
+			"objdata": {
+				"DailyQuestScheduleDefinitions": [
+					{
+						"DailyQuestDefinitions": [
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLANT_SEED_IN_ZEN_GARDEN_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLAY_SINGLE_RIFT_LEVEL_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WIN_SINGLE_JOUST_MATCH_DQ"
+							},
+							{
+								"CompletionRequirement": 5,
+								"Disabled": false,
+								"QuestID": "DAILY_5_ADVENTURE_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLAY_LEVEL_OF_THE_DAY_DQ"
+							},
+							{
+								"CompletionRequirement": 40,
+								"Disabled": false,
+								"QuestID": "COLLECT_SEED_PACKETS_40_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WATCH_1_AD_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "STORE_BUY_SKU_FREE_GIFT_DQ"
+							},
+							{
+								"CompletionRequirement": 8,
+								"Disabled": false,
+								"QuestID": "COMPLETE_ALL_DAILY_QUESTS_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WIN_POTW_LTE_LEVEL_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "USE_RAP_AND_WIN_LEVEL_DQ"
+							}
+						],
+						"EndDate": 1764201600,
+						"PlayerSegment": [
+							"Daily2_Rift_Players"
+						],
+						"StartDate": 1654041600,
+						"UniqueName": "Rift_PR"
+					},
+					{
+						"DailyQuestDefinitions": [
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLANT_SEED_IN_ZEN_GARDEN_DQ_BF"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLAY_SINGLE_RIFT_LEVEL_DQ_BF"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WIN_SINGLE_JOUST_MATCH_DQ_BF"
+							},
+							{
+								"CompletionRequirement": 5,
+								"Disabled": false,
+								"QuestID": "DAILY_5_ADVENTURE_DQ_BF"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLAY_LEVEL_OF_THE_DAY_DQ_BF"
+							},
+							{
+								"CompletionRequirement": 40,
+								"Disabled": false,
+								"QuestID": "COLLECT_SEED_PACKETS_40_DQ_BF"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WATCH_1_AD_DQ_BF"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "STORE_BUY_SKU_FREE_GIFT_DQ_BF"
+							},
+							{
+								"CompletionRequirement": 8,
+								"Disabled": false,
+								"QuestID": "COMPLETE_ALL_DAILY_QUESTS_DQ_BF"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WIN_POTW_LTE_LEVEL_DQ_BF"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "USE_RAP_AND_WIN_LEVEL_DQ_BF"
+							}
+						],
+						"EndDate": 1764806400,
+						"PlayerSegment": [
+							"Daily2_Rift_Players"
+						],
+						"StartDate": 1764288000,
+						"UniqueName": "RiftPlayerReady_BF"
+					},
+					{
+						"DailyQuestDefinitions": [
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLANT_SEED_IN_ZEN_GARDEN_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLAY_SINGLE_RIFT_LEVEL_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WIN_SINGLE_JOUST_MATCH_DQ"
+							},
+							{
+								"CompletionRequirement": 5,
+								"Disabled": false,
+								"QuestID": "DAILY_5_ADVENTURE_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLAY_LEVEL_OF_THE_DAY_DQ"
+							},
+							{
+								"CompletionRequirement": 40,
+								"Disabled": false,
+								"QuestID": "COLLECT_SEED_PACKETS_40_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WATCH_1_AD_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "STORE_BUY_SKU_FREE_GIFT_DQ"
+							},
+							{
+								"CompletionRequirement": 8,
+								"Disabled": false,
+								"QuestID": "COMPLETE_ALL_DAILY_QUESTS_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WIN_POTW_LTE_LEVEL_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "USE_RAP_AND_WIN_LEVEL_DQ"
+							}
+						],
+						"EndDate": 1766275200,
+						"PlayerSegment": [
+							"Daily2_Rift_Players"
+						],
+						"StartDate": 1764892800,
+						"UniqueName": "RiftPlayerReady_PostBF"
+					},
+					{
+						"DailyQuestDefinitions": [
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLANT_SEED_IN_ZEN_GARDEN_DQ_Dec25"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLAY_SINGLE_RIFT_LEVEL_DQ_Dec25"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WIN_SINGLE_JOUST_MATCH_DQ_Dec25"
+							},
+							{
+								"CompletionRequirement": 5,
+								"Disabled": false,
+								"QuestID": "DAILY_5_ADVENTURE_DQ_Dec25"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLAY_LEVEL_OF_THE_DAY_DQ_Dec25"
+							},
+							{
+								"CompletionRequirement": 40,
+								"Disabled": false,
+								"QuestID": "COLLECT_SEED_PACKETS_40_DQ_Dec25"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WATCH_1_AD_DQ_Dec25"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "STORE_BUY_SKU_FREE_GIFT_DQ_Dec25"
+							},
+							{
+								"CompletionRequirement": 8,
+								"Disabled": false,
+								"QuestID": "COMPLETE_ALL_DAILY_QUESTS_DQ_Dec25"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WIN_POTW_LTE_LEVEL_DQ_Dec25"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "USE_RAP_AND_WIN_LEVEL_DQ_Dec25"
+							}
+						],
+						"EndDate": 1767571200,
+						"PlayerSegment": [
+							"Daily2_Rift_Players"
+						],
+						"StartDate": 1766361600,
+						"UniqueName": "RiftPlayerReady_Dec"
+					},
+					{
+						"DailyQuestDefinitions": [
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLANT_SEED_IN_ZEN_GARDEN_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLAY_SINGLE_RIFT_LEVEL_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WIN_SINGLE_JOUST_MATCH_DQ"
+							},
+							{
+								"CompletionRequirement": 5,
+								"Disabled": false,
+								"QuestID": "DAILY_5_ADVENTURE_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLAY_LEVEL_OF_THE_DAY_DQ"
+							},
+							{
+								"CompletionRequirement": 40,
+								"Disabled": false,
+								"QuestID": "COLLECT_SEED_PACKETS_40_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WATCH_1_AD_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "STORE_BUY_SKU_FREE_GIFT_DQ"
+							},
+							{
+								"CompletionRequirement": 8,
+								"Disabled": false,
+								"QuestID": "COMPLETE_ALL_DAILY_QUESTS_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WIN_POTW_LTE_LEVEL_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "USE_RAP_AND_WIN_LEVEL_DQ"
+							}
+						],
+						"EndDate": 0,
+						"PlayerSegment": [
+							"Daily2_Rift_Players"
+						],
+						"StartDate": 0,
+						"UniqueName": "RiftPlayerReady_PostDec"
+					},
+					{
+						"DailyQuestDefinitions": [
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLANT_SEED_IN_ZEN_GARDEN_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WIN_SINGLE_JOUST_MATCH_DQ"
+							},
+							{
+								"CompletionRequirement": 5,
+								"Disabled": false,
+								"QuestID": "DAILY_5_ADVENTURE_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLAY_LEVEL_OF_THE_DAY_DQ"
+							},
+							{
+								"CompletionRequirement": 40,
+								"Disabled": false,
+								"QuestID": "COLLECT_SEED_PACKETS_40_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WATCH_1_AD_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "STORE_BUY_SKU_FREE_GIFT_DQ"
+							},
+							{
+								"CompletionRequirement": 7,
+								"Disabled": false,
+								"QuestID": "COMPLETE_ALL_DAILY_QUESTS_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WIN_POTW_LTE_LEVEL_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "USE_RAP_AND_WIN_LEVEL_DQ"
+							}
+						],
+						"EndDate": 1764201600,
+						"PlayerSegment": [
+							"Daily2_Arena_Players"
+						],
+						"StartDate": 1654041600,
+						"UniqueName": "Joust_PR"
+					},
+					{
+						"DailyQuestDefinitions": [
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLANT_SEED_IN_ZEN_GARDEN_DQ_BF"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WIN_SINGLE_JOUST_MATCH_DQ_BF"
+							},
+							{
+								"CompletionRequirement": 5,
+								"Disabled": false,
+								"QuestID": "DAILY_5_ADVENTURE_DQ_BF"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLAY_LEVEL_OF_THE_DAY_DQ_BF"
+							},
+							{
+								"CompletionRequirement": 40,
+								"Disabled": false,
+								"QuestID": "COLLECT_SEED_PACKETS_40_DQ_BF"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WATCH_1_AD_DQ_BF"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "STORE_BUY_SKU_FREE_GIFT_DQ_BF"
+							},
+							{
+								"CompletionRequirement": 7,
+								"Disabled": false,
+								"QuestID": "COMPLETE_ALL_DAILY_QUESTS_DQ_BF"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WIN_POTW_LTE_LEVEL_DQ_BF"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "USE_RAP_AND_WIN_LEVEL_DQ_BF"
+							}
+						],
+						"EndDate": 1764806400,
+						"PlayerSegment": [
+							"Daily2_Arena_Players"
+						],
+						"StartDate": 1764288000,
+						"UniqueName": "JoustPlayerReady_BF"
+					},
+					{
+						"DailyQuestDefinitions": [
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLANT_SEED_IN_ZEN_GARDEN_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WIN_SINGLE_JOUST_MATCH_DQ"
+							},
+							{
+								"CompletionRequirement": 5,
+								"Disabled": false,
+								"QuestID": "DAILY_5_ADVENTURE_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLAY_LEVEL_OF_THE_DAY_DQ"
+							},
+							{
+								"CompletionRequirement": 40,
+								"Disabled": false,
+								"QuestID": "COLLECT_SEED_PACKETS_40_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WATCH_1_AD_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "STORE_BUY_SKU_FREE_GIFT_DQ"
+							},
+							{
+								"CompletionRequirement": 7,
+								"Disabled": false,
+								"QuestID": "COMPLETE_ALL_DAILY_QUESTS_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WIN_POTW_LTE_LEVEL_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "USE_RAP_AND_WIN_LEVEL_DQ"
+							}
+						],
+						"EndDate": 1766275200,
+						"PlayerSegment": [
+							"Daily2_Arena_Players"
+						],
+						"StartDate": 1764892800,
+						"UniqueName": "JoustPlayerReady_PostBF"
+					},
+					{
+						"DailyQuestDefinitions": [
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLANT_SEED_IN_ZEN_GARDEN_DQ_Dec25"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WIN_SINGLE_JOUST_MATCH_DQ_Dec25"
+							},
+							{
+								"CompletionRequirement": 5,
+								"Disabled": false,
+								"QuestID": "DAILY_5_ADVENTURE_DQ_Dec25"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLAY_LEVEL_OF_THE_DAY_DQ_Dec25"
+							},
+							{
+								"CompletionRequirement": 40,
+								"Disabled": false,
+								"QuestID": "COLLECT_SEED_PACKETS_40_DQ_Dec25"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WATCH_1_AD_DQ_Dec25"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "STORE_BUY_SKU_FREE_GIFT_DQ_Dec25"
+							},
+							{
+								"CompletionRequirement": 7,
+								"Disabled": false,
+								"QuestID": "COMPLETE_ALL_DAILY_QUESTS_DQ_Dec25"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WIN_POTW_LTE_LEVEL_DQ_Dec25"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "USE_RAP_AND_WIN_LEVEL_DQ_Dec25"
+							}
+						],
+						"EndDate": 1767571200,
+						"PlayerSegment": [
+							"Daily2_Arena_Players"
+						],
+						"StartDate": 1766361600,
+						"UniqueName": "JoustPlayerReady_Dec"
+					},
+					{
+						"DailyQuestDefinitions": [
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLANT_SEED_IN_ZEN_GARDEN_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WIN_SINGLE_JOUST_MATCH_DQ"
+							},
+							{
+								"CompletionRequirement": 5,
+								"Disabled": false,
+								"QuestID": "DAILY_5_ADVENTURE_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLAY_LEVEL_OF_THE_DAY_DQ"
+							},
+							{
+								"CompletionRequirement": 40,
+								"Disabled": false,
+								"QuestID": "COLLECT_SEED_PACKETS_40_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WATCH_1_AD_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "STORE_BUY_SKU_FREE_GIFT_DQ"
+							},
+							{
+								"CompletionRequirement": 7,
+								"Disabled": false,
+								"QuestID": "COMPLETE_ALL_DAILY_QUESTS_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WIN_POTW_LTE_LEVEL_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "USE_RAP_AND_WIN_LEVEL_DQ"
+							}
+						],
+						"EndDate": 0,
+						"PlayerSegment": [
+							"Daily2_Arena_Players"
+						],
+						"StartDate": 0,
+						"UniqueName": "JoustPlayerReady_PostDec"
+					},
+					{
+						"DailyQuestDefinitions": [
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLANT_SEED_IN_ZEN_GARDEN_DQ"
+							},
+							{
+								"CompletionRequirement": 5,
+								"Disabled": false,
+								"QuestID": "DAILY_5_ADVENTURE_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLAY_LEVEL_OF_THE_DAY_DQ"
+							},
+							{
+								"CompletionRequirement": 40,
+								"Disabled": false,
+								"QuestID": "COLLECT_SEED_PACKETS_40_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WATCH_1_AD_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "STORE_BUY_SKU_FREE_GIFT_DQ"
+							},
+							{
+								"CompletionRequirement": 6,
+								"Disabled": false,
+								"QuestID": "COMPLETE_ALL_DAILY_QUESTS_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WIN_POTW_LTE_LEVEL_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "USE_RAP_AND_WIN_LEVEL_DQ"
+							}
+						],
+						"EndDate": 1764201600,
+						"PlayerSegment": [
+							"Daily2_Zen_Garden_Players"
+						],
+						"StartDate": 1654041600,
+						"UniqueName": "ZG_PR"
+					},
+					{
+						"DailyQuestDefinitions": [
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLANT_SEED_IN_ZEN_GARDEN_DQ_BF"
+							},
+							{
+								"CompletionRequirement": 5,
+								"Disabled": false,
+								"QuestID": "DAILY_5_ADVENTURE_DQ_BF"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLAY_LEVEL_OF_THE_DAY_DQ_BF"
+							},
+							{
+								"CompletionRequirement": 40,
+								"Disabled": false,
+								"QuestID": "COLLECT_SEED_PACKETS_40_DQ_BF"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WATCH_1_AD_DQ_BF"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "STORE_BUY_SKU_FREE_GIFT_DQ_BF"
+							},
+							{
+								"CompletionRequirement": 6,
+								"Disabled": false,
+								"QuestID": "COMPLETE_ALL_DAILY_QUESTS_DQ_BF"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WIN_POTW_LTE_LEVEL_DQ_BF"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "USE_RAP_AND_WIN_LEVEL_DQ_BF"
+							}
+						],
+						"EndDate": 1764806400,
+						"PlayerSegment": [
+							"Daily2_Zen_Garden_Players"
+						],
+						"StartDate": 1764288000,
+						"UniqueName": "ZenGardenPlayerReady_BF"
+					},
+					{
+						"DailyQuestDefinitions": [
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLANT_SEED_IN_ZEN_GARDEN_DQ"
+							},
+							{
+								"CompletionRequirement": 5,
+								"Disabled": false,
+								"QuestID": "DAILY_5_ADVENTURE_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLAY_LEVEL_OF_THE_DAY_DQ"
+							},
+							{
+								"CompletionRequirement": 40,
+								"Disabled": false,
+								"QuestID": "COLLECT_SEED_PACKETS_40_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WATCH_1_AD_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "STORE_BUY_SKU_FREE_GIFT_DQ"
+							},
+							{
+								"CompletionRequirement": 6,
+								"Disabled": false,
+								"QuestID": "COMPLETE_ALL_DAILY_QUESTS_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WIN_POTW_LTE_LEVEL_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "USE_RAP_AND_WIN_LEVEL_DQ"
+							}
+						],
+						"EndDate": 1766275200,
+						"PlayerSegment": [
+							"Daily2_Zen_Garden_Players"
+						],
+						"StartDate": 1764892800,
+						"UniqueName": "ZenGardenPlayerReady_PostBF"
+					},
+					{
+						"DailyQuestDefinitions": [
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLANT_SEED_IN_ZEN_GARDEN_DQ"
+							},
+							{
+								"CompletionRequirement": 5,
+								"Disabled": false,
+								"QuestID": "DAILY_5_ADVENTURE_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLAY_LEVEL_OF_THE_DAY_DQ"
+							},
+							{
+								"CompletionRequirement": 40,
+								"Disabled": false,
+								"QuestID": "COLLECT_SEED_PACKETS_40_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WATCH_1_AD_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "STORE_BUY_SKU_FREE_GIFT_DQ"
+							},
+							{
+								"CompletionRequirement": 6,
+								"Disabled": false,
+								"QuestID": "COMPLETE_ALL_DAILY_QUESTS_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WIN_POTW_LTE_LEVEL_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "USE_RAP_AND_WIN_LEVEL_DQ"
+							}
+						],
+						"EndDate": 1767571200,
+						"PlayerSegment": [
+							"Daily2_Zen_Garden_Players"
+						],
+						"StartDate": 1766361600,
+						"UniqueName": "ZenGardenPlayerReady_Dec"
+					},
+					{
+						"DailyQuestDefinitions": [
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLANT_SEED_IN_ZEN_GARDEN_DQ"
+							},
+							{
+								"CompletionRequirement": 5,
+								"Disabled": false,
+								"QuestID": "DAILY_5_ADVENTURE_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLAY_LEVEL_OF_THE_DAY_DQ"
+							},
+							{
+								"CompletionRequirement": 40,
+								"Disabled": false,
+								"QuestID": "COLLECT_SEED_PACKETS_40_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WATCH_1_AD_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "STORE_BUY_SKU_FREE_GIFT_DQ"
+							},
+							{
+								"CompletionRequirement": 6,
+								"Disabled": false,
+								"QuestID": "COMPLETE_ALL_DAILY_QUESTS_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WIN_POTW_LTE_LEVEL_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "USE_RAP_AND_WIN_LEVEL_DQ"
+							}
+						],
+						"EndDate": 0,
+						"PlayerSegment": [
+							"Daily2_Zen_Garden_Players"
+						],
+						"StartDate": 0,
+						"UniqueName": "ZenGardenPlayerReady_PostDec"
+					},
+					{
+						"DailyQuestDefinitions": [
+							{
+								"CompletionRequirement": 5,
+								"Disabled": false,
+								"QuestID": "DAILY_5_ADVENTURE_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLAY_LEVEL_OF_THE_DAY_DQ"
+							},
+							{
+								"CompletionRequirement": 40,
+								"Disabled": false,
+								"QuestID": "COLLECT_SEED_PACKETS_40_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WATCH_1_AD_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "STORE_BUY_SKU_FREE_GIFT_DQ"
+							},
+							{
+								"CompletionRequirement": 5,
+								"Disabled": false,
+								"QuestID": "COMPLETE_ALL_DAILY_QUESTS_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WIN_POTW_LTE_LEVEL_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "USE_RAP_AND_WIN_LEVEL_DQ"
+							}
+						],
+						"EndDate": 1764201600,
+						"PlayerSegment": [
+							"Daily2_Rent_A_Plant_Players"
+						],
+						"StartDate": 1654041600,
+						"UniqueName": "RAP_PR"
+					},
+					{
+						"DailyQuestDefinitions": [
+							{
+								"CompletionRequirement": 5,
+								"Disabled": false,
+								"QuestID": "DAILY_5_ADVENTURE_DQ_BF"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLAY_LEVEL_OF_THE_DAY_DQ_BF"
+							},
+							{
+								"CompletionRequirement": 40,
+								"Disabled": false,
+								"QuestID": "COLLECT_SEED_PACKETS_40_DQ_BF"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WATCH_1_AD_DQ_BF"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "STORE_BUY_SKU_FREE_GIFT_DQ_BF"
+							},
+							{
+								"CompletionRequirement": 5,
+								"Disabled": false,
+								"QuestID": "COMPLETE_ALL_DAILY_QUESTS_DQ_BF"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WIN_POTW_LTE_LEVEL_DQ_BF"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "USE_RAP_AND_WIN_LEVEL_DQ_BF"
+							}
+						],
+						"EndDate": 1764806400,
+						"PlayerSegment": [
+							"Daily2_Rent_A_Plant_Players"
+						],
+						"StartDate": 1764288000,
+						"UniqueName": "RentAPlantPlayerReady_BF"
+					},
+					{
+						"DailyQuestDefinitions": [
+							{
+								"CompletionRequirement": 5,
+								"Disabled": false,
+								"QuestID": "DAILY_5_ADVENTURE_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLAY_LEVEL_OF_THE_DAY_DQ"
+							},
+							{
+								"CompletionRequirement": 40,
+								"Disabled": false,
+								"QuestID": "COLLECT_SEED_PACKETS_40_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WATCH_1_AD_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "STORE_BUY_SKU_FREE_GIFT_DQ"
+							},
+							{
+								"CompletionRequirement": 5,
+								"Disabled": false,
+								"QuestID": "COMPLETE_ALL_DAILY_QUESTS_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WIN_POTW_LTE_LEVEL_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "USE_RAP_AND_WIN_LEVEL_DQ"
+							}
+						],
+						"EndDate": 1766275200,
+						"PlayerSegment": [
+							"Daily2_Rent_A_Plant_Players"
+						],
+						"StartDate": 1764892800,
+						"UniqueName": "RentAPlantPlayerReady_PostBF"
+					},
+					{
+						"DailyQuestDefinitions": [
+							{
+								"CompletionRequirement": 5,
+								"Disabled": false,
+								"QuestID": "DAILY_5_ADVENTURE_DQ_Dec25"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLAY_LEVEL_OF_THE_DAY_DQ_Dec25"
+							},
+							{
+								"CompletionRequirement": 40,
+								"Disabled": false,
+								"QuestID": "COLLECT_SEED_PACKETS_40_DQ_Dec25"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WATCH_1_AD_DQ_Dec25"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "STORE_BUY_SKU_FREE_GIFT_DQ_Dec25"
+							},
+							{
+								"CompletionRequirement": 5,
+								"Disabled": false,
+								"QuestID": "COMPLETE_ALL_DAILY_QUESTS_DQ_Dec25"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WIN_POTW_LTE_LEVEL_DQ_Dec25"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "USE_RAP_AND_WIN_LEVEL_DQ_Dec25"
+							}
+						],
+						"EndDate": 1767571200,
+						"PlayerSegment": [
+							"Daily2_Rent_A_Plant_Players"
+						],
+						"StartDate": 1766361600,
+						"UniqueName": "RAPlayerReady_Dec"
+					},
+					{
+						"DailyQuestDefinitions": [
+							{
+								"CompletionRequirement": 5,
+								"Disabled": false,
+								"QuestID": "DAILY_5_ADVENTURE_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLAY_LEVEL_OF_THE_DAY_DQ"
+							},
+							{
+								"CompletionRequirement": 40,
+								"Disabled": false,
+								"QuestID": "COLLECT_SEED_PACKETS_40_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WATCH_1_AD_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "STORE_BUY_SKU_FREE_GIFT_DQ"
+							},
+							{
+								"CompletionRequirement": 5,
+								"Disabled": false,
+								"QuestID": "COMPLETE_ALL_DAILY_QUESTS_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WIN_POTW_LTE_LEVEL_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "USE_RAP_AND_WIN_LEVEL_DQ"
+							}
+						],
+						"EndDate": 0,
+						"PlayerSegment": [
+							"Daily2_Rent_A_Plant_Players"
+						],
+						"StartDate": 0,
+						"UniqueName": "RAPPlayerReady_PostDec"
+					},
+					{
+						"DailyQuestDefinitions": [
+							{
+								"CompletionRequirement": 5,
+								"Disabled": false,
+								"QuestID": "DAILY_5_ADVENTURE_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLAY_LEVEL_OF_THE_DAY_DQ"
+							},
+							{
+								"CompletionRequirement": 40,
+								"Disabled": false,
+								"QuestID": "COLLECT_SEED_PACKETS_40_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WATCH_1_AD_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "STORE_BUY_SKU_FREE_GIFT_DQ"
+							},
+							{
+								"CompletionRequirement": 5,
+								"Disabled": false,
+								"QuestID": "COMPLETE_ALL_DAILY_QUESTS_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WIN_POTW_LTE_LEVEL_DQ"
+							}
+						],
+						"EndDate": 1764201600,
+						"PlayerSegment": [
+						],
+						"StartDate": 1654041600,
+						"UniqueName": "Default"
+					},
+					{
+						"DailyQuestDefinitions": [
+							{
+								"CompletionRequirement": 5,
+								"Disabled": false,
+								"QuestID": "DAILY_5_ADVENTURE_DQ_BF"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLAY_LEVEL_OF_THE_DAY_DQ_BF"
+							},
+							{
+								"CompletionRequirement": 40,
+								"Disabled": false,
+								"QuestID": "COLLECT_SEED_PACKETS_40_DQ_BF"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WATCH_1_AD_DQ_BF"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "STORE_BUY_SKU_FREE_GIFT_DQ_BF"
+							},
+							{
+								"CompletionRequirement": 5,
+								"Disabled": false,
+								"QuestID": "COMPLETE_ALL_DAILY_QUESTS_DQ_BF"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WIN_POTW_LTE_LEVEL_DQ_BF"
+							}
+						],
+						"EndDate": 1764806400,
+						"PlayerSegment": [
+						],
+						"StartDate": 1764288000,
+						"UniqueName": "Default_BF"
+					},
+					{
+						"DailyQuestDefinitions": [
+							{
+								"CompletionRequirement": 5,
+								"Disabled": false,
+								"QuestID": "DAILY_5_ADVENTURE_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLAY_LEVEL_OF_THE_DAY_DQ"
+							},
+							{
+								"CompletionRequirement": 40,
+								"Disabled": false,
+								"QuestID": "COLLECT_SEED_PACKETS_40_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WATCH_1_AD_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "STORE_BUY_SKU_FREE_GIFT_DQ"
+							},
+							{
+								"CompletionRequirement": 5,
+								"Disabled": false,
+								"QuestID": "COMPLETE_ALL_DAILY_QUESTS_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WIN_POTW_LTE_LEVEL_DQ"
+							}
+						],
+						"EndDate": 1766275200,
+						"PlayerSegment": [
+						],
+						"StartDate": 1764892800,
+						"UniqueName": "Default_PostBF"
+					},
+					{
+						"DailyQuestDefinitions": [
+							{
+								"CompletionRequirement": 5,
+								"Disabled": false,
+								"QuestID": "DAILY_5_ADVENTURE_DQ_Dec25"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLAY_LEVEL_OF_THE_DAY_DQ_Dec25"
+							},
+							{
+								"CompletionRequirement": 40,
+								"Disabled": false,
+								"QuestID": "COLLECT_SEED_PACKETS_40_DQ_Dec25"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WATCH_1_AD_DQ_Dec25"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "STORE_BUY_SKU_FREE_GIFT_DQ_Dec25"
+							},
+							{
+								"CompletionRequirement": 5,
+								"Disabled": false,
+								"QuestID": "COMPLETE_ALL_DAILY_QUESTS_DQ_Dec25"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WIN_POTW_LTE_LEVEL_DQ_Dec25"
+							}
+						],
+						"EndDate": 1767571200,
+						"PlayerSegment": [
+						],
+						"StartDate": 1766361600,
+						"UniqueName": "Default_Dec"
+					},
+					{
+						"DailyQuestDefinitions": [
+							{
+								"CompletionRequirement": 5,
+								"Disabled": false,
+								"QuestID": "DAILY_5_ADVENTURE_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "PLAY_LEVEL_OF_THE_DAY_DQ"
+							},
+							{
+								"CompletionRequirement": 40,
+								"Disabled": false,
+								"QuestID": "COLLECT_SEED_PACKETS_40_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WATCH_1_AD_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "STORE_BUY_SKU_FREE_GIFT_DQ"
+							},
+							{
+								"CompletionRequirement": 5,
+								"Disabled": false,
+								"QuestID": "COMPLETE_ALL_DAILY_QUESTS_DQ"
+							},
+							{
+								"CompletionRequirement": 1,
+								"Disabled": false,
+								"QuestID": "WIN_POTW_LTE_LEVEL_DQ"
+							}
+						],
+						"EndDate": 0,
+						"PlayerSegment": [
+						],
+						"StartDate": 0,
+						"UniqueName": "Default_PostDec"
+					}
+				]
+			}
+		}
+	],
+	"version": 1
+}

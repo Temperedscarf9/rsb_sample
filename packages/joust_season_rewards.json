@@ -1,0 +1,2063 @@
+{
+	"objects": [
+		{
+			"aliases": [
+				"Season69"
+			],
+			"objclass": "JoustSeasonRewards",
+			"objdata": {
+				"AlternateGrandPrize": {
+					"IsGrandPrize": true,
+					"Reward": {
+						"Award": "plantXP",
+						"AwardParam": "hotdate",
+						"AwardQuantity": 220
+					}
+				},
+				"ProgressionRewards": [
+					{
+						"Reward": {
+							"Award": "coins",
+							"AwardQuantity": 5000
+						},
+						"RewardThreshold": 5
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "hotdate",
+							"AwardQuantity": 30
+						},
+						"RewardThreshold": 15
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "bamboospartan",
+							"AwardQuantity": 30
+						},
+						"RewardThreshold": 30
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "spring_champion_2024",
+							"AwardQuantity": 10
+						},
+						"RewardThreshold": 60
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "jalapeno",
+							"AwardQuantity": 30
+						},
+						"RewardThreshold": 100
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "spring_champion_2024",
+							"AwardQuantity": 5
+						},
+						"RewardThreshold": 150
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "firepeashooter",
+							"AwardQuantity": 50
+						},
+						"RewardThreshold": 250
+					},
+					{
+						"IsGrandPrize": true,
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "jalapeno",
+							"AwardQuantity": 220
+						},
+						"RewardThreshold": 500
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "bamboospartan",
+							"AwardQuantity": 70
+						},
+						"RewardThreshold": 750
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "spring_champion_2024",
+							"AwardQuantity": 10
+						},
+						"RewardThreshold": 1000
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Season70"
+			],
+			"objclass": "JoustSeasonRewards",
+			"objdata": {
+				"AlternateGrandPrize": {
+					"IsGrandPrize": true,
+					"Reward": {
+						"Award": "plantXP",
+						"AwardParam": "mangofier",
+						"AwardQuantity": 150
+					}
+				},
+				"ProgressionRewards": [
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "mangofier",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 5
+					},
+					{
+						"Reward": {
+							"Award": "tickets",
+							"AwardQuantity": 5
+						},
+						"RewardThreshold": 15
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "mangofier",
+							"AwardQuantity": 40
+						},
+						"RewardThreshold": 30
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "free_joust_pinata_10",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 60
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "mangofier",
+							"AwardQuantity": 50
+						},
+						"RewardThreshold": 100
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "mangofier",
+							"AwardQuantity": 60
+						},
+						"RewardThreshold": 150
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "explosive_joust_pinata_armamint_10",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 200
+					},
+					{
+						"IsGrandPrize": true,
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "mangofier",
+							"AwardQuantity": 80
+						},
+						"RewardThreshold": 500
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "mangofier",
+							"AwardQuantity": 150
+						},
+						"RewardThreshold": 750
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "mangofier",
+							"AwardQuantity": 300
+						},
+						"RewardThreshold": 1000
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Season71"
+			],
+			"objclass": "JoustSeasonRewards",
+			"objdata": {
+				"AlternateGrandPrize": {
+					"IsGrandPrize": true,
+					"Reward": {
+						"Award": "plantXP",
+						"AwardParam": "blastspinner",
+						"AwardQuantity": 150
+					}
+				},
+				"ProgressionRewards": [
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "blastspinner",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 5
+					},
+					{
+						"Reward": {
+							"Award": "tickets",
+							"AwardQuantity": 5
+						},
+						"RewardThreshold": 15
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "blastspinner",
+							"AwardQuantity": 40
+						},
+						"RewardThreshold": 30
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "free_joust_pinata_10",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 60
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "blastspinner",
+							"AwardQuantity": 50
+						},
+						"RewardThreshold": 100
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "blastspinner",
+							"AwardQuantity": 60
+						},
+						"RewardThreshold": 150
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "containmint_joust_pinata_10",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 200
+					},
+					{
+						"IsGrandPrize": true,
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "blastspinner",
+							"AwardQuantity": 80
+						},
+						"RewardThreshold": 500
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "blastspinner",
+							"AwardQuantity": 150
+						},
+						"RewardThreshold": 750
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "blastspinner",
+							"AwardQuantity": 300
+						},
+						"RewardThreshold": 1000
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Season72"
+			],
+			"objclass": "JoustSeasonRewards",
+			"objdata": {
+				"AlternateGrandPrize": {
+					"IsGrandPrize": true,
+					"Reward": {
+						"Award": "plantXP",
+						"AwardParam": "hurrikale",
+						"AwardQuantity": 220
+					}
+				},
+				"ProgressionRewards": [
+					{
+						"Reward": {
+							"Award": "coins",
+							"AwardQuantity": 5000
+						},
+						"RewardThreshold": 5
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "hurrikale",
+							"AwardQuantity": 30
+						},
+						"RewardThreshold": 15
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "shinevine",
+							"AwardQuantity": 30
+						},
+						"RewardThreshold": 30
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "spring_champion_2024",
+							"AwardQuantity": 10
+						},
+						"RewardThreshold": 60
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "shrinkingviolet",
+							"AwardQuantity": 30
+						},
+						"RewardThreshold": 100
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "spring_champion_2024",
+							"AwardQuantity": 5
+						},
+						"RewardThreshold": 150
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "gloomvine",
+							"AwardQuantity": 50
+						},
+						"RewardThreshold": 250
+					},
+					{
+						"IsGrandPrize": true,
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "shrinkingviolet",
+							"AwardQuantity": 220
+						},
+						"RewardThreshold": 500
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "shinevine",
+							"AwardQuantity": 70
+						},
+						"RewardThreshold": 750
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "spring_champion_2024",
+							"AwardQuantity": 10
+						},
+						"RewardThreshold": 1000
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Season73"
+			],
+			"objclass": "JoustSeasonRewards",
+			"objdata": {
+				"AlternateGrandPrize": {
+					"IsGrandPrize": true,
+					"Reward": {
+						"Award": "plantXP",
+						"AwardParam": "doomshroom",
+						"AwardQuantity": 150
+					}
+				},
+				"ProgressionRewards": [
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "doomshroom",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 5
+					},
+					{
+						"Reward": {
+							"Award": "tickets",
+							"AwardQuantity": 5
+						},
+						"RewardThreshold": 15
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "doomshroom",
+							"AwardQuantity": 40
+						},
+						"RewardThreshold": 30
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "free_joust_pinata_10",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 60
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "doomshroom",
+							"AwardQuantity": 50
+						},
+						"RewardThreshold": 100
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "doomshroom",
+							"AwardQuantity": 60
+						},
+						"RewardThreshold": 150
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "explosive_joust_pinata_10",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 200
+					},
+					{
+						"IsGrandPrize": true,
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "doomshroom",
+							"AwardQuantity": 80
+						},
+						"RewardThreshold": 500
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "doomshroom",
+							"AwardQuantity": 150
+						},
+						"RewardThreshold": 750
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "doomshroom",
+							"AwardQuantity": 300
+						},
+						"RewardThreshold": 1000
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Season74"
+			],
+			"objclass": "JoustSeasonRewards",
+			"objdata": {
+				"AlternateGrandPrize": {
+					"IsGrandPrize": true,
+					"Reward": {
+						"Award": "plantXP",
+						"AwardParam": "blazeleaf",
+						"AwardQuantity": 150
+					}
+				},
+				"ProgressionRewards": [
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "blazeleaf",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 5
+					},
+					{
+						"Reward": {
+							"Award": "tickets",
+							"AwardQuantity": 5
+						},
+						"RewardThreshold": 15
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "blazeleaf",
+							"AwardQuantity": 40
+						},
+						"RewardThreshold": 30
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "free_joust_pinata_10",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 60
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "blazeleaf",
+							"AwardQuantity": 50
+						},
+						"RewardThreshold": 100
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "blazeleaf",
+							"AwardQuantity": 60
+						},
+						"RewardThreshold": 150
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "fire_joust_pinata_10",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 200
+					},
+					{
+						"IsGrandPrize": true,
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "blazeleaf",
+							"AwardQuantity": 80
+						},
+						"RewardThreshold": 500
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "blazeleaf",
+							"AwardQuantity": 150
+						},
+						"RewardThreshold": 750
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "blazeleaf",
+							"AwardQuantity": 300
+						},
+						"RewardThreshold": 1000
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Season75"
+			],
+			"objclass": "JoustSeasonRewards",
+			"objdata": {
+				"AlternateGrandPrize": {
+					"IsGrandPrize": true,
+					"Reward": {
+						"Award": "plantXP",
+						"AwardParam": "frostbonnet",
+						"AwardQuantity": 150
+					}
+				},
+				"ProgressionRewards": [
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "frostbonnet",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 5
+					},
+					{
+						"Reward": {
+							"Award": "tickets",
+							"AwardQuantity": 5
+						},
+						"RewardThreshold": 15
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "frostbonnet",
+							"AwardQuantity": 40
+						},
+						"RewardThreshold": 30
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "free_joust_pinata_10",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 60
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "frostbonnet",
+							"AwardQuantity": 50
+						},
+						"RewardThreshold": 100
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "frostbonnet",
+							"AwardQuantity": 60
+						},
+						"RewardThreshold": 150
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "cold_joust_pinata_10",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 200
+					},
+					{
+						"IsGrandPrize": true,
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "frostbonnet",
+							"AwardQuantity": 80
+						},
+						"RewardThreshold": 500
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "frostbonnet",
+							"AwardQuantity": 150
+						},
+						"RewardThreshold": 750
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "frostbonnet",
+							"AwardQuantity": 300
+						},
+						"RewardThreshold": 1000
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Season76"
+			],
+			"objclass": "JoustSeasonRewards",
+			"objdata": {
+				"AlternateGrandPrize": {
+					"IsGrandPrize": true,
+					"Reward": {
+						"Award": "plantXP",
+						"AwardParam": "znakelily",
+						"AwardQuantity": 150
+					}
+				},
+				"ProgressionRewards": [
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "znakelily",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 5
+					},
+					{
+						"Reward": {
+							"Award": "tickets",
+							"AwardQuantity": 5
+						},
+						"RewardThreshold": 15
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "znakelily",
+							"AwardQuantity": 40
+						},
+						"RewardThreshold": 30
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "free_joust_pinata_10",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 60
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "znakelily",
+							"AwardQuantity": 50
+						},
+						"RewardThreshold": 100
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "znakelily",
+							"AwardQuantity": 60
+						},
+						"RewardThreshold": 150
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "enchantmint_joust_pinata_10",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 200
+					},
+					{
+						"IsGrandPrize": true,
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "znakelily",
+							"AwardQuantity": 80
+						},
+						"RewardThreshold": 500
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "znakelily",
+							"AwardQuantity": 150
+						},
+						"RewardThreshold": 750
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "znakelily",
+							"AwardQuantity": 300
+						},
+						"RewardThreshold": 1000
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Season77"
+			],
+			"objclass": "JoustSeasonRewards",
+			"objdata": {
+				"AlternateGrandPrize": {
+					"IsGrandPrize": true,
+					"Reward": {
+						"Award": "plantXP",
+						"AwardParam": "sweetheartsnare",
+						"AwardQuantity": 150
+					}
+				},
+				"ProgressionRewards": [
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "sweetheartsnare",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 5
+					},
+					{
+						"Reward": {
+							"Award": "tickets",
+							"AwardQuantity": 5
+						},
+						"RewardThreshold": 15
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "sweetheartsnare",
+							"AwardQuantity": 40
+						},
+						"RewardThreshold": 30
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "free_joust_pinata_10",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 60
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "sweetheartsnare",
+							"AwardQuantity": 50
+						},
+						"RewardThreshold": 100
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "sweetheartsnare",
+							"AwardQuantity": 60
+						},
+						"RewardThreshold": 150
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "spearmint_joust_pinata_10",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 200
+					},
+					{
+						"IsGrandPrize": true,
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "sweetheartsnare",
+							"AwardQuantity": 80
+						},
+						"RewardThreshold": 500
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "sweetheartsnare",
+							"AwardQuantity": 150
+						},
+						"RewardThreshold": 750
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "sweetheartsnare",
+							"AwardQuantity": 300
+						},
+						"RewardThreshold": 1000
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Season78"
+			],
+			"objclass": "JoustSeasonRewards",
+			"objdata": {
+				"AlternateGrandPrize": {
+					"IsGrandPrize": true,
+					"Reward": {
+						"Award": "plantXP",
+						"AwardParam": "hammeruit",
+						"AwardQuantity": 150
+					}
+				},
+				"ProgressionRewards": [
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "hammeruit",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 5
+					},
+					{
+						"Reward": {
+							"Award": "tickets",
+							"AwardQuantity": 5
+						},
+						"RewardThreshold": 15
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "hammeruit",
+							"AwardQuantity": 40
+						},
+						"RewardThreshold": 30
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "free_joust_pinata_10",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 60
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "hammeruit",
+							"AwardQuantity": 50
+						},
+						"RewardThreshold": 100
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "hammeruit",
+							"AwardQuantity": 60
+						},
+						"RewardThreshold": 150
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "free_joust_pinata_enforcemint_10",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 200
+					},
+					{
+						"IsGrandPrize": true,
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "hammeruit",
+							"AwardQuantity": 80
+						},
+						"RewardThreshold": 500
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "hammeruit",
+							"AwardQuantity": 150
+						},
+						"RewardThreshold": 750
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "hammeruit",
+							"AwardQuantity": 300
+						},
+						"RewardThreshold": 1000
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Season79"
+			],
+			"objclass": "JoustSeasonRewards",
+			"objdata": {
+				"AlternateGrandPrize": {
+					"IsGrandPrize": true,
+					"Reward": {
+						"Award": "plantXP",
+						"AwardParam": "aloe",
+						"AwardQuantity": 220
+					}
+				},
+				"ProgressionRewards": [
+					{
+						"Reward": {
+							"Award": "coins",
+							"AwardQuantity": 5000
+						},
+						"RewardThreshold": 5
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "aloe",
+							"AwardQuantity": 30
+						},
+						"RewardThreshold": 15
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "dartichoke",
+							"AwardQuantity": 30
+						},
+						"RewardThreshold": 30
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "champion_2023",
+							"AwardQuantity": 10
+						},
+						"RewardThreshold": 60
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "bamboospartan",
+							"AwardQuantity": 30
+						},
+						"RewardThreshold": 100
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "champion_2023",
+							"AwardQuantity": 5
+						},
+						"RewardThreshold": 150
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "beansprout",
+							"AwardQuantity": 50
+						},
+						"RewardThreshold": 250
+					},
+					{
+						"IsGrandPrize": true,
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "bamboospartan",
+							"AwardQuantity": 220
+						},
+						"RewardThreshold": 500
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "dartichoke",
+							"AwardQuantity": 70
+						},
+						"RewardThreshold": 750
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "champion_2023",
+							"AwardQuantity": 10
+						},
+						"RewardThreshold": 1000
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Season80"
+			],
+			"objclass": "JoustSeasonRewards",
+			"objdata": {
+				"AlternateGrandPrize": {
+					"IsGrandPrize": true,
+					"Reward": {
+						"Award": "plantXP",
+						"AwardParam": "cornfetti",
+						"AwardQuantity": 150
+					}
+				},
+				"ProgressionRewards": [
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "cornfetti",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 5
+					},
+					{
+						"Reward": {
+							"Award": "tickets",
+							"AwardQuantity": 5
+						},
+						"RewardThreshold": 15
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "cornfetti",
+							"AwardQuantity": 40
+						},
+						"RewardThreshold": 30
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "free_joust_pinata_10",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 60
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "cornfetti",
+							"AwardQuantity": 50
+						},
+						"RewardThreshold": 100
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "cornfetti",
+							"AwardQuantity": 60
+						},
+						"RewardThreshold": 150
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "explosive_joust_pinata_armamint_10",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 200
+					},
+					{
+						"IsGrandPrize": true,
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "cornfetti",
+							"AwardQuantity": 80
+						},
+						"RewardThreshold": 500
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "cornfetti",
+							"AwardQuantity": 150
+						},
+						"RewardThreshold": 750
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "cornfetti",
+							"AwardQuantity": 300
+						},
+						"RewardThreshold": 1000
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Season81"
+			],
+			"objclass": "JoustSeasonRewards",
+			"objdata": {
+				"AlternateGrandPrize": {
+					"IsGrandPrize": true,
+					"Reward": {
+						"Award": "plantXP",
+						"AwardParam": "seashooter",
+						"AwardQuantity": 150
+					}
+				},
+				"ProgressionRewards": [
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "seashooter",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 5
+					},
+					{
+						"Reward": {
+							"Award": "tickets",
+							"AwardQuantity": 5
+						},
+						"RewardThreshold": 15
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "seashooter",
+							"AwardQuantity": 40
+						},
+						"RewardThreshold": 30
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "free_joust_pinata_10",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 60
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "seashooter",
+							"AwardQuantity": 50
+						},
+						"RewardThreshold": 100
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "seashooter",
+							"AwardQuantity": 60
+						},
+						"RewardThreshold": 150
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "free_joust_pinata_appeasemint_10",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 200
+					},
+					{
+						"IsGrandPrize": true,
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "seashooter",
+							"AwardQuantity": 80
+						},
+						"RewardThreshold": 500
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "seashooter",
+							"AwardQuantity": 150
+						},
+						"RewardThreshold": 750
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "seashooter",
+							"AwardQuantity": 300
+						},
+						"RewardThreshold": 1000
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Season82"
+			],
+			"objclass": "JoustSeasonRewards",
+			"objdata": {
+				"AlternateGrandPrize": {
+					"IsGrandPrize": true,
+					"Reward": {
+						"Award": "plantXP",
+						"AwardParam": "ultomato",
+						"AwardQuantity": 220
+					}
+				},
+				"ProgressionRewards": [
+					{
+						"Reward": {
+							"Award": "coins",
+							"AwardQuantity": 5000
+						},
+						"RewardThreshold": 5
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "ultomato",
+							"AwardQuantity": 30
+						},
+						"RewardThreshold": 15
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "sundewtangler",
+							"AwardQuantity": 30
+						},
+						"RewardThreshold": 30
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "champion_2023",
+							"AwardQuantity": 10
+						},
+						"RewardThreshold": 60
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "solartomato",
+							"AwardQuantity": 30
+						},
+						"RewardThreshold": 100
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "champion_2023",
+							"AwardQuantity": 5
+						},
+						"RewardThreshold": 150
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "electricpeel",
+							"AwardQuantity": 50
+						},
+						"RewardThreshold": 250
+					},
+					{
+						"IsGrandPrize": true,
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "solartomato",
+							"AwardQuantity": 220
+						},
+						"RewardThreshold": 500
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "sundewtangler",
+							"AwardQuantity": 70
+						},
+						"RewardThreshold": 750
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "champion_2023",
+							"AwardQuantity": 10
+						},
+						"RewardThreshold": 1000
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Season83"
+			],
+			"objclass": "JoustSeasonRewards",
+			"objdata": {
+				"AlternateGrandPrize": {
+					"IsGrandPrize": true,
+					"Reward": {
+						"Award": "plantXP",
+						"AwardParam": "devourbloom",
+						"AwardQuantity": 150
+					}
+				},
+				"ProgressionRewards": [
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "devourbloom",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 5
+					},
+					{
+						"Reward": {
+							"Award": "tickets",
+							"AwardQuantity": 5
+						},
+						"RewardThreshold": 15
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "devourbloom",
+							"AwardQuantity": 40
+						},
+						"RewardThreshold": 30
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "free_joust_pinata_10",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 60
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "devourbloom",
+							"AwardQuantity": 50
+						},
+						"RewardThreshold": 100
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "devourbloom",
+							"AwardQuantity": 60
+						},
+						"RewardThreshold": 150
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "free_joust_pinata_enforcemint_10",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 200
+					},
+					{
+						"IsGrandPrize": true,
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "devourbloom",
+							"AwardQuantity": 80
+						},
+						"RewardThreshold": 500
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "devourbloom",
+							"AwardQuantity": 150
+						},
+						"RewardThreshold": 750
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "devourbloom",
+							"AwardQuantity": 300
+						},
+						"RewardThreshold": 1000
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Season84"
+			],
+			"objclass": "JoustSeasonRewards",
+			"objdata": {
+				"AlternateGrandPrize": {
+					"IsGrandPrize": true,
+					"Reward": {
+						"Award": "plantXP",
+						"AwardParam": "sourshot",
+						"AwardQuantity": 150
+					}
+				},
+				"ProgressionRewards": [
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "sourshot",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 5
+					},
+					{
+						"Reward": {
+							"Award": "tickets",
+							"AwardQuantity": 5
+						},
+						"RewardThreshold": 15
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "sourshot",
+							"AwardQuantity": 40
+						},
+						"RewardThreshold": 30
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "free_joust_pinata_10",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 60
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "sourshot",
+							"AwardQuantity": 50
+						},
+						"RewardThreshold": 100
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "sourshot",
+							"AwardQuantity": 60
+						},
+						"RewardThreshold": 150
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "containmint_joust_pinata_10",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 200
+					},
+					{
+						"IsGrandPrize": true,
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "sourshot",
+							"AwardQuantity": 80
+						},
+						"RewardThreshold": 500
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "sourshot",
+							"AwardQuantity": 150
+						},
+						"RewardThreshold": 750
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "sourshot",
+							"AwardQuantity": 300
+						},
+						"RewardThreshold": 1000
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Season85"
+			],
+			"objclass": "JoustSeasonRewards",
+			"objdata": {
+				"AlternateGrandPrize": {
+					"IsGrandPrize": true,
+					"Reward": {
+						"Award": "plantXP",
+						"AwardParam": "iceshroom",
+						"AwardQuantity": 220
+					}
+				},
+				"ProgressionRewards": [
+					{
+						"Reward": {
+							"Award": "coins",
+							"AwardQuantity": 5000
+						},
+						"RewardThreshold": 5
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "iceshroom",
+							"AwardQuantity": 30
+						},
+						"RewardThreshold": 15
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "nightcap",
+							"AwardQuantity": 30
+						},
+						"RewardThreshold": 30
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "champion_2023",
+							"AwardQuantity": 10
+						},
+						"RewardThreshold": 60
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "guardshroom",
+							"AwardQuantity": 30
+						},
+						"RewardThreshold": 100
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "champion_2023",
+							"AwardQuantity": 5
+						},
+						"RewardThreshold": 150
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "scaredyshroom",
+							"AwardQuantity": 50
+						},
+						"RewardThreshold": 250
+					},
+					{
+						"IsGrandPrize": true,
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "guardshroom",
+							"AwardQuantity": 220
+						},
+						"RewardThreshold": 500
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "nightcap",
+							"AwardQuantity": 70
+						},
+						"RewardThreshold": 750
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "champion_2023",
+							"AwardQuantity": 10
+						},
+						"RewardThreshold": 1000
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Season86"
+			],
+			"objclass": "JoustSeasonRewards",
+			"objdata": {
+				"AlternateGrandPrize": {
+					"IsGrandPrize": true,
+					"Reward": {
+						"Award": "plantXP",
+						"AwardParam": "brainstem",
+						"AwardQuantity": 150
+					}
+				},
+				"ProgressionRewards": [
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "brainstem",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 5
+					},
+					{
+						"Reward": {
+							"Award": "tickets",
+							"AwardQuantity": 5
+						},
+						"RewardThreshold": 15
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "brainstem",
+							"AwardQuantity": 40
+						},
+						"RewardThreshold": 30
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "free_joust_pinata_10",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 60
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "brainstem",
+							"AwardQuantity": 50
+						},
+						"RewardThreshold": 100
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "brainstem",
+							"AwardQuantity": 60
+						},
+						"RewardThreshold": 150
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "enchantmint_joust_pinata_10",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 200
+					},
+					{
+						"IsGrandPrize": true,
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "brainstem",
+							"AwardQuantity": 80
+						},
+						"RewardThreshold": 500
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "brainstem",
+							"AwardQuantity": 150
+						},
+						"RewardThreshold": 750
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "brainstem",
+							"AwardQuantity": 300
+						},
+						"RewardThreshold": 1000
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Season87"
+			],
+			"objclass": "JoustSeasonRewards",
+			"objdata": {
+				"AlternateGrandPrize": {
+					"IsGrandPrize": true,
+					"Reward": {
+						"Award": "plantXP",
+						"AwardParam": "lemonaid",
+						"AwardQuantity": 150
+					}
+				},
+				"ProgressionRewards": [
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "lemonaid",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 5
+					},
+					{
+						"Reward": {
+							"Award": "tickets",
+							"AwardQuantity": 5
+						},
+						"RewardThreshold": 15
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "lemonaid",
+							"AwardQuantity": 40
+						},
+						"RewardThreshold": 30
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "free_joust_pinata_10",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 60
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "lemonaid",
+							"AwardQuantity": 50
+						},
+						"RewardThreshold": 100
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "lemonaid",
+							"AwardQuantity": 60
+						},
+						"RewardThreshold": 150
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "sun_joust_pinata_10",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 200
+					},
+					{
+						"IsGrandPrize": true,
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "lemonaid",
+							"AwardQuantity": 80
+						},
+						"RewardThreshold": 500
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "lemonaid",
+							"AwardQuantity": 150
+						},
+						"RewardThreshold": 750
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "lemonaid",
+							"AwardQuantity": 300
+						},
+						"RewardThreshold": 1000
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Season88"
+			],
+			"objclass": "JoustSeasonRewards",
+			"objdata": {
+				"AlternateGrandPrize": {
+					"IsGrandPrize": true,
+					"Reward": {
+						"Award": "plantXP",
+						"AwardParam": "boingsetta",
+						"AwardQuantity": 300
+					}
+				},
+				"ProgressionRewards": [
+					{
+						"Reward": {
+							"Award": "coins",
+							"AwardQuantity": 5000
+						},
+						"RewardThreshold": 5
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "boingsetta",
+							"AwardQuantity": 35
+						},
+						"RewardThreshold": 15
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "inferno",
+							"AwardQuantity": 40
+						},
+						"RewardThreshold": 30
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "champion_2023",
+							"AwardQuantity": 15
+						},
+						"RewardThreshold": 60
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "meteorflower",
+							"AwardQuantity": 40
+						},
+						"RewardThreshold": 100
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "champion_2023",
+							"AwardQuantity": 10
+						},
+						"RewardThreshold": 150
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "iceweed",
+							"AwardQuantity": 80
+						},
+						"RewardThreshold": 250
+					},
+					{
+						"IsGrandPrize": true,
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "meteorflower",
+							"AwardQuantity": 250
+						},
+						"RewardThreshold": 500
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "inferno",
+							"AwardQuantity": 140
+						},
+						"RewardThreshold": 750
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "champion_2023",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 1000
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Season89"
+			],
+			"objclass": "JoustSeasonRewards",
+			"objdata": {
+				"AlternateGrandPrize": {
+					"IsGrandPrize": true,
+					"Reward": {
+						"Award": "plantXP",
+						"AwardParam": "rose",
+						"AwardQuantity": 150
+					}
+				},
+				"ProgressionRewards": [
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "rose",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 5
+					},
+					{
+						"Reward": {
+							"Award": "tickets",
+							"AwardQuantity": 5
+						},
+						"RewardThreshold": 15
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "rose",
+							"AwardQuantity": 40
+						},
+						"RewardThreshold": 30
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "free_joust_pinata_10",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 60
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "rose",
+							"AwardQuantity": 50
+						},
+						"RewardThreshold": 100
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "rose",
+							"AwardQuantity": 60
+						},
+						"RewardThreshold": 150
+					},
+					{
+						"Reward": {
+							"Award": "pinata",
+							"AwardParam": "enchantmint_joust_pinata_10",
+							"AwardQuantity": 20
+						},
+						"RewardThreshold": 200
+					},
+					{
+						"IsGrandPrize": true,
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "rose",
+							"AwardQuantity": 80
+						},
+						"RewardThreshold": 500
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "rose",
+							"AwardQuantity": 150
+						},
+						"RewardThreshold": 750
+					},
+					{
+						"Reward": {
+							"Award": "plantXP",
+							"AwardParam": "rose",
+							"AwardQuantity": 300
+						},
+						"RewardThreshold": 1000
+					}
+				]
+			}
+		}
+	],
+	"version": 1
+}

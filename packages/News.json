@@ -1,0 +1,521 @@
+{
+	"version": 1,
+	"objects": [
+		{
+			"aliases": [
+				"NewsData"
+			],
+			"objclass": "SettingsNewsData",
+			"objdata": {
+				"NewsDataEntries": [
+					{
+						"Date": 1765774800,
+						"LocalizedData": {
+							"en": {
+								"Text": "Fall head over heels for the latest update! Zomboss is here with his love-struck zombie crew not to spread love, but for your brainz! Can your plants fend off their romantic ruckus? \n\nNEW PLANT:\nRose – Early Access 1/12/26 - 1/25/26\n\nARENA:\nHoliday Championship – 12/29/25 - 1/25/26\nRose Season – 1/26/26 - 2/22/26\n\nTHYMED EVENTS:\nMGP Adventures – 1/12/26 - 2/1/26\nVALENBRAINZ – 2/2/26 - 2/22/26\n\nUPDATES:\nNew piñatas with guaranteed reward!\nBrainstem tuning and balance fixes!\nBug Fixes, and more!\n\nHoliday Hustle: Double the Fun! (Dec 22 – Jan 5)\n The holidays are sprouting bonuses everywhere—so gear up, dig in, and let the rewards rain down like snow-peas in a blizzard!\nQuest Frenzy\n Daily and Epic Quests are going full turbo with 2x rewards all event long.\n Complete more, grow faster, and watch those prize meters bloom!\nLOD Boost\n Lighting up the night with 2x rewards for the entire event duration.\nA great moment to pile on rewards before the event winds down!\nArena Mayhem\n The zombies won’t know what hit ’em—\nFaster Battles: Gauntlet cooldowns reduced from 4h to 2h\nLemon Aid Season (Week 4): Up to 2x milestone rewards\nChampionship Season (Week 1): Up to 3x milestone rewards\nKick off the new year with boosted loot, zero downtime, and maximum plant-powered mayhem!\n Log in daily and make the most of this limited-time holiday bloom-fest!"
+							},
+							"de": {
+								"Text": "Verliebe dich ins neueste Update! Zomboss und seine liebestrunkene Zombiehorde sind wieder da – und sie wollen dein Hirn. Können deine Pflanzen ihre Avancen abwehren? \n\nNEUE PFLANZE:\nRosie: Vorabzugriff vom 12.01.–25.01.26\n\nARENA:\nFeiertags-Meisterschaft vom 29.12.25–25.01.26\nRosies Saison vom 26.01.–22.02.26\n\nZEITLICH BEGRENZTE EVENTS:\nMGP-Abenteuer vom 12.01.–01.02.26\nVALENTHIRNSTAG vom 02.02.–22.02.26\n\nUPDATES:\nNeue Piñatas mit garantierter Belohnung\nHirnstamm-Balancing\nBugfixes und mehr\n\nFesttagsfreude: Doppelter Spaß! (22. Dez. – 5. Jan.)\n  Zu den Festtagen sprießen die Boni – also rüste dich aus, grab dich ein und lass es Belohnungen schneien wie Hagelzuckererbsen!\n Quest-Raserei\n  Bei den täglichen und epischen Aufträgen gibt es über das gesamte Event hinweg turbomäßig doppelte Belohnungen.\n  Schließe mehr Aufträge ab, werde schnell stärker und treib die Preisanzeige in die Höhe!\n „Rasen der Verdammnis“-Boost\n  Erhelle die Nacht mit doppelten Belohnungen über die gesamte Eventdauer.\n Nutze diese Chance und häufe Belohnungen an.\n Arena-Wahnsinn\n  Die Zombies werden nicht wissen, was sie getroffen hat ...\n Schnellere Kämpfe: Handschuh-Abklingzeiten von 4 auf 2 Stunden verkürzt\n Zitronella-Saison (Woche 4): Bis zu 2-fache Meilenstein-Belohnungen\n Meisterschaftssaison (Woche 1): Bis zu 3-fache Meilenstein-Belohnungen\n Starte mit besserer Beute, null Wartezeiten und maximalem Pflanzen-Chaos ins neue Jahr!\n  Logge dich täglich ein für diese zeitlich begrenzten Festtagsfreuden!"
+							},
+							"es": {
+								"Text": "¡Enamórate de esta actualización! ¡Dr. Zombi y sus zombis no quieren robarte el corazón, sino el cerebro! ¿Podrán tus plantas evitar este flechazo? \n\nNUEVA PLANTA:\nRosa – Acceso anticipado: 12/1/26 - 25/1/26\n\nARENA:\nCampeonato festivo: 29/12/25 - 25/1/26\nTemporada de Rosa: 26/1/26 - 22/2/26\n\nEVENTOS POR TIEMPO LIMITADO:\nAventuras de MGT: 12/1/26 - 1/2/26\nVALENCEREBROZ: 2/2/2/26 - 22/2/26\n\nACTUALIZACIONES:\n¡Piñatas con recompensa asegurada!\n¡Correcciones de equilibrio!\n¡Solución de errores y más!\n\nAjetreo festivo: ¡doble diversión! (del 22 de diciembre al 5 de enero)\n  En las fiestas brotan bonificaciones por todas partes; ¡equípate, escarba y deja que las recompensas lluevan como Hielaguisantes en plena ventisca!\n Frenesí de misiones\n  Las misiones diarias y épicas están pillando velocidad con el doble de recompensas durante toda la duración del evento.\n  ¡Completa más, potencia tu crecimiento y verás florecer los indicadores de premios!\n Mejora de Patio de la perdición\n  Ilumina la noche con el doble de recompensas durante toda la duración del evento.\n ¡Es el momento de acumular recompensas antes de que el viento se las lleve!\n Caos en la arena\n  Los zombis no sabrán ni por dónde les llueven los ataques...\n Batallas más rápidas: el tiempo de espera de los guanteletes se reduce de 4 a 2 horas.\n Temporada de Ayuda limonera (semana 4): hasta el doble de recompensas de hito\n Temporada de campeonatos (semana 1): hasta el triple de recompensas de hito\n ¡Empieza el año con un botín mejorado, cero tiempos muertos y máxima locura vegetal!\n  ¡Inicia sesión a diario y aprovecha al máximo por tiempo limitado el festival de verdor de estas fechas!"
+							},
+							"fr": {
+								"Text": "Succombez à la dernière mise à jour ! Zomboss débarque avec ses zombies affamés ! Vos plantes résisteront-elles à ces revenants romantiques ? \n\nNOUVELLE PLANTE :\nRose – Accès anticipé, 12/01 - 25/01\n\nARÈNE :\nChampionnat des fêtes, 29/12 - 25/01\nSaison de Rose, 26/01 - 22/02\n\nÉVÉNEMENTS À DURÉE LIMITÉE :\nAventures de Méga-Pois à répétition, 12/01 - 01/02\nCERVELLENTIN, 02/02 - 22/02\n\nMISE À JOUR :\nPiñatas inédites avec récompense garantie !\nRééquilibrage de Corticus !\nCorrections et plus encore !\n\nFêtes de fin d'année : deux fois plus fou ! (du 22 décembre au 5 janvier)\n  Pendant les fêtes, les bonus poussent comme du chiendent : équipez-vous et retranchez-vous, les récompenses vont pleuvoir comme des pois geleurs dans une tempête de neige !\n Frénésie de quêtes\n  Les quêtes épiques et quotidiennes passent le turbo avec 2 fois plus de récompenses tout au long de l'événement.\n  Terminez plus de quêtes pour pousser plus vite et regardez fleurir votre jauge de récompenses !\n Bonus Niveau du jour\n  Illuminez la nuit avec 2 fois plus de récompenses pendant toute la durée de l'événement.\n C'est le moment idéal pour accumuler des récompenses avant la fin de l'événement !\n Chaos dans l'Arène\n  Les zombies ne vont pas comprendre ce qui leur arrive !\n Batailles plus rapides : temps de recharge du Défi réduit de 4 h à 2 h\n Saison de Citron-aide (Semaine 4) : jusqu'à 2 fois plus de récompenses de jalon\n Saison du championnat (Semaine 1) : jusqu'à 3 fois plus de récompenses de jalon\n Démarrez la nouvelle année avec du butin boosté, aucun temps mort et un chaos végétal maximum !\n  Connectez-vous tous les jours pour participer à cette fiesta à durée limitée pour les fêtes de fin d'année !"
+							},
+							"it": {
+								"Text": "Innamorati dell'ultimo aggiornamento! Zombotron e gli zombi stravedono per i cervelli! Le tue piante respingeranno le loro romantiche bravate? \n\nNUOVA PIANTA:\nRosa: acc. anticipato 12/1/26 - 25/1/26\n\nARENA:\nCamp. festivo: 29/12/25 - 25/1/26\nStag. della rosa: 26/1/26 - 22/2/26\n\nEVENTI A \"TIMO\" LIMITATO:\nAvv. mega mitragliasemi: 12/1/26 - 1/2/26\nSAN CERVELLINO: 2/2/26 - 22/2/26\n\nAGGIORNAMENTI:\nNuove piñata con premio garantito!\nMessa a punto cervellotica e bilanciamento!\nCorrezione di bug e altro!\n\nTrambusto festivo: doppio divertimento! (22 dicembre - 5 gennaio)\n  Le feste fanno sbocciare bonus ovunque, quindi preparati, tuffati e fai piovere le ricompense come la sparabrina in una tormenta!\n Frenesia di missioni\n  Le missioni giornaliere ed epiche hanno messo il turbo, con ricompense doppie per tutto l'evento.\n  Completa di più, coltiva più velocemente e guarda sbocciare i premi!\n Incremento PdS\n  Illumina la notte con ricompense doppie per l'intera durata dell'evento.\n Un'ottima occasione per accumulare ricompense prima che l'evento termini!\n Caos nell'Arena\n  Gli zombi non se ne accorgeranno neanche...\n Battaglie più veloci: tempi di ricarica dei Guanti d'arme ridotti da 4 a 2 ore\n Stagione del limone di soccorso (settimana 4): fino al doppio delle ricompense traguardo\n Stagione campionato (settimana 1): fino al triplo delle ricompense traguardo\n Inizia l'anno nuovo con bottino potenziato, zero tempo di pausa e caos botanico al massimo!\n  Accedi ogni giorno e sfrutta al massimo questo periodo festivo a tempo limitato!"
+							},
+							"pt": {
+								"Text": "\"Encante-se pela próx. atualização! O Zumbão está com sua turma não para espalhar o amor, mas por mioloz! As plantas acabarão com o romantismo? \n\nNOVA PLANTA:\nRosa – Acesso ant. de 12/01/26 a 25/01/26\n\nARENA:\nCamp. de Fim de Ano - De 29/12/25 a 25/01/26\nTemp. da Rosa – De 26/01/26 a 22/02/26\n\nEVENTOS CRONOTEMPERADOS:\nAv. da Megametralhervilha – De 12/01/26 a 01/02/26\nSÃO MIOLIM – De 02/02/26 a 22/02/26\n\nATUALIZAÇÕES:\nNovas piñatas premiadas!\nAjuste do Broto de Miolo!\nConsertos de bugs e mais!\"\n\nFim de ano frenético: diversão em dobro! (de 22 de dezembro a 5 de janeiro)\n O fim de ano está brotando bônus em todo o lugar, então equipe-se, cavuque e deixe cair prêmios como Gelervilhas na nevasca!\n Frenesi de missões\n Missões épicas e diárias turbinadas com o dobro de prêmios durante o evento.\n Complete mais, cresça mais rápido e veja como florescem os medidores de prêmios!\n Reforço do nível do dia\n Iluminando a noite com o dobro de prêmios durante o evento inteiro.\n Ótimo momento para acumular prêmios antes do fim do evento!\n Caos da arena\n Os zumbis nem vão perceber o que aconteceu...\n Batalhas mais rápidas: redução da reativação de Manopla de 4h para 2h\n Temporada do Limonácido (Semana 4): até o dobro de prêmios de meta\n Temporada do Campeonato (Semana 1): até o triplo de prêmios de meta\n Comece o ano novo com reforço de itens, sem interrupções e o máximo do caos com plantas!\n Entre diariamente e aproveite ao máximo o florescimento por tempo limitado do fim de ano!"
+							}
+						}
+					},
+					{
+						"Date": 1762146000,
+						"LocalizedData": {
+							"en": {
+								"Text": "Get ready for festive fun & feasting frenzies! Zomboss is stirring up holiday havoc, from food-fueled frays to merry mischief on the frosty lawn. Will your plants rise to the occasion, heal the hurt, & serve up victory before the zombies gobble it all up?\n\nNew Plant\n\nLemon-Aid – Early Access 11/17/25 - 11/30/25\n\nArena\n\nLemon-Aid Season – 12/1/25 - 12/28/25\n\nHoliday Championship – 12/29/25 - 1/25/26\n\nThymed Events\n\nFood Fight – 11/17/25 - 12/7/25\n\nFeastivus – 12/08/25 - 1/11/26"
+							},
+							"de": {
+								"Text": "Freu dich auf fröhlich-verfressene Festtage! Süßer die Hirne nie klingeln – Zomboss hat diesen Winter einiges vor. Also, keine Zeit für Besinnlichkeit! Sind deine Pflanzen bereit, den Untoten eins auf die Mütze zu geben?\n \n Neue Pflanze\n \n Zitronella – Vorab-Zugriff vom 17.11. bis 30.11.25\n \n Arena\n \n Zitronella-Saison – 01.12. bis 28.12.25\n \n Feiertagsmeisterschaft – 29.12.25 bis 25.01.26\n \n Zeitlich begrenzte Events\n \n Essensschlacht – 27.11. bis 07.12.25\n \n Feastivus – 08.12.25 bis 11.01.26"
+							},
+							"es": {
+								"Text": "¡Prepárate para la fiesta y el festín! Dr. Zombi está sembrando el caos, desde peleas de comida a fechorías en el patio. ¿Harán tus plantas florecer la victoria antes de que los zombis devoren todo?\n \n Nueva planta\n \n Ayuda limonera – Acceso anticipado del 17/11/25 al 30/11/25\n \n Arena\n \n Temporada de Ayuda limonera del 1/12/25 al 28/12/25\n \n Campeonato festivo del 29/12/25 al 25/1/26\n \n Eventos por tiempo limitado\n \n Pelea de comida del 17/11/25 al 7/12/25\n \n Festivus del 08/12/25 al 11/1/26"
+							},
+							"fr": {
+								"Text": "Préparez-vous pour une frénésie festive ! Batailles de nourriture ou joyeuses farces sur le gazon gelé, Zomboss sème le chaos pendant les fêtes ! Saurez-vous menez vos plantes à la victoire, panser vos blessures et repousser les zombies ?\n \n Nouvelle plante\n \n Citron-aide – Accès anticipé - 17/11 au 30/11\n \n Arène\n \n Saison Citron-aide – 01/12 au 28/12\n \n Championnat des fêtes – 29/12 au 25/01\n \n Événements à durée limitée\n \n Bataille de nourriture – 17/11 au 07/12\n \n Feastivus – 08/12 au 11/01"
+							},
+							"it": {
+								"Text": "Divertimento festivo e banchetti frenetici! Zombotron scatena caos festivo tra battaglie culinarie e dispetti sul prato innevato. Riusciranno le piante a farsi valere e vincere prima che gli zombi divorino tutto?\n \n Nuova pianta\n \n Limone di soccorso: accesso anticipato 17/11/25 - 30/11/25\n \n Arena\n \n Stagione Limone di soccorso: 1/12/25 - 28/12/25\n \n Campionato festivo: 29/12/25 - 25/1/26\n \n Eventi a \"timo\" limitato\n \n Battaglia del cibo: 17/11/25 - 7/12/25\n \n Feastivus: 8/12/25 - 11/1/26"
+							},
+							"pt": {
+								"Text": "Prepare-se para um grande banquete! O Zumbão está causando nas festas, desde brigas regadas a comida até travessuras no gramado congelado. Suas plantas estarão à altura da ocasião, e servirão a vitória antes que os zumbis devorem tudo?\n \n Nova planta\n \n Limonácido - Acesso antec. - 17/11 a 30/11\n \n Arena\n \n Temp. Limonácido - 01/12 e 28/12\n \n Camp. de Fim de Ano - 29/12/2025 a 25/01/2026\n \n Eventos Cronotemperados\n \n Guerra de Comida - 17/11 a 07/12\n \n Festivus –  08/12/2025 a 11/01/2026"
+							}
+						}
+					},
+					{
+						"Date": 1758517200,
+						"LocalizedData": {
+							"en": {
+								"Text": "Get ready, gentle-plants! In Plants vs. Zombies 2!, Zomboss swaps brains for big tops. Circus chaos and spooky shadows await. Can your plants outsmart the mayhem maestro and his kooky crew?\n\nNew Plants\n- Brain Stem - Early Access 10/20 - 11/02\n\nArena\n- Fall Champions - 10/06 - 11/02\n- Brain Stem Season  - 11/03 - 11/30\n\nThymed Event\n- The Big Top Extravaganza - 10/06- 10/26\n- Lawn of Doom - 10/27 - 11/16\n\nBug Fix\n-Rewarded Videos fixed. Watch ads & claim your rewards again!"
+							},
+							"de": {
+								"Text": "Sei bereit für eine Show bei Plants vs. Zombies 2! Zomboss und sein Hinterhof-Zirkus sind zurück. Komm auf die Gartenparty und hilf den Pfl., den Zirkusdir. und seine untote Truppe zu besiegen.\n\nNeue Pfl.\n- Hirnstamm-Vorabzugriff: 20.10.–2.11.\n\nArena\n- Herbstmeisterschaft: 6.10.–2.11.\n- Hirnstamm-Saison: 3.11.–30.11.\n\nZeitl. begrenztes Event\n- Zirkuszelt-Spektakel: 6.10.–26.10.\n- Rasen d. Verdammnis: 27.10.–16.11.\n\nFehlerbehebung\n-Bel.-videos repariert. Schau dir Anzeigen an und hol dir Bel.!"
+							},
+							"es": {
+								"Text": "¡Llega el espectáculo! Dr. Zombi cambia los cerebros por un caos circense donde te esperan sombras terroríficas. ¿Podrás burlar a esta troupe?\n\nNueva planta\n- Tronco encefálico: Acceso anticipado 20/10 - 02/11\n\nArena\n- Campeonato de otoño: 06/10 - 02/11\n- Temporada de Tronco encefálico: 03/11 - 30/11\n\nEventos por tiempo limitado\n- Fantasía del Circo: 06/10 - 26/10\n- Patio de la perdición: 27/10 - 16/11\n\nCorrección de errores\n- Videos con recompensas arreglados. ¡Reclámalas de nuevo!"
+							},
+							"fr": {
+								"Text": "Admirez le spectacle ! L’ambiance est à la fête macabre alors que Zomboss jongle avec le cirque du chaos. Vos plantes réussiront-elles à le vaincre ?\n\nNouvelles plantes\n- Corticus - Accès anticipé : 20/10 - 02/11\n\nArène\n- Champions d'automne : 06/10 - 02/11\n- Saison de Corticus : 03/11 - 30/11\n\nÉv. à durée limitée\n- Chapiteau en folie : 06/10 - 26/10\n- Gazon de la mort : 27/10 - 16/11\n\nCorrection de bug\n-Vidéos récompensées corrigées. Regardez des pubs et réclamez vos récomp. à nouveau!"
+							},
+							"it": {
+								"Text": "In Plants vs. Zombies 2!, Zombotron crea caos circense e ombre spettrali infestano il prato! Le piante saranno all'altezza?\n\nNuove piante\n- Cervellotica - Accesso anticipato: 20/10 - 02/11\n\nArena\n- Campionato autunnale: 06/10 - 02/11\n- Stagione della Cervellotica: 03/11 - 30/11\n\nEventi a \"\"timo\"\" limitato\n- Tendone della stravaganza: 06/10 - 26/10\n- Prato della sventura: 27/10 - 16/11\n\nCorrezione di bug\n-Video ricompensati sistemati. Guarda gli annunci e reclama di nuovo le ricompense!"
+							},
+							"pt": {
+								"Text": "Res-plantável público, o Zumbão está criando caos circense no Plants vs. Zombies 2! Sombras aterrorizantes vagam no gramado. Suas plantas podem superar esse desafio?\n\nNovas plantas\n- Broto de Miolo - Ac. Ant. - 20/10 a 02/11\n\nArena\n- Campeões de Outono - 06/10 a 02/11\n- Temp. Broto de Miolo - 03/11 a 30/11\n\nEvento Cronotemperado\n- Espetáculo do Toldão - 06/10 a 26/10\n- Gramado da Ruína - 27/10 a 16/11\n\nCorreção de bug\n- Vídeos recomp. corrigidos. Veja anúncios e receba recomp. novamente!"
+							}
+						}
+					},
+					{
+						"Date": 1754888400,
+						"LocalizedData": {
+							"en": {
+								"Text": "Tombstones galore! Zomboss is at it again, raising his zombie hordes and going all out on the plants with his undead army! Prepare to battle against his horde, and a never ending tombstone menace in the latest update of Plants vs. Zombies 2!\n\nNew Plants\n- Sour Shot - Early Access 08/25 - 09/07\n\nArena\n- Sour Shot Season - 09/08 - 10/05\n\nThymed Event\n- Tombastic Adventures! - 08/25 - 09/14\n- Harvest Festival - 09/15 - 10/05"
+							},
+							"de": {
+								"Text": "Grabsteine ohne Ende! Zomboss versucht es schon wieder – erweckt neue Zombiehorden zum Leben und hetzt seine untote Armee auf die Pflanzen! Mach dich im neuesten Update für Plants vs. Zombies 2 bereit, eine nicht enden wollende Grabstein-Bedrohung zu bekämpfen!\n \n Neue Pflanzen\n - Sauerschuss - Vorab-Zugriff vom 25.08. - 07.09.\n \n Arena\n - Sauerschuss-Saison vom 08.09. - 05.10.\n \n Zeitlich begrenztes Event\n - Gruftig-kultige Abenteuer! - 25.08. - 14.09.\n - Ernte-Festival vom 15.09. - 05.10."
+							},
+							"es": {
+								"Text": "¡Lápidas a raudales! ¡Dr. Zombi vuelve a la carga con todo alzando a su ejército de no muertos contra las plantas! ¡Prepárate para enfrentarte a sus hordas y la amenaza de una tumba infinita en la última actualización de Plants vs. Zombies 2!\n \n Nuevas plantas\n - Agriazote: acceso anticipado del 25/08 al 07/09\n \n Arena\n - Temporada de Agriazote del 08/09 al 05/10\n \n Evento de Tomillo tiempillo\n - Aventuras tumbásticas del 25/08 al 14/09\n - Festival de la cosecha del 15/09 al 10/05"
+							},
+							"fr": {
+								"Text": "Des pierres tombales à foison ! Zomboss revient à la tête d'une horde de zombies pour déraciner les plantes ! Préparez-vous à combattre son armée et une infinité de pierres tombales dans cette nouvelle mise à jour pour Plants vs. Zombies 2 !\n \n Nouvelles plantes\n - Maïs amer - Accès anticipé du 25/08 au 07/09\n \n Arène\n - Saison de Maïs amer - Du 08/09 au 05/10\n \n Événement à durée limitée\n - Aventures tombastiques ! - Du 25/08 au 14/09\n - Festival de la moisson - Du 15/09 au 05/10"
+							},
+							"it": {
+								"Text": "Lapidi a profusione! Siamo alle solite con Zombotron, pronto a sguinzagliare il suo esercito di non morti contro le piante! Preparati ad affrontare la sua orda e una minaccia infinita tra le lapidi nell'ultimo aggiornamento di Plants vs. Zombies 2!\n \n Nuove piante\n - Acetosella: accesso anticipato dal 25/08 al 07/09\n \n Arena\n - Stagione dell'acetosella: dall'08/09 al 05/10\n \n Eventi a \"timo\" limitato\n - Avventure tombastiche: dal 25/08 al 14/09\n - Festival del raccolto: dal 15/09 al 05/10"
+							},
+							"pt": {
+								"Text": "Covas para todo lado! O Zumbão está de volta, criando hordas zumbis e atacando as plantas com seu exército de mortos-vivos! Prepare-se para combater a horda dele, além de uma ameaça infinita de covas na mais recente atualização de Plants vs. Zombies 2!\n \n Novas plantas\n - Disparo Azedo - Acesso antecipado - 25/08 a 07/09\n \n Arena\n - Temporada Disparo Azedo - 08/09 a 05/10\n \n Evento Cronotemperado\n - Aventuras Tumbásticas! - 25/08 a 14/09\n - Festival da Colheita - 15/09 - 05/10"
+							}
+						}
+					},
+					{
+						"Date": 1751259600,
+						"LocalizedData": {
+							"en": {
+								"Text": "Zomboss is trading his suit for swim trunks, stirring up chaos on the sunny shores and causing a beachy brouhaha! Can your plants can handle his wacky, sun-soaked shenanigans in the latest update of Plants vs. Zombies 2?\n\nNew Plants\n- Devour bloom - Early Access 07/28 - 08/10\n\nArena\n- Devour Bloom Season - 08/11 - 09/07\n- Sour Shot Season - 09/08 - 10/05\n\nThymed Event\n- Big Beach Brawl - 07/14- 07/27\n- Lawnbowl - 08/04 - 08/17"
+							},
+							"de": {
+								"Text": "Hat der einen Sonnenstich? Zomboss hat seinen Anzug gegen die Badehose eingetauscht und will den Strand ins Chaos stürzen! Können deine Pflanzen seinem strahlenden Irrsinn widerstehen? Finde es heraus – im neuesten Update für Plants vs. Zombies 2!\n \n Neue Pflanzen\n - Schlingblüte: Vorabzugriff vom 28.07.–10.08.\n \n Arena\n - Schlingblüte-Saison: 11.08.–07.09.\n - Sauerschuss-Saison: 08.09.–05.10.\n \n Zeitlich begrenztes Event\n - Große Strandprügelei: 14.–27. Juli\n - Rasen-Bowl: 04.08.–17.08."
+							},
+							"es": {
+								"Text": "¡Dr. Zombi se enfunda el bañador, desatando el caos en la soleada costa y suscitando pitorreo playero! ¿Podrán tus plantas lidiar con sus disparatadas y estivales ocurrencias en la última actualización de Plants vs. Zombies 2?\n \n Nuevas plantas\n - Devoraflor: acceso anticipado del 28/07 al 10/08\n \n Arena\n - Temporada de Devoraflor del 11/08 al 07/09\n - Temporada de Agriazote del 08/09 al 05/10\n \n Evento de Tomillo tiempillo\n - Gran pelea playera del 14/07 al 27/07\n - Patiobol del 04/08 al 17/08"
+							},
+							"fr": {
+								"Text": "Zomboss échange son costume contre un maillot de bain pour semer le chaos et provoquer la pagaille à la plage ! Vos plantes pourront-elles contrecarrer ses plans dans cette mise à jour ensoleillée pour Plants vs. Zombies 2 ?\n \n Nouvelles plantes\n - Monstrofleur - Accès anticipé du 28/07 au 10/08\n \n Arène\n - Saison de Monstrofleur - Du 11/08 au 07/09\n - Saison de Maïs amer - Du 08/09 au 05/10\n \n Événement à durée limitée\n - Baston des plages - Du 14/07 au 27/07\n - Gazonball - Du 04/08 au 17/08"
+							},
+							"it": {
+								"Text": "Zombotron si mette il costume da bagno, scatenando caos, zuffe e baraonde sulla spiaggia! Riusciranno le tue piante a gestire le sue folli bravate in riva al mare nell'ultimo aggiornamento di Plants vs. Zombies 2?\n \n Nuove piante\n -Divorafior: accesso anticipato dal 28/07 al 10/08\n \n Arena\n -Stagione della divorafior dall'11/08 al 07/09\n -Stagione dell'acetosella dall'08/09 al 05/10\n \n Evento a \"timo\" limitato\n -Grande rissa sulla spiaggia dal 14/07 al 27/07\n -Lawnbowl dal 04/08 al 17/08"
+							},
+							"pt": {
+								"Text": "O Zumbão trocou o traje formal pela sunga de banho para levar o caos ao litoral ensolarado e causar na praia! Será que as plantas podem lidar com as travessuras bronzeadas do chefe zumbi na atualização mais recente de Plants vs. Zombies 2?\n \n Novas plantas\n - Devora-flora - Acesso antecipado - 28/07 a 10/08\n \n Arena\n - Temporada Devora-Flora - 11/08 a 07/09\n - Temporada Disparo Azedo - 08/09 a 05/10\n \n Evento Cronotemperado\n - Grande Duelo da Praia - 14/07 a 27/07\n - Gramabol - 04/08 a 17/08"
+							}
+						}
+					},
+					{
+						"Date": 1747630800,
+						"LocalizedData": {
+							"en": {
+								"Text": "Zomboss is running a tight ship with its corporate project and there is no time to worry about the summer heat. Check on your plants to see how are they dealing with Zomboss's sinister plans in the latest update of Plants vs. Zombies 2!\n\nNew Plants\n- Seashooter - Early Access 06/02 - 06/15\n\nArena\n- Corn-fetti Season - 05/19 - 06/16\n- Seashooter Season - 06/16 - 07/14\n\nThymed Event\n- ZCorp Takeover - 06/03 - 06/15\n- Summer Nights - 06/23 - 07/06"
+							},
+							"de": {
+								"Text": "Zomboss führt ein straffes Regiment bei seinem neuesten Projekt – da bleibt kaum Zeit, über die Sommerhitze zu jammern. Schau, wie deine Pflanzen Zomboss' finstere Pläne zu kontern versuchen – im neuesten Update zu Plants vs. Zombies 2.\n\nNeue Pflanzen\n- Seekanone – Vorab-Zugriff vom 02.06.–15.06.\n\nArena\n- Kornfetti-Kolben-Saison vom 19.05.– 16.06.\n- Seekanonen-Saison vom 16.06.–14.07.\n\nZeitlich begrenztes Event\n- ZCorp-Übernahme vom 03.06.– 15.06.\n- Sommernächte vom 23.06.– 06.07."
+							},
+							"es": {
+								"Text": "Dr. Zombi dirige su proyecto con mano dura y no hay tiempo para pensar en el calor estival. ¡Mira cómo lidian tus plantas con los malvados planes de Dr. Zombi en la última actualización de Plants vs. Zombies 2!\n\nNuevas plantas\n- Lanzamarino: acceso anticipado del 02/06 al 15/06\n\nArena\n- Temporada de Mazorfeti del 19/05 al 16/06\n- Temporada de Lanzamarino del 16/06 al 14/07\n\nEvento de Tomillo tiempillo\n- Adquisición de ZCorp del 03/06 al 15/06\n- Noches de verano del 23/06 al 06/07"
+							},
+							"fr": {
+								"Text": "Pour Zomboss, les affaires, c'est du sérieux ! Vague de chaleur ou pas, ses zombies doivent trimer sans relâche ! Aidez vos plantes à lutter contre les projets de Zomboss dans cette mise à jour pour Plants vs. Zombies 2 !\n\nNouvelles plantes\n- Pisto-marin : accès anticipé du 02/06 au 15/06\n\nArène\n- Saison de Pop-maïs, du 19/05 au 16/06\n- Saison de Pisto-marin, du 16/06 au 14/07\n\nÉvénement à durée limitée\n- À la conquête de ZCorp, du 03/06 au 15/06\n- Nuits d'été, du 23/06 au 07/06."
+							},
+							"it": {
+								"Text": "Zombotron tiene tutti in riga con il suo progetto aziendale e non ha tempo per badare al caldo estivo. Scopri in che modo le tue piante stanno affrontando i piani sinistri di Zombotron nell'ultimo aggiornamento di Plants vs. Zombies 2!\n\nNuove piante\n- Sparasemi marina: accesso anticipato 02/06 - 15/06.\n\nArena\n-Stagione del coriando-mais, 19/5 - 16/6\n- Stagione della sparasemi marina, 16/06 - 14/07\n\nEventi a \"timo\" limitato\n- Supremazia ZCorp, 03/06 - 15/06\n- Notti estive, 23/06 - 06/07"
+							},
+							"pt": {
+								"Text": "O Zumbão está focado em seu projeto da corporação e não está se preocupando com o calor do verão. Veja como as plantas lidam com os planos do Zumbão na atualização mais recente de Plants vs. Zombies 2!\n\nNovas plantas\n- Disparervilha do mar - Acesso antecipado - 02/06 a 15/06\n\nArena\n- Temporada Canhão do Milhão - 19/05 a 16/06\n- Temporada Disparervilha do mar - 16/06 a 14/07\n\nEvento Cronotemperado\n- Dominação da ZCorp - 03/06 a 15/06\n- Noites de Férias - 23/06 a 06/07"
+							}
+						}
+					},
+					{
+						"Date": 1744002000,
+						"LocalizedData": {
+							"en": {
+								"Text": "With summer upon us, things are getting even more fiery as Zomboss's masterpiece rises again! Pull through and get ready for Dave's Birthdayz Party celebration in the latest update of Plants vs Zombies 2.\n\nNew Plants\n- Corn-fetti Popper - Early Access 05/05 - 05/18\n\nArena\n- Spring Championship - 04/21 - 05/19\n- Corn-fetti Popper Season - 05/19 - 06/16\n\nThymed Event\n- The Zombosseum - 04/21 - 05/04\n- Birthdayz Party - 05/07 - 05/25"
+							},
+							"de": {
+								"Text": "Der Sommer naht –  und wird feuriger denn je, denn Zomboss' Meisterwerk ist zurück. Mach dich bereit und feiere Daves Geburtztagsparty beim neuesten Update für Plants vs. Zombies 2.\n\nNeue Pflanzen\n- Kornfetti-Kolben – Vorabzugriff vom 05.05. bis 18.05.\n\nArena\n- Frühlingsmeisterschaft vom 21.04. bis 19.05.\n- Kornfetti-Kolben-Saison vom 19.05. bis 16.06.\n\nZeitlich begrenztes Event\n- Das Zombosseum vom 21.04 bis 04.05.\n- Geburtztagsparty vom 07.05. bis 25.05."
+							},
+							"es": {
+								"Text": "¡El verano está al caer y la cosa se pone al rojo vivo con la obra maestra del Dr. Zombi alzándose de nuevo! Prepárate para la fiesta de cumpleañoz de Dave en la última actualización de Plants vs. Zombies 2.\n\nNuevas plantas\n- Mazorfeti: acceso anticipado del 05/05 al 18/05\n\nArena\n- Campeonato primaveral del 21/04 al 19/05\n- Temporada de Mazorfeti del 19/05 al 16/06\n\nEvento de Tomillo tiempillo\n- El Zombiseo del 21/04 al 04/05\n- Fiesta de cumpleañoz del 07/05 al 25/05"
+							},
+							"fr": {
+								"Text": "À l'approche de l'été, le chef-d'œuvre de Zomboss revient tout feu, tout flammes ! Préparez-vous pour la Fête d'anniv de Dave dans la nouvelle mise à jour pour Plants vs Zombies 2.\n\nNouvelles plantes\n- Pop-maïs - Accès anticipé du 05/05 au 18/05\n\nArène\n- Championnat de printemps - Du 21/04 au 19/05\n- Saison de Pop-maïs - Du 19/05 au 16/06\n\nÉvénement à durée limitée\n- Le Zombosseum - Du 21/04 au 04/05\n- Fête d'anniv - Du 07/05 au 25/05"
+							},
+							"it": {
+								"Text": "L'estate è alle porte e le cose si fanno ancora più infuocate con il ritorno del capolavoro di Zombotron! Preparati per i festeggiamenti della festa di Zombleanno di Dave nell'ultimo aggiornamento di Plants vs Zombies 2.\n\nNuove piante\n- Accesso anticipato del Coriando-mais: 5/5 - 18/5\n\nArena\n- Campionato di primavera: 21/4 - 19/5.\n- Stagione del Coriando-mais: 19/5 - 16/6\n\nEventi a \"timo\" limitato\n- Lo Zombosseo: 21/4 - 4/5\n- Festa di Zombleanno: 7/5 - 25/5"
+							},
+							"pt": {
+								"Text": "Com o verão chegando, as coisas ficam ainda mais quentes com a ascensão da obra-prima do Zumbão! Chegue junto e se prepare para a comemoração da Fezta de Aniverzário do Dave na nova atualização de Plants vs Zombies 2.\n\nNovas plantas\n- Canhão do Milhão - Acesso Antecipado de 05/05 a 18/05\n\nArena\n- Campeonato de Primavera - 21/04 a 19/05\n- Temporada do Canhão do Milhão - 19/05 a 16/06\n\nEvento Cronotemperado\n- Zumbiseu - 21/04 a 04/05\n- Fezta de Aniverzário - 07/05 a 25/05"
+							}
+						}
+					},
+					{
+						"Date": 1740373200,
+						"LocalizedData": {
+							"en": {
+								"Text": "Zomboss is chasing more than brainz this time, he's after the luck itself! Will you out-luck Zomboss and seize the day? Check out the latest update and put your luck to the test.\n\nNew Plants\n- Hammeruit - Early Access 03/10 - 03/23\n\nArena\n- Hammeruit Season - 03/24 - 04/21\n\nArena Practice Levels\n- Practice levels are moving from Travel Log to Arena Mode.\n- New 'Practice' button will be available in Arena.\n\nThymed Event\n- Luck o' the Zombie - 03/11 - 03/24\n- The Springening - 04/01 - 04/14"
+							},
+							"de": {
+								"Text": "Diesmal jagd Zomboss nicht nur nach Hirne – sondern nach dem Glück! Ist Fortuna noch auf deiner Seite? Hol dir das neueste Update und finde es heraus!\n \n Neue Pflanzen\n - Hammeritze: Vorab-Zugriff: 10.03.–23.03.\n \n Arena\n - Hammeritze-Saison: 24.03.–21.04.\n\nArena-Übungslevel\n- Die Übungslevel wurden vom Reiseklotz in den Arena-Modus verlegt.\n- Finde im Arena-Modus den neuen Üben-Button.\n \n Zeitlich begrenztes Event\n - Glück des Zombies: 11.03.–24.03.\n - Das Frühlingserwachen: 01.04.–14.4."
+							},
+							"es": {
+								"Text": "Al Dr. Zombi ya no le valen solo los cerebroz, ¡quiere la misma suerte! Tiéntala en esta última actualización.\n \n Nuevas plantas\n - Frutal brutal: acceso anticipado (10/03 - 23/03)\n \n Arena\n - Temp. de Frutal brutal: 24/03 - 21/04\n\nNiveles de entrenamiento de la Arena\n- Los nv. de entrenamiento pasan del Tronco de viaje al modo Arena.\n- Nuevo botón \"Entrenamiento\" disponible en la Arena.\n \n Evento de Tomillo tiempillo\n - La suerte del zombi: 11/03 - 24/03\n - La Primaveridad: 01/04 - 14/04"
+							},
+							"fr": {
+								"Text": "Plus encore que des cervelles, Zomboss est en quête de chance ! Découvrez la dernière MAJ et mettez votre chance à l'épreuve.\n \n Nouvelles plantes\n - Marteline (accès anticipé) : 10/03 - 23/03\n \n Arène\n - Saison de Marteline : 24/03 - 21/04\n\nNiveaux d’entraînement Arène\n- Déplacement des niv. d’entraînement du Carnet de voyage vers l'Arène.\n- Un nouveau bouton « Entraînement » apparaît en Arène.\n \n Év. à durée limitée\n - La chance des zombies : 11/03 - 24/03\n - Le Plantemps : 01/04 - 14/04"
+							},
+							"it": {
+								"Text": "Stavolta Zombotron non vuole solo i cervelli, ma la fortuna! Tenta la sorte con l'ultimo aggiornamento.\n \n Nuove piante\n - Martellante - Accesso anticipato 10/03 - 23/03\n \n Arena\n - Stagione della martellante- 24/03 - 21/04\n\nLivelli di allenamento Arena\n- Livelli di allenamento spostati dal Diario di viaggio all'Arena.\n- Pulsante \"Allenamento\" nell'Arena per un accesso più facile.\n \n Eventi a \"timo\" limitato\n - La fortuna degli zombesi: 11/03 - 24/03\n - Zombrimavera: 01/04 - 14/04."
+							},
+							"pt": {
+								"Text": "O Zumbão quer mais do que mioloz desta vez, quer lançar a sorte! Veja a última atualização:\n \n Novas plantas\n - Marteluit - Acesso antecipado de 10/03 a 23/03\n \n Arena\n - Temporada Marteluit - de 24/03 a 21/04\n\nNíveis de treino na Arena\n- Foram transferidos do Diário de Viagem para o Modo Arena.\n- O novo botão \"Praticar\" pode ser encontrado no Modo Arena para facilitar a acessibilidade.\n \n Evento Cronotemperado\n - Zumbi Sortudo - de 11/03 a 24/03\n - A Primavera - de 01/04 a 14/04"
+							}
+						}
+					},
+					{
+						"Date": 1736830800,
+						"LocalizedData": {
+							"en": {
+								"Text": "Zoo Year is upon us, celebrate the new beginnings with your dear ones and check out the latest release for Plants vs. Zombies 2 together.\n\nNew Plants\n- Sweetheart Snare - Early Access 02/10 - 02/23\n\nArena\n- Znake Lily Season - 01/27 - 02/24\n- Sweetheart Snare Season - 02/24 - 03/17\n\nThymed Event\n- Lunar Zoo Year - 01/28 - 02/10\n- Valenbrainz - 02/14 - 02/24"
+							},
+							"de": {
+								"Text": "Das Zoo-Jahr steht in den Startlöchern. Stoße mit deinen Liebsten auf neue Anfänge an und probiert gemeinsam das neueste Update für Plants vs. Zombies aus.\n \n Neue Pflanzen\n - Süßes Schlingelchen – Vorabzugriff vom 10.02. bis zum 23.02.\n \n Arena\n – Zlangen-Lilies Saison – 27.01. bis 24.02.\n - Süßes Schlingelchens Saison – 24.02. bis 17.03.\n \n Zeitlich begrenztes Event\n - Mondzoo-Jahr – 28.01. bis 10.02.\n - Valenthirnstag – 14.02. bis 24.02."
+							},
+							"es": {
+								"Text": "¡El año zoolunar está al caer! ¡Celebra un nuevo inicio con tus seres queridos y disfruta con tu gente de las últimas novedades de Plants vs. Zombies 2!\n \n Nuevas plantas\n -Señuelo seductor: acceso anticipado del 10/02 al 23/02\n \n Arena\n - Temporada de Lirio siseante del 27/01 al 24/02\n - Temporada de Señuelo seductor del 24/02 al 17/03\n \n Evento de Tomillo tiempillo\n - Año zoolunar del 28/01 al 10/02\n - Valencerebroz del 14/02 al 24/02"
+							},
+							"fr": {
+								"Text": "Célébrez l'Année du zoo, prenez un nouveau départ avec vos proches et découvrez notre dernière mise à jour pour Plants vs. Zombies 2.\n \n Nouvelles plantes\n - Piège d'amour - Accès anticipé du 10/02 au 23/02\n \n Arène\n - Saison de Nénu-serpent - Du 27/01 au 24/02\n - Saison de Piège d'amour - Du 24/02 au 17/03\n \n Événement à durée limitée\n - Année du zoo lunaire - Du 28/01 au 10/02\n - Cervellentin - Du 14/02 au 24/02"
+							},
+							"it": {
+								"Text": "L'anno zoologico è alle porte: festeggia i nuovi inizi con i tuoi cari e scoprite insieme le ultime novità di Plants vs. Zombies 2.\n \n Nuove piante\n - Trappola d'amore: accesso anticipato dal 10/02 al 23/02\n \n Arena\n - Stagione della pianta zerpente dal 27/01 al 24/02\n - Stagione della trappola d'amore dal 24/02 al 17/03\n \n Eventi a \"timo\" limitato\n - Anno lunare zoologico dal 28/01 al 10/02\n - San Cervellino dal 14/02 al 24/02"
+							},
+							"pt": {
+								"Text": "O Zoo do Ano está chegando, celebre novos começos com seus entes queridos e confira o lançamento mais recente de Plants vs. Zombies 2 juntos.\n \n Novas plantas\n - Almadilha Gêmea - Acesso Antecipado de 10/02 a 23/02\n \n Arena\n - Temporada do Lírio Zumbífero - 27/01 a 24/02\n - Temporada da Almadilha Gêmea - 24/02 a 17/03\n \n Evento Cronotemperado\n - Zoo do Ano Lunar - 28/01 a 10/02\n - São Miolim - 14/02 a 24/02"
+							}
+						}
+					},
+					{
+						"Date": 1733115600,
+						"LocalizedData": {
+							"en": {
+								"Text": "It's that wintery time of year again! Time to snuggle up with your family and defend your home against the endless wave of zombies. Come celebrate Feastivus and check out this update of Plants vs. Zombies 2.\n\nNew Plants\n- Frost Bonnet - Early Access  12/16 - 12/29\n- Znake Lily - Early Access 01/13 - 01/26\n\nArena\n- Frost Bonnet Season- 12/30 - 01/26\n\nThymed Event\n- Feastivus pt2- 12/24 - 01/06\n- Mega Gatling Pea Adventures - 01/07 - 01/20"
+							},
+							"de": {
+								"Text": "Der Winter ist wieder da! Zeit, deine Heimat gegen Zombiewellen zu verteidigen. Feiere mit uns Feastivus und sieh dir das neue Update von Plants vs. Zombies 2 an.\n \n Neue Pflanzen\n - Frosthäubchen – Vorab-Zugriff vom 16.12. bis 29.12.\n - Schlangenlilie – Vorab-Zugriff vom 13.01. bis 26.01.\n \n Arena\n - Frosthäubchen-Saison – 30.12. bis 26.01.\n \n Zeitlich begrenztes Event\n - Feastivus Teil 2 – 24.12. bis 06.01.\n - Mega-MG-Erbsen-Abenteuer – 07.01. bis 20.01."
+							},
+							"es": {
+								"Text": "¡Vuelve la época invernal del año! Hora de acurrucarse y defender tu casa de la interminable oleada de zombis. Celebra Festivus y echa un vistazo a esta actualización de PvZ 2.\n \n Nuevas plantas\n - Capota gélida: acceso anticipado del 16/12 al 29/12\n - Lirio siseante: acceso anticipado del 13/01 al 26/01\n \n Arena\n - Temporada de Capota gélida: 30/12 al 26/01\n \n Eventos por tiempo limitado\n - Festivus (2.ª parte): 24/12 al 06/01\n - Evento de Megaguisantralladora: 07/01 al 20/01"
+							},
+							"fr": {
+								"Text": "La saison froide est de retour ! Restez au chaud et protégez votre maison contre les hordes de zombies. Célébrez Feastivus avec cette nouvelle mise à jour pour Plants vs. Zombies 2.\n \n Nouvelles plantes\n - Bonnet de givre - Accès anticipé du 16/12 au 29/12\n - Nénu-serpent - Accès anticipé du 13/01 au 26/01\n \n Arène\n - Saison de Bonnet de givre 30/12 - 26/01\n \n Événement à durée limitée\n - Feastivus 2e partie 24/12 - 06/01\n - Les aventures de Méga-Pois à répétition 07/01 - 20/01"
+							},
+							"it": {
+								"Text": "Torna il periodo più freddo dell'anno! È ora di difendere la casa dalle orde di zombi. Celebra il Feastivus e scopri il nuovo aggiornamento di Plants vs. Zombies 2.\n \n Nuove piante\n - Cappello gelato: accesso anticipato dal 16/12 al 29/12\n - Pianta zerpente: accesso anticipato dal 13/01 al 26/01\n \n Arena\n - Stagione del cappello gelato dal 30/12 al 26/01\n \n Eventi a \"timo\" limitato\n - Feastivus p.2 dal 24/12 al 06/01\n - Avventura della mega mitragliasemi dal 07/01 al 20/01"
+							},
+							"pt": {
+								"Text": "É aquela época aconchegante novamente! Hora de se juntar à família e defender a casa de uma horda infinita de zumbis. Venha comemorar o Festivus e confira esta atualização de Plants vs. Zombies 2.\n \n Novas plantas\n - Gorro Gelado - Acesso Antecipado de 16/12 a 29/12\n - Lírio Zumbífero - Acesso Antecipado de 13/01 a 26/01\n \n Arena\n - Temporada do Gorro Gelado - 30/12 a 26/01\n \n Evento Cronotemperado\n - Festivus Pt. 2- 24/12 a 06/01\n - Aventuras da Megametralhervilha - 07/01 a 20/01"
+							}
+						}
+					},
+					{
+						"Date": 1730091600,
+						"LocalizedData": {
+							"en": {
+								"Text": "With the harvest behind us, its time to Food Fight! Celebrate the start of the holidays by checking out this update of Plants vs. Zombies 2.\n\nNew Plants\n- Blazeleaf - Early Access  11/08 - 12/01.\n\nArena\n- Blazeleaf Season- 12/02 - 12/29\n\nThymed Event\n- Food Fight - 11/12 - 11/25\n- Feastivus - 12/10 - 12/23."
+							},
+							"de": {
+								"Text": "Die Ernte ist eingefahren. Zeit für die Essensschlacht! Feiere mit dem aktuellen Update für Plants vs. Zombies 2 den Beginn der Feiertagssaison.\n \n Neue Pflanzen\n - Flämmblatt - Vorab-Zugriff vom 08.11.–01.12.\n \n Arena\n - Flämmblatt-Saison vom 02.12.–29.12.\n \n Begrenztes Event\n - Essensschlacht vom 12.–25.11.\n - Feastivus vom 10.–23.12."
+							},
+							"es": {
+								"Text": "Una vez terminada la cosecha, ¡llega la pelea de comida! Celebra el inicio de las fiestas con esta actualización de Plants vs. Zombies 2.\n \n Nuevas plantas\n - Hojardiente: acceso anticipado del 08/11 al 01/12\n \n Arena\n - Temporada de Hojardiente: del 02/12 al 29/12\n \n Evento de Tomillo tiempillo\n Pelea de comida: del 12/11 al 25/11\n Festivus: del 10/12 al 23/12"
+							},
+							"fr": {
+								"Text": "La récolte est finie, c'est l'heure de la Bataille de nourriture ! Célébrez le début des fêtes avec cette mise à jour pour Plants vs. Zombies 2.\n \n Nouvelles plantes\n - Feuille follet - Accès anticipé 08/11 - 01/12.\n \n Arène\n - Saison de Feuille follet 02/12 - 29/12\n \n Événement à durée limitée\n - Bataille de nourriture 12/11 - 25/11\n - Feastivus 10/12 - 23/12."
+							},
+							"it": {
+								"Text": "Il raccolto è finito, ora è il momento della Battaglia del cibo! Celebra l'inizio delle feste con questo aggiornamento di Plants vs. Zombies 2.\n \n Nuove piante\n - Foglia ardente: accesso anticipato dall'8/11 all'1/12.\n \n Arena\n - Stagione della foglia ardente dal 2/12 al 29/12\n \n Evento a \"timo\" limitato\n - Battaglia del cibo dal 12/11 al 25/11\n - Feastivus, dal 10/12 al 23/12"
+							},
+							"pt": {
+								"Text": "Com o fim da colheita, é hora da Guerra de Comida! Comemore o início das festas curtindo esta atualização de Plants vs. Zombies 2.\n \n Novas plantas\n - Pirofolha - Acesso Antecipado de 08/11 a 01/12\n \n Arena\n - Temporada da Pirofolha - 02/12 a 29/12\n \n Evento Cronotemperado\n - Guerra de Comida - 12/11 a 25/11\n - Festivus - 10/12 a 23/12"
+							}
+						}
+					},
+					{
+						"Date": 1726462800,
+						"LocalizedData": {
+							"en": {
+								"Text": "It's time to spook and zombie. Fall will soon be upon us and so are the zombies. Prepare your defenses by checking out this update of Plants vs. Zombies 2.\n\nNew Plants\n- Doom-shroom - Early Access 10/21 - 11/03.\n\nArena\n- Fall Championship 10/07 - 11/03\n- Doom-shroom Season 11/04 - 12/01\n\nThymed Event\n- Tombastic Adventures 10/01 - 10/14.\n- Lawn of Doom 10/22 - 11/04."
+							},
+							"de": {
+								"Text": "Zeit für etwas Grusel und Zombies. Der Herbst kommt – und mit ihm die Zombies. Mach deine Verteidigung bereit und sieh dir das Update für Plants vs. Zombies 2 an.\n \n Neue Pflanzen\n - Unheilspilz – Vorabzugriff vom 21.10. bis zum 03.11.\n \n Arena\n - Herbstmeisterschaft vom 07.10. bis zum 03.11.\n - Unheilspilz-Saison vom 04.11. bis zum 01.12.\n \n Begrenztes Event\n - Gruftastische Abenteuer vom 01.10. bis zum 14.10.\n - Rasen der Verdammnis vom 22.10. bis zum 04.11."
+							},
+							"es": {
+								"Text": "Llega la época de los sustos y los zombis. El otoño está a la vuelta de la esquina... y los zombis también. Prepara tus defensas fichando la actualización de Plants vs. Zombies 2.\n \n Nuevas plantas\n - Petaseta - Acceso anticipado 21/10 - 03/11.\n \n Arena\n - Campeonato de otoño 07/10 - 03/11\n - Temporada de Petaseta 04/11 - 01/12\n \n Evento de Tomillo tiempillo\n - Aventuras tumbásticas 01/10 - 14/10.\n - Patio de la perdición 22/10 - 04/11"
+							},
+							"fr": {
+								"Text": "Les zombies sèment la terreur ! L'automne approche... et les zombies aussi ! Préparez-vous avec la mise à jour pour Plants vs. Zombies 2.\n \n Nouvelles plantes\n - Champi-mort - Accès anticipé du 21/10 au 03/11\n \n Arène\n - Championnat d'automne du 07/10 au 03/11\n - Saison de Champi-mort du 04/11 au 01/12\n \n Événement à durée limitée\n - Aventures tombastiques du 01/10 au 14/10\n - Gazon de la mort du 22/10 au 04/11"
+							},
+							"it": {
+								"Text": "È il momento degli zombi e della paura. L'autunno è ormai alle porte, come pure gli zombi. Prepara le tue difese con il nuovo aggiornamento di Plants vs. Zombies 2.\n \n Nuove piante\n - Atomporcino: accesso anticipato dal 21/10 al 03/11\n \n Arena\n - Campionato autunnale dal 07/10 al 03/11\n - Stagione dell'atomporcino dal 04/11 al 01/12\n \n Evento a \"timo\" limitato\n - Avventure tombastiche dal 01/10 al 14/10\n - Prato della sventura dal 22/10 al 04/11"
+							},
+							"pt": {
+								"Text": "É hora de sustos e zumbis. O outono logo chegará, e os zumbis também. Prepare suas defesas conferindo a atualização de Plants vs. Zombies 2.\n \n Novas plantas\n - Ruinagumelo - Acesso antecipado de 21/10 a 03/11\n \n Arena\n - Campeonato de Outono de 07/10 a 03/11\n - Temporada do Ruinagumelo de 04/11 a 01/12\n \n Evento Cronotemperado\n - Aventuras Tumbásticas de 01/10 a 14/10\n - Gramado da Ruína de 22/10 a 04/11"
+							}
+						}
+					},
+					{
+						"Date": 1722834000,
+						"LocalizedData": {
+							"en": {
+								"Text": "Summer may be winding down, but that won't stop Dr. Zomboss from heating things up. Check out his latest schemes in this latest update of Plants vs. Zombies 2.\n\nNew Plants\n- Blast Spinner - Early Access 08/26-09/01.\n\nArena\n- Blast Spinner Season 09/09-10/06\n\nThymed Event\n- The Big Top Extravaganza 08/19 - 09/01.\n- Harvest Festival 09/09 - 09/22."
+							},
+							"de": {
+								"Text": "Der Sommer neigt sich zwar dem Ende zu, aber das hält Dr. Zomboss nicht davon ab, uns nochmal einzuheizen. Finde im neuesten Update von Plants vs. Zombies 2 heraus, was er vorhat.\n\nNeue Pflanzen\n- Krawummkreisel - Vorabzugriff vom 26.08. bis 09.01.\n\nArena\n- Krawummkreisel-Saison vom 09.09. bis 06.10.\n\nBegrenztes Event\n- Zirkuszelt-Spektakel vom 19.08. bis 01.09.\n- Ernte-Festival vom 09.09. bis 22.09."
+							},
+							"es": {
+								"Text": "Aunque el verano esté acabando, eso no impedirá a Dr. Zombi caldear el ambiente. Echa un vistazo a sus planes en la última actualización de Plants vs. Zombies 2.\n\nNuevas plantas\n- Girabum - Acceso anticipado 26/08-01/09.\n\nArena\n- Temporada de Girabum del 09/09 al 06/10.\n\nEvento de Tomillo tiempillo\n- Fantasía del Circo 19/08 - 01/09.\n- Festival de la Cosecha 09/09 - 22/09."
+							},
+							"fr": {
+								"Text": "L'été touche à sa fin, mais le Dr Zomboss fait monter la température d'un cran ! Découvrez son plan machiavélique dans cette nouvelle mise à jour pour Plants vs. Zombies 2.\n\nNouvelles plantes\n- Tisseuse explosive - Accès anticipé 26/08 - 01/09.\n\nArène\n- Saison de Tisseuse explosive 09/09 - 06/10\n\nÉvénement à durée limitée\n- Chapiteau en folie 19/08 - 09/01.\n- Festival de la moisson 09/09 - 22/09."
+							},
+							"it": {
+								"Text": "L'estate sta finendo, ma ciò non impedirà al Prof. Zombotron di riscaldare l'atmosfera. Scopri i suoi nuovi piani nell'ultimo aggiornamento di Plants vs. Zombies 2.\n\nNuove piante\n- Cactus tessitore: accesso anticipato dal 26/08 al 01/09.\n\nArena\n- Stagione del cactus tessitore dal 09/09 al 06/10.\n\nEvento a \"timo\" limitato\n- Stravaganza del tendone in cortile dal 19/08 al 01/09.\n- Festival del raccolto dal 09/09 al 22/09."
+							},
+							"pt": {
+								"Text": "O verão está acabando, mas isso não vai impedir o Dr. Zumbão de esquentar as coisas. Confira os esquemas mais recentes do vilão nesta nova atualização de Plants vs. Zombies 2.\n\nNovas plantas\n- Estoura-teia - Acesso antecipado de 26/08 a 01/09.\n\nArena\n- Temporada da Estoura-teia de 09/09 a 06/10\n\nEvento Cronotemperado\n- Espetáculo do Toldão de 19/08 a 01/09.\n- Festival da Colheita de 09/09 a 22/09."
+							}
+						}
+					},
+					{
+						"Date": 1719205200,
+						"LocalizedData": {
+							"en": {
+								"Text": "Things are heating up this summer. Check out what your plants are doing in this latest update of Plants vs. Zombies 2.\n\nNew Plants\n- Mangofier - Early Access 06/29-08/11.\n\nArena\n- Summer Championship 07/15-08/11\n- Mangofier Season 08/12 - 09/08\n\nThymed Event\n- Lawn Bowl 07/22 - 08/04.\n\nMisc.\nA strange mutation has afflicted several plants. While the cause is yet unknown, SeaFlora and several Pepper-mint plants have gained new abilities."
+							},
+							"de": {
+								"Text": "Der Sommer wird heiß. Schau dir an, was die Pfl. vorhaben – beim neuesten Update für Plants vs. Zombies 2.\n \n Neue Pflanzen\n - Mango cum Laude - Vorab-Zugriff vom 29.06.–11.08.\n \n Arena\n - Sommer-Championship vom 15.07.–11.08.\n - „Mango cum Laude“-Saison vom 12.08.–08.09.\n \n Begrenztes Event\n - Rasen-Bowl vom 22.07.–04.08.\n \n Sonstiges\n Eine seltsame Mutation hat mehrere Pfl. heimgesucht. Die Ursache ist unbekannt, aber Seeflora und verschiedene Flammenminze-Pflanzen zeigen neue Fähigkeiten."
+							},
+							"es": {
+								"Text": "La cosa está calentita este verano. Echa un vistazo a lo que hacen tus plantas en esta actualización de Plants vs. Zombies 2.\n \n Nuevas plantas\n - Mangólvora - Acceso anticipado 29/06-11/08.\n \n Arena\n - Campeonato de verano 15/07-08/11\n - Temporada de Mangólvora 12/08 - 08/09\n \n Evento de Tomillo tiempillo\n - Patiobol 22/07 - 04/08\n \n Varios\n Una extraña mutación ha afectado a varias plantas. Aunque aún se desconoce la causa, Floramar y varias Mentas piperitas han adquirido nuevas habilidades."
+							},
+							"fr": {
+								"Text": "Préparez-vous, l'été sera chaud ! Découvrez les nouvelles plantes de cette mise à jour pour PvZ 2.\n \n Nouvelles plantes\n - Manguefière : Accès anticipé 29/06 - 11/08\n \n Arène\n - Championnat d'été : 15/07 - 11/08\n - Saison de Manguefière : 12/08 - 08/09\n \n Événement à durée limitée\n - Gazonball : 22/07 - 04/08\n \n Divers\n Des plantes sont victimes d'une étrange mutation. La cause en est encore inconnue, mais Mariflore et des plantes de la famille Pyro-menthe ont gagné de nouvelles capacités."
+							},
+							"it": {
+								"Text": "Questa estate le cose si fanno bollenti. Scopri cosa combinano le tue piante nell'ultimo aggiornamento di Plants vs. Zombies 2.\n \n Nuove piante\n - Commango: accesso anticipato dal 29/06 all'11/08.\n \n Arena\n - Campionato estivo dal 15/07 all'11/08\n - Stagione del commango dal 12/08 all'8/09\n \n Evento a \"timo\" limitato\n - Lawnbowl dal 22/07 al 04/08.\n \n Varie.\n Una strana mutazione ha colpito alcune piante. Non si sa come mai, ma la flora marina e diverse fiam-menta hanno acquisito nuove abilità."
+							},
+							"pt": {
+								"Text": "Este verão está esquentando. Confira o que suas plantas estão fazendo nesta atualização mais recente de Plants vs. Zombies 2.\n \n Novas plantas\n - Mangalupa - Acesso antecipado 29/06 a 11/08\n \n Arena\n - Campeonato de Verão 15/07 a 11/08\n - Temporada da Mangalupa 12/08 a 08/09\n \n Evento Cronotemperado\n - Gramabol 22/07 a 04/08\n \n Diversos\n Uma mutação estranha aflige várias plantas. Ainda que a causa ainda seja desconhecida, Floramar e várias plantas Aqueci-menta ganharam novas habilidades."
+							}
+						}
+					},
+					{
+						"Date": 1714107600,
+						"LocalizedData": {
+							"en": {
+								"Text": "Summer is upon us and it's time to hit the beach and soak up that sun. Stay out of the water though. There are zombies swimming in the latest update of Plants vs Zombies 2.\n\nNew Plants\n- Aqua Vine - Early Access 06/03-06/16.\n\nSummer Championship 07/15-08/11\n - Heat things up with a fiery Summer Championship arena.\n\nThymed Event\n- The Zombossesum 05/27 - 06/09.\n- Summer Nights 06/24 - 07/07."
+							},
+							"de": {
+								"Text": "Der Sommer naht – bald wird es wieder Zeit für einen herrlich sonnigen Strandtag. Aber halt dich vom Wasser fern: Im neuesten Update von Plants vs. Zombies 2 schwimmen da nämlich Zombies drin.\n \n Neue Pflanzen\n - Aqua-Ranke – Vorabzugriff vom 03.–16.06.\n \n Sommer-Meisterschaft vom 15.07.–11.08.\n - Komm in die Sommer-Meisterschaftsarena und stürze dich in hitzige Kämpfe.\n \n Zeitlich begrenztes Event\n - Das Zombosseum vom 27.05.–06.09.\n - Sommernächte vom 24.06.–07.07."
+							},
+							"es": {
+								"Text": "Ya es verano y es hora de ir a la playa y tomar el sol. Pero no te metas al agua... ¡Hay zombis nadadores en la última actualización de Plants vs Zombies 2!\n \n Nuevas plantas\n - Acuaenredadera: acceso anticipado del 03 al 16 de junio.\n \n Campeonato de Verano: del 15 de julio al 11 de agosto\n - Entra en calor en la ardiente arena del Campeonato de Verano.\n \n Evento de Tomillo tiempillo\n - El Zombiseo: del 27 de mayo al 09 de junio.\n - Noches de Verano: del 24 de junio al 07 de julio."
+							},
+							"fr": {
+								"Text": "L'été approche à grands pas et nous allons pouvoir profiter du soleil à la plage. Mais attention, la baignade est fortement déconseillée ! Les eaux sont infestées de zombies dans la nouvelle mise à jour pour Plants vs Zombies 2.\n \n Nouvelles plantes\n - Aqua-vigne - Accès anticipé 3/6 - 16/6.\n \n Championnat d'été 15/7 - 11/8\n - Mettez l'ambiance dans une arène du Championnat d'été tout feu, tout flamme.\n \n Événement à durée limitée\n - Le Zombosseum 27/5 - 9/6.\n - Nuits d'été 24/6 - 7/7."
+							},
+							"it": {
+								"Text": "L'estate è alle porte ed è arrivato il momento di prendere il sole sulla spiaggia. Ma resta fuori dall'acqua. Ci sono zombi che nuotano nell'ultimo aggiornamento di Plants vs Zombies 2.\n \n Nuove piante\n - Rampicante acquatico - Accesso anticipato dal 3/06 al 16/06.\n \n Campionato estivo dal 15/07 all'11/08\n - Riscalda l'atmosfera con l'infuocata arena del Campionato estivo.\n \n Evento a \"timo\" limitato\n - Lo Zombossesum dal 27/05 al 9/06.\n - Notti estive dal 24/06 al 7/07."
+							},
+							"pt": {
+								"Text": "O verão está chegando e é hora de pegar sol na praia. Mas fique longe da água. Tem zumbis nadando na atualização mais recente de Plants vs Zombies 2.\n \n Novas plantas\n - Trepadeira Aquática - Acesso antecipado de 03 a 16 de junho.\n \n Campeonato de Verão de 15/07 a 11/08\n - Esquente as coisas com uma arena flamejante do Campeonato de Verão.\n \n Evento Cronotemperado\n - O Zumbiseu de 27/05 a 09/06.\n - Noites de Férias de 24/06 a 07/07."
+							}
+						}
+					},
+					{
+						"Date": 1711947600,
+						"LocalizedData": {
+							"en": {
+								"Text": "The rainy season is here, and with it comes the Puddles. Check out this new hazard in the latest update of Plants vs Zombies 2.\n\nNew Plants\n- Electric Peel - Early Access April 08 to April 21.\n- Guard-shroom - Early Access May 06 to May 19.\n- Sea-shroom\n\nThymed Event\n- Big Beach Brawl 04/15 - 04/28.\n- Birthdayz Celebrations! 05/06 - 05/19.\n\nBugz\n- Fixed issues with Plant levels not being set correctly."
+							},
+							"de": {
+								"Text": "Die Regenzeit hat begonnen , und mit ihr kommen die Pfützen. Stelle dich dieser neuen Gefahr – beim neuesten Update für Plants vs. Zombies 2\n\nNeue Pflanzen\n- Elektroschale – Vorab-Zugriff vom 8. bis 21. April.\n- Wachpilz – Vorab-Zugriff vom 6. bis 19. Mai.\n- Meerespilz\n\nBegrenztes Event\n- Große Strandprügelei vom 15. bis 28. April.\n- Geburtztagsfeier! 6. bis 19. Mai.\n\nBugz\n- Probleme mit nicht korrekt eingestellten Pflanzen-Levels behoben."
+							},
+							"es": {
+								"Text": "Ya está aquí la estación de las lluvias y, con ella, los charcos. No te pierdas este nuevo peligro en la última actualización de Plants vs Zombies 2.\n\nNuevas plantas\n- Banananguila: acceso anticipado del 8 al 21 de abril.\n- Setaguardia: acceso anticipado del 6 al 19 de mayo.\n- Setamar\n\nEvento de Tomillo tiempillo\n- Gran pelea en la playa: 15/04 - 28/04.\n- ¡Celebración de Cumpleañoz! 06/05 - 19/05.\n\nErrorez\n- Los niveles de las plantas no se establecían correctamente, pero ya está solucionado."
+							},
+							"fr": {
+								"Text": "La saison des pluies est arrivée et elle apporte... des flaques. Découvrez ce nouveau danger dans une nouvelle mise à jour pour Plants vs Zombies 2.\n\nNouvelles plantes\n- Électro-banane - Accès anticipé du 8 au 21 avril.\n- Champi-garde - Accès anticipé du 6 au 19 mai.\n- Champi-marin\n\nÉvénement à durée limitée\n- Baston des plages - du 15 au 28 avril.\n- Z'anniversaire ! - du 6 au 19 mai.\n\nBugz\n- Correction d'un problème relatif aux niveaux des plantes."
+							},
+							"it": {
+								"Text": "La stagione delle piogge è arrivata, e con lei le pozzanghere. Scopri questo nuovo ostacolo nell'ultimo aggiornamento di Plants vs Zombies 2.\n\nNuove piante\n-Buccia elettrica: accesso anticipato dall'8 al 21 aprile.\n-Guardiaporcino: accesso anticipato dal 6 al 19 maggio.\n-Marporcino\n\nEvento a \"timo\" limitato\n-Grande rissa sulla spiaggia dal 15/4 al 28/4.\n-Festeggiamenti Zombleanno! dal 6/5 al 19/5.\n\nBug\n- Risolti problemi per cui i livelli delle piante non erano impostati correttamente."
+							},
+							"pt": {
+								"Text": "A estação das chuvas chegou, e com ela vêm as Poças. Confira esse novo perigo na atualização mais recente de Plants vs Zombies 2.\n\nNovas plantas\n- Casca Elétrica - Acesso Antecipado de 08 de a 21 de abril.\n- Guardamelo - Acesso antecipado de 06 a 19 de maio.\n- Cogumarinho\n\nEvento Cronotemperado\n- Grande Duelo da Praia de 15 a 28 de abril.\n- Comemorações de Aniverzário! 06 a 19 de maio.\n\nBugz\n- Corrigimos um problema em que os níveis das plantas não eram definidos corretamente."
+							}
+						}
+					},
+					{
+						"Date": 1708318800,
+						"LocalizedData": {
+							"en": {
+								"Text": "\"Spring is finally here! Time to lawn up, get green and check out the latest update to Plants vs. Zombies 2!\n\nSpring Vine Championship -  3/25 - 4/21.\n\nThymed Event\nLuck o’ the Zombie: 3/8 - 3/18. \nThe Springening: 3/25 - 4/9.\""
+							},
+							"de": {
+								"Text": "\"Der Frühling ist endlich da! Also, nichts wie raus auf den Rasen, das neueste Update von Plants vs. Zombies 2 ausprobieren!\n \n Frühlingsranken-Meisterschaft: 25.3. bis 21.4.\n \n Begrenztes Event\n Glück des Zombies: 8.3. bis 18.3. \n Das Frühlingserwachen: 25.3. bis 9.4.\""
+							},
+							"es": {
+								"Text": "\"¡Por fin ha llegado la primavera! ¡Hora de cortar el césped, florecer y echar un vistazo a la última actualización de Plants vs. Zombies 2!\n \n Campeonato Por las ramas primaverales - 25/3 - 21/4.\n \n Evento de Tomillo tiempillo\n La suerte del zombi: 8/3 - 18/3. \n La Primaveridad: 25/3 - 9/4.\""
+							},
+							"fr": {
+								"Text": "\"Le printemps est enfin arrivé ! Mettez-vous au vert et découvrez la dernière mise à jour pour Plants vs. Zombies 2 !\n \n Championnat de la vigne de printemps - 25/03 - 21/04.\n \n Événement à durée limitée\n La chance des zombies : 08/03 - 18/03. \n Le plantemps : 25/03 - 09/04.\""
+							},
+							"it": {
+								"Text": "\"Finalmente è arrivata la primavera! È ora di sistemare il prato, spolverare il pollice verde e dare un'occhiata all'ultimo aggiornamento di Plants vs. Zombies 2!\n \n Campionato del rampicante primaverile - 25/3 - 21/4.\n \n Evento a \"\"timo\"\" limitato\n La fortuna degli zombesi: 8/3 - 18/3 \n Zombrimavera: 25/3 - 9/4.\""
+							},
+							"pt": {
+								"Text": "\"A primavera finalmente chegou! Hora de relvar, esverdear e conferir a mais nova atualização de Plants vs. Zombies 2!\n \n Campeonato de Trepadeira de Primavera - 25/03 a 21/04.\n \n Evento Cronotemperado\n Zumbi Sortudo - 08/03 a 18/03 \n A Primavera - 25/03 a 09/04\""
+							}
+						}
+					},
+					{
+						"Date": 1704672000,
+						"LocalizedData": {
+							"en": {
+								"Text": "\"When it's too cold to go out, stay inside and snuggle next to a Pepper-pult. Then check out the newest update to Plants vs. Zombies 2.\n\nNew Plant - Dragon Bruit\n\nThymed Event - Lunar Zoo Year 02/08 - 02/20\n\nBug Fixes\nFixed data issue with Arena.\nFixed issue with Store missing strings.\nNew Penny’s Pursuit worlds were added.\""
+							},
+							"de": {
+								"Text": "Dir ist es draußen zu kalt? Bleib zuhause und kuschle dich an ein Paprikatapult. Sieh dir jetzt das neueste Update für Plants vs. Zombies 2 an.\n \n Neue Pflanze – Krachenfrucht\n \n Zeitlich begrenztes Event - Mondzoo-Jahr 08.02.–20.02.\n \n Fehlerbehebungen\n Ein Datenproblem mit der Arena wurde behoben.\n Ein Problem mit fehlenden Strings im Laden wurde behoben.\n Neue Penny-Jagd-Welten wurden hinzugefügt."
+							},
+							"es": {
+								"Text": "Cuando haga demasiado frío para salir, quédate en casa y acurrúcate junto a un Lanzachiles. Luego, echa un vistazo a la nueva actualización de Plants vs. Zombies 2.\n \n Nueva planta: Brutodragón\n \n Evento de Tomillo tiempillo - Año Zoolunar 08/02 - 20/02\n \n Problemas solucionados\n Se ha solucionado un problema de datos con la Arena.\n Se ha solucionado el problema que hacía que faltaran líneas en la Tienda.\n Se han añadido nuevos mundos a la Búsqueda de Penny."
+							},
+							"fr": {
+								"Text": "Quand il fait trop froid dehors, restez bien au chaud et blottissez-vous contre Cata-poivron. Découvrez la nouvelle mise à jour pour Plants vs. Zombies 2.\n \n Nouvelle plante - Pitayaïe-aïe\n \n Événement à durée limitée - Année du zoo lunaire 08/02 - 20/02\n \n Correction de bugs\n Correction d'un problème de données relatif à l'Arène.\n Correction d’un problème d'éléments manquants dans la Boutique.\n Ajout de nouveaux mondes pour La course-poursuite de Penny."
+							},
+							"it": {
+								"Text": "Quando fa troppo freddo per uscire, resta a casa e accoccolati accanto a una peperonpulta. Poi scopri il nuovo aggiornamento di Plants vs. Zombies 2.\n \n Nuova pianta: bruto di drago\n \n Evento a \"timo\" limitato - Anno lunare zoologico 08/02 - 20/02\n \n Bug risolti\n Risolti dei problemi di dati con l'Arena.\n Risolto un problema relativo alle stringhe mancanti nel negozio.\n Aggiunti nuovi mondi in Ricerca di Penny."
+							},
+							"pt": {
+								"Text": "Quando estiver frio demais para sair, fique em casa e aconchegue-se perto de uma Pimentapulta. E confira a nova atualização de Plants vs. Zombies 2.\n \n Nova planta - Grito-de-dragão\n \n Evento Cronotemperado - Zoo do Ano Lunar 08/02 a 20/02\n \n Correções de bugs\n Corrigimos um problema com os dados na Arena.\n Corrigimos um problema com textos que faltavam na Loja.\n Novos mundos foram adicionados à Perseguição da Penny."
+							}
+						}
+					},
+					{
+						"Date": 1700456400,
+						"LocalizedData": {
+							"en": {
+								"Text": "The holidays are upon us!!! Time to relax by a cozy fire, reflect on the year’s pass and to check out the newest updates to Plants vs. Zombies 2.\nNew Plants\nBud’uh Boom\nIce-shroom\n\nThymed Event\nFeastivus 12/04 - 12/31\nZCorp Takeover 1/08 - 1/17\n\nBug Fixes\nFixed several issues with certain audio sfx not playing correctly.\nFixed several stability issues."
+							},
+							"de": {
+								"Text": "Die Feiertage kommen!! Was gibt es Schöneres, als am Kamin das Jahr Revue passieren zu lassen und das neue Update für Plants vs. Zombies 2 auszuprobieren?\n Neue Pflanzen\nButterglöckchen\nEispilz\nBegrenztes Event\n4.–31.12. – Feastivus\n8.–17.01. – ZCorp-Übernahme\nFehlerbehebungen\nMehrere Probleme behoben, bei denen Soundeffekte nicht korrekt abgespielt wurden.\nMehrere Stabilitätsprobleme behoben.\nMach es dir mit diesem neuen Update für PvZ2 gemütlich!\nSammle Gartenschützer!"
+							},
+							"es": {
+								"Text": "¡Llegan las fiestas! Hora de tomar algo calentito, pensar en todo lo que pasó este año y ver las últimas novedades de Plants vs. Zombies 2.\nNuevas plantas\nBad'ah Bum\nSeta congelada\nEvento de Tomillo tiempillo\nFestivus: del 4/12 al 31/12\nZCorp toma el control: del 8/1 al 17/1\nProblemas solucionados\nCorregidos problemas en la reproducción de algunos efectos.\nCorregidos problemas de estabilidad.\n¡Entra en calor con esta nueva actualización para PvZ2!\n¡Reúne guardianes de jardín!"
+							},
+							"fr": {
+								"Text": "Les fêtes de fin d’année approchent ! Détendez-vous près du feu et découvrez les nouveautés de Plants vs. Zombies 2. \nNouvelles plantes\nBadabeurre\nChampi-glace\nÉvénements à durée limitée\nFeastivus 04/12 - 31/12\nÀ la conquête de ZCorp 08/01 - 17/01\nCorrections de bug\nCorrection de problèmes de lecture incorrecte de certains effets sonores.\nCorrection de plusieurs problèmes de stabilité.\nRestez bien au chaud avec cette nouvelle mise à jour pour PvZ2 !\nAmassez des gardiens du jardin !"
+							},
+							"it": {
+								"Text": "Le feste sono alle porte! È ora di rilassarsi davanti al camino, riflettere sull'anno trascorso e scoprire le novità di Plants vs. Zombies 2.\nNuove piante\nLoto esplosivo\nBrinporcino\nEvento a \"timo\" limitato\nFeastivus, 04/12 - 31/12\nSupremazia ZCorp, 08/1 - 17/1\nBug risolti\nRisolti vari problemi che impedivano la corretta riproduzione di alcuni effetti sonori.\nRisolti vari problemi di stabilità.\nTieniti al calduccio con il nuovo aggiornamento di PvZ2!\nOttieni custodi del giardino!"
+							},
+							"pt": {
+								"Text": "As festas de fim de ano estão aí! Hora de refletir sobre o ano e ver as atualizações de Plants vs. Zombies 2.\nNovas plantas\nBroto Bum\nGelogumelo\nEvento Cronotemperado\nFestivus 04 a 31/12\nInvasão ZCorp 08 a 17/01\n\nCorreções de bugs\nCorrigimos vários problemas em que certos efeitos de áudio não eram reproduzidos corretamente.\nCorrigimos vários problemas de estabilidade.\nAproveite para se aquecer e aconchegar com a nova atualização do PVZ2!\nColecione guardiões de jardins!"
+							}
+						}
+					},
+					{
+						"Date": 1696827600,
+						"LocalizedData": {
+							"en": {
+								"Text": "With the end of the Year rapidly approaching, take this time to reflect on this year's pass and check out the newest update to Plants vs. Zombies 2.\n\nNew Plants\nNightcap\nCran Jelly\n\nThymed Event\nLawn of Doom 10/19 - 11/02\nFood FIght 11/16 - 11/27\n\nBug Fixes\nFixed several UI issues relating to Screen resolutions, Text formatting and text placement\nUpdated several plant animations, Bzzz Button, Meteor Flower and Tomb Tangler."
+							},
+							"de": {
+								"Text": "Das Jahresende naht: Zeit für das neueste Update für Plants vs. Zombies 2.\nNeue Pflanzen\nNachtporling\n\nGeleebeere\n\nBegrenztes Event\n\nRasen der Verdammnis: 19.10.–02.11.\nEssensschlacht: 16.–27.11.\nFehlerbehebungen\n\nUI-Probleme im Hinblick auf die Bildschirmauflösung, die Formatierung und Platzierung von Texten behoben\n\nMehrere Pflanzen-Anim. aktualisiert – z. B. für Prickelknopf, Meteorblume und Grabwickler\n\nMach dich winterfest – mit dem neuen Update für PvZ2!\n\nSammle Gartenschützer!"
+							},
+							"es": {
+								"Text": "Se acaba el año con una actualización de Plants vs. Zombies 2.\nNuevas plantas \nGorro de noche\nGelatinadora\nEvento de Tomillo tiempillo\nPatio de la perdición 19/10 - 02/11 \nPelea de comida 16/11 - 27/11\nSolución de errores\nSolucionados errores de la IU en la resolución y formato del texto.\nActualizadas animaciones de Flor eléctrica, Flor meteoro y Zampatumbas.\n¡Una actualización de PvZ2 para el invierno!\n¡Reúne guardianes de jardín!"
+							},
+							"fr": {
+								"Text": "Découvrez la nouvelle mise à jour de PvZ2.\n Nouvelles plantes\n Bonnet de nuit\n CanneBarge\n Événements à durée limitée\n Gazon de la mort 19/10 - 02/11\n Bataille de nourriture 16/11 - 27/11\n Corrections de bugs\n Correction de problèmes d'interface utilisateur résolutions d’écran, formatage et placement du texte\n Mise à jour d’animations de plantes Bouton explosif, Météflore et Entortueur de tombes\n Préparez-vous pour l'hiver avec cette mise à jour !\n Amassez des gardiens du jardin !"
+							},
+							"it": {
+								"Text": "L'anno sta finendo, riflettici su con il nuovo aggiornamento di Plants vs. Zombies 2.\n Nuove piante\n Berretto da notte\n Smarmellacampo\n Evento a timo limitato\n Prato della sventura dal 19/10 al 02/11\n Battaglia del cibo dal 16/11 al 27/11\n Bug risolti\n Risolti problemi di IU su risoluzione schermo, formattazione e posizione del testo\n Aggiornate animazioni di elettroacmella, fiore meteora e attorcigliatombe.\n Preparati all'inverno con l'aggiornamento di PvZ2!\n Ottieni custodi del giardino!"
+							},
+							"pt": {
+								"Text": "Com o fim do ano chegando, vamos conhecer a nova atualização do Plants vs. Zombies 2.\n Novas plantas\n Touquinha\n Arantina\n Evento Cronotemperado\n Gramado da Ruína - de 19/10 a 02/11\n Guerra de Comida - de 16/11 a 27/11\n Correções de bugs\n Corrigimos problemas de IU com resolução de tela, formatação e posicionamento de texto\n Atualizamos animações de plantas, Jambelétrico, Flor Meteórica e Enrosca-cova.\n Teremos um longo inverno com esta atualização do PvZ2!\n Obtenha os guardiões do jardim!"
+							}
+						}
+					},
+					{
+						"Date": 1693242000,
+						"LocalizedData": {
+							"en": {
+								"Text": "It’s time for Autumn! The days grow shorter and plants prepare for winter. Before you get ready to hibernate, why not check out the newest update for Plants vs. Zombies 2.\n\nNew Plant - Bean Sprout\n\nThymed Event\nThe Zombosseum 10/5 to 10/15\n\nBug Fixes and Improvements\nFixed issue where Fisherman Zombie can not target and pull Lily Pads. \nImprove Load times\nFixed several issues with BGM not playing."
+							},
+							"de": {
+								"Text": "Der Herbst naht! Die Tage werden kürzer und die Pflanzen stellen sich auf den Winter ein. Bevor du mit dem Winterschlaf beginnst, solltest du unser neues Update für PvZ 2 abchecken!\n\nNeue Pflanze – Bohnensprössling\n\nBegrenztes Event\nDas Zombosseum vom 5.–15.10.\n\nFehlerbehebungen und Verbesserungen\nEin Problem wurde behoben, durch das der Fischer-Zombie keine Seerosenblätter anvisieren und ziehen konnte\nLadezeiten verbessert\nMehrere Probleme mit ausbleibender Hintergrundmusik behoben"
+							},
+							"es": {
+								"Text": "¡Ha llegado el otoño! Los días se acortan y las plantas se preparan para el invierno. Antes de hibernar, echa un vistazo a la nueva actualización de Plants vs. Zombies 2.\n\n Nueva planta: Brote de frijol\n \nEvento de Tomillo tiempillo\nEl Zombiseo del 5 al 15 de octubre\n \nSolución de errores y mejoras\nSolucionado que el Zombi pescador no pudiera apuntar y pescar Nenúfares. \nMejora de los tiempos de carga.\nCorregidos problemas con la reproducción de música."
+							},
+							"fr": {
+								"Text": "Faites place à l’Automne! Les journées sont plus courtes et les plantes se préparent pour l’hiver. Avant de vous préparer à hiberner, jetez un œil à la mise à jour de Plants vs. Zombies 2.\n \n Nouvelle plante - Pousse de fayot\n \nÉv. à durée limitée\nLe Zombosseum du 5 au 15 oct.\n \nCorrections et améliorations\nCorrection d’un problème où le Zombie pêcheur ne peut pas cibler et tirer les Nénuphars\nTemps de chargement amélioré\nCorrection de plusieurs problèmes où la musique ne jouait pas"
+							},
+							"it": {
+								"Text": "L'autunno è già qui! Le giornate si accorciano e le piante si preparano per l'inverno.Prima del letargo, dai un'occhiata all'aggiornamento di Plants vs. Zombies 2!\n \nNuova pianta - Germoglio di fagiolo\n \nEvento a timo limitato\nLo Zombosseo dal 5/10 al 15/10\n \nCorrezione bug e miglioramenti\nRisolto un problema per cui lo zombi pescatore non era in grado di mirare e tirare le foglie di ninfea\nTempi di caricamento migliorati\nRisolti problemi per cui la musica di sottofondo non partiva"
+							},
+							"pt": {
+								"Text": "Chegou o outono! Os dias ficam mais curtos e as plantas se preparam para o inverno. Antes de começar a hibernar, que tal conferir a nova atualização de Plants vs. Zombies 2?\n \nNova planta - Broto de Feijão\n \nEvento Cronotemperado\nZumbiseu de 5/10 a 15/10\n \nCorreções de erros e melhorias\nCorrigimos um problema em que o Zumbi Pescador não conseguia mirar e puxar vitórias-régias.\nMelhoramos os tempos de carregamento\nCorrigimos vários problemas que faziam a música de fundo não ser reproduzida"
+							}
+						}
+					},
+					{
+						"Date": 1689613200,
+						"LocalizedData": {
+							"en": {
+								"Text": "Summer might be ending, but that won’t stop Zomboss from coming up with more evil scheme. Check out what the zombies are up to in this new update for Plants vs. Zombies 2.\nNew plant - Sundew Tangler\nThyme Event \nLawnbowl II 8/11 to 8/18.\nHarvest Festival 9/14 - 9/24. \nBug Fixes and Improvements\nImproved app loading speed and fixes to memory leaks.\nFixed issues with travel log.\nSeveral new Penny’s Pursuit Levels were added and will become live in the near future."
+							},
+							"de": {
+								"Text": "Der Sommer neigt sich dem Ende zu, aber Zomboss plant munter neue Schandtaten. Sieh dir an, was die Zombies in diesem neuen PvZ-2-Update treiben.\n\nNeue Pflanze – Sonnentau-Wickler\n\nZeitlich begrenztes Event  \nRasenbowl II: 11.–18. 8. \nErnte-Festival: 14.–24. 9. \n \nFehlerbehebungen und Verbesserungen \nLadegeschwindigkeit der App verbessert und Speicherprobleme behoben.\nFehler mit dem Reiseklotz behoben.\nMehrere neue Penny-Jagd-Level hinzugefügt, die in naher Zukunft live sein werden."
+							},
+							"es": {
+								"Text": "El verano se acaba, pero Dr. Zombi sigue con sus planes malignos. Comprueba qué traman los zombis en esta nueva actualización de Plants vs. Zombies 2.\n\nNueva planta: Drosera zampona  \nEvento de Tomillo tiempillo  \nPatiobol II: 11/8-18/8 \nFestival de la cosecha: 14/9-24/9  \n \nSolución de errores y mejoras \nMejoras en la velocidad de carga y arregladas fugas de memoria. \nSolucionados problemas del tronco de viaje. \nAñadidos niveles de Búsqueda de Penny, disponibles próximamente."
+							},
+							"fr": {
+								"Text": "L’été touche à sa fin, mais Zomboss reste toujours aussi diabolique. Voici les nouveautés de cette mise à jour.  \nNouvelle plante - Rossolis tortueux \n \nÉvénement à durée limitée \nGazonball II - 11/08 au 18/08 \nFestival de la moisson - 14/09 au 24/09 \n\nCorrections et améliorations \nAmélioration de la vitesse de chargement et correction des fuites de mémoire. \nCorrection de problèmes relatifs au carnet de voyage. \nAjout de nouveaux niveaux de La course-poursuite de Penny bientôt disponibles."
+							},
+							"it": {
+								"Text": "L'estate sta finendo, ma ciò non fermerà il perfido Zombotron. Scopri cosa tramano gli zombi in questo nuovo aggiornamento. \nNuova pianta: attorcigliasole \n \nEvento a timo limitato  \nLawnbowl II dall'11/08 al 18/08. \nFestival del raccolto dal 14/09 al 24/09. \n  \nCorrezioni di bug e miglioramenti \nMigliorata la velocità di caricamento dell'app e risolti i problemi di memoria. \nRisolti problemi con il diario di viaggio. \nAggiunti nuovi livelli di Ricerca di Penny, presto disponibili."
+							},
+							"pt": {
+								"Text": "O verão está acabando, mas o Zumbão não abandonará seus esquemas malignos. Confira as novidades desta nova atualização.  \nNova planta - Enrosca-orvalho \n\n Evento Cronotemperado  \nGramabol II - 11 a 18/8 \nFestival da Colheita - 14 a 24/9  \n \nCorreções de erros e melhorias \nMelhoria na velocidade de carregamento e correções em vazamentos de memória. \nCorrigimos problemas com o diário de viagem. \nVários novos níveis da Perseguição da Penny foram adicionados e serão disponibilizados futuramente."
+							}
+						}
+					}
+				]
+			}
+		}
+	]
+}

@@ -1,0 +1,331 @@
+{
+	"version": 1,
+	"objects": [
+		{
+			"objclass": "ArcadeDLHandler",
+			"aliases": [
+				"ArcadeDL"
+			],
+			"objdata": {
+				"deepLinkData": {
+					"deeplink": "deeplink:arcade",
+					"dltype": "EXACT_MATCH",
+					"priority": 1
+				}
+			}
+		},
+		{
+			"objclass": "StoreDLHandler",
+			"aliases": [
+				"StoreDL"
+			],
+			"objdata": {
+				"deepLinkData": {
+					"deeplink": "deeplink:store:",
+					"dltype": "PREFIX_MATCH",
+					"priority": 2
+				}
+			}
+		},
+		{
+			"objclass": "EASquaredDLHandler",
+			"aliases": [
+				"EASquaredDL"
+			],
+			"objdata": {
+				"deepLinkData": {
+					"deeplink": "easquared",
+					"dltype": "EXACT_MATCH",
+					"priority": 1
+				}
+			}
+		},
+		{
+			"objclass": "DirectPurchaseDLHandler",
+			"aliases": [
+				"DirectPurchaseDL"
+			],
+			"objdata": {
+				"deepLinkData": {
+					"deeplink": "purchase:",
+					"dltype": "PREFIX_MATCH",
+					"priority": 2
+				}
+			}
+		},
+		{
+			"objclass": "TargetedStoreOfferDLHandler",
+			"aliases": [
+				"TargetedStoreOfferDL"
+			],
+			"objdata": {
+				"deepLinkData": {
+					"deeplink": "discount:",
+					"dltype": "PREFIX_MATCH",
+					"priority": 2
+				}
+			}
+		},
+		{
+			"objclass": "QuestsDLHandler",
+			"aliases": [
+				"QuestsDL"
+			],
+			"objdata": {
+				"deepLinkData": {
+					"deeplink": "deeplink:quests",
+					"dltype": "EXACT_MATCH",
+					"priority": 1
+				}
+			}
+		},
+		{
+			"objclass": "QuestEntryDLHandler",
+			"aliases": [
+				"QuestEntryDL"
+			],
+			"objdata": {
+				"deepLinkData": {
+					"deeplink": "deeplink:questentry",
+					"dltype": "PREFIX_MATCH",
+					"priority": 2
+				}
+			}
+		},
+		{
+			"objclass": "JoustDLHandler",
+			"aliases": [
+				"JoustDL"
+			],
+			"objdata": {
+				"deepLinkData": {
+					"deeplink": "deeplink:joust",
+					"dltype": "EXACT_MATCH",
+					"priority": 1
+				}
+			}
+		},
+		{
+			"objclass": "RiftDLHandler",
+			"aliases": [
+				"RiftDL"
+			],
+			"objdata": {
+				"deepLinkData": {
+					"deeplink": "deeplink:rift",
+					"dltype": "EXACT_MATCH",
+					"priority": 1
+				}
+			}
+		},
+		{
+			"objclass": "MinistoreDLHandler",
+			"aliases": [
+				"MinistoreDL"
+			],
+			"objdata": {
+				"deepLinkData": {
+					"deeplink": "deeplink:ministore:",
+					"dltype": "PREFIX_MATCH",
+					"priority": 2
+				}
+			}
+		},
+		{
+			"objclass": "LodDLHandler",
+			"aliases": [
+				"LodDL"
+			],
+			"objdata": {
+				"deepLinkData": {
+					"deeplink": "deeplink:lod",
+					"dltype": "EXACT_MATCH",
+					"priority": 1
+				}
+			}
+		},
+		{
+			"objclass": "CalendarDLHandler",
+			"aliases": [
+				"CalendarDL"
+			],
+			"objdata": {
+				"deepLinkData": {
+					"deeplink": "deeplink:calendar",
+					"dltype": "EXACT_MATCH",
+					"priority": 1
+				}
+			}
+		},
+		{
+			"objclass": "MarketDLHandler",
+			"aliases": [
+				"MarketDL"
+			],
+			"objdata": {
+				"deepLinkData": {
+					"deeplink": "market:",
+					"dltype": "PREFIX_MATCH",
+					"priority": 2
+				}
+			}
+		},
+		{
+			"objclass": "ThymedEventDLHandler",
+			"aliases": [
+				"ThymedEventDL"
+			],
+			"objdata": {
+				"deepLinkData": {
+					"deeplink": "deeplink:event:",
+					"dltype": "PREFIX_MATCH",
+					"priority": 2
+				}
+			}
+		},
+		{
+			"objclass": "TapjoyDLHandler",
+			"aliases": [
+				"TapjoyDL"
+			],
+			"objdata": {
+				"deepLinkData": {
+					"deeplink": "deeplink:tapjoy:",
+					"dltype": "PREFIX_MATCH",
+					"priority": 2
+				}
+			}
+		},
+		{
+			"objclass": "AppstoreDLHandler",
+			"aliases": [
+				"AppstoreDL"
+			],
+			"objdata": {
+				"deepLinkData": {
+					"deeplink": "deeplink:appstore",
+					"dltype": "EXACT_MATCH",
+					"priority": 1
+				}
+			}
+		},
+		{
+			"objclass": "RateMyAppDLHandler",
+			"aliases": [
+				"RateMyAppDL"
+			],
+			"objdata": {
+				"deepLinkData": {
+					"deeplink": "ratemyapp",
+					"dltype": "EXACT_MATCH",
+					"priority": 1
+				}
+			}
+		},
+		{
+			"objclass": "GiftDLHandler",
+			"aliases": [
+				"GiftDL"
+			],
+			"objdata": {
+				"deepLinkData": {
+					"deeplink": "gift:",
+					"dltype": "PREFIX_MATCH",
+					"priority": 2
+				}
+			}
+		},
+		{
+			"objclass": "AwardDLHandler",
+			"aliases": [
+				"AwardDL"
+			],
+			"objdata": {
+				"deepLinkData": {
+					"deeplink": "award:",
+					"dltype": "PREFIX_MATCH",
+					"priority": 2
+				}
+			}
+		},
+		{
+			"objclass": "ZenGardenDLHandler",
+			"aliases": [
+				"ZenGardenDL"
+			],
+			"objdata": {
+				"deepLinkData": {
+					"deeplink": "deeplink:zengarden",
+					"dltype": "EXACT_MATCH",
+					"priority": 1
+				}
+			}
+		},
+		{
+			"objclass": "AlmanacDLHandler",
+			"aliases": [
+				"AlmanacDL"
+			],
+			"objdata": {
+				"deepLinkData": {
+					"deeplink": "almanacplant:",
+					"dltype": "PREFIX_MATCH",
+					"priority": 2
+				}
+			}
+		},
+		{
+			"objclass": "YetiEventDLHandler",
+			"aliases": [
+				"YetiEventDL"
+			],
+			"objdata": {
+				"deepLinkData": {
+					"deeplink": "yeti_event",
+					"dltype": "EXACT_MATCH",
+					"priority": 1
+				}
+			}
+		},
+		{
+			"objclass": "WorldMapEventDLHandler",
+			"aliases": [
+				"WorldMapEventDL"
+			],
+			"objdata": {
+				"deepLinkData": {
+					"deeplink": "deeplink:",
+					"dltype": "PREFIX_MATCH",
+					"priority": 4
+				}
+			}
+		},
+		{
+			"objclass": "UniverseMapEventDLHandler",
+			"aliases": [
+				"UniverseMapEventDL"
+			],
+			"objdata": {
+				"deepLinkData": {
+					"deeplink": "deeplink:",
+					"dltype": "PREFIX_MATCH",
+					"priority": 3,
+					"allowLowPriorityHandlers": true
+				}
+			}
+		},
+		{
+			"objclass": "OpenUrlDLHandler",
+			"aliases": [
+				"OpenUrlDL"
+			],
+			"objdata": {
+				"deepLinkData": {
+					"deeplink": "openurl:",
+					"dltype": "PREFIX_MATCH",
+					"priority": 1
+				}
+			}
+		}
+	]
+}

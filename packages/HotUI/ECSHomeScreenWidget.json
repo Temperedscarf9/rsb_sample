@@ -1,0 +1,575 @@
+{
+	"version": 1,
+	"objects": [
+		{
+			"aliases": [
+				"ECSHomeScreenWidget"
+			],
+			"objclass": "HotUIWidgetProperties",
+			"objdata": {
+				"EntryPoint": true,
+				"Name": "ECSHomeScreenWidget",
+				"Width": {
+					"Value": "screen_width"
+				},
+				"Height": {
+					"Value": "100%"
+				},
+				"Anchor": {
+					"AnchorPoint": "center",
+					"ParentAnchorPoint": "center"
+				},
+				"Children": [
+					"RTID(BackgroundContainer@.)"
+				],
+				"IgnoreMouseInput": false
+			}
+		},
+		{
+			"aliases": [
+				"BackgroundContainer"
+			],
+			"objclass": "HotUIWidgetProperties",
+			"objdata": {
+				"Name": "BackgroundContainer",
+				"Width": {
+					"Value": "screen_width"
+				},
+				"Height": {
+					"Value": "100%"
+				},
+				"Anchor": {
+					"AnchorPoint": "top",
+					"ParentAnchorPoint": "top",
+					"OffsetX": {
+						"Value": "0.0"
+					},
+					"OffsetY": {
+						"Value": "0.0"
+					}
+				},
+				"IgnoreMouseInput": true,
+				"Children": [
+					"RTID(TransparentBGImage@.)",
+					"RTID(EventNameImage@.)",
+					"RTID(GradientOverlay@.)"
+				]
+			}
+		},
+		{
+			"aliases": [
+				"EventNameImage"
+			],
+			"objclass": "HotUIImageProperties",
+			"objdata": {
+				"Name": "EventNameImage",
+				"Width": {
+					"Value": "504"
+				},
+				"Height": {
+					"Value": "266"
+				},
+				"Anchor": {
+					"AnchorPoint": "top",
+					"ParentAnchorPoint": "top",
+					"OffsetX": {
+						"Value": "0.0"
+					},
+					"OffsetY": {
+						"Value": "15.0"
+					}
+				},
+				"IgnoreMouseInput": true,
+				"DrawType": "normal",
+				"DrawStyle": "stretched"
+			}
+		},
+		{
+			"aliases": [
+				"TransparentBGImage"
+			],
+			"objclass": "HotUIImageProperties",
+			"objdata": {
+				"Name": "TransparentBGImage",
+				"Width": {
+					"Value": "100%"
+				},
+				"Height": {
+					"Value": "100%"
+				},
+				"Anchor": {
+					"AnchorPoint": "center",
+					"ParentAnchorPoint": "center",
+					"OffsetX": {
+						"Value": "0.0"
+					},
+					"OffsetY": {
+						"Value": "0.0"
+					}
+				},
+				"IgnoreMouseInput": true,
+				"Image": "IMAGE_UI_THYMED_EVENTS_ECS_BLACK_BG",
+				"DrawType": "normal",
+				"DrawStyle": "stretched"
+			}
+		},
+		{
+			"aliases": [
+				"GradientOverlay"
+			],
+			"objclass": "HotUIWidgetProperties",
+			"objdata": {
+				"Name": "GradientOverlay",
+				"Width": {
+					"Value": "screen_width"
+				},
+				"Height": {
+					"Value": "80%"
+				},
+				"Anchor": {
+					"AnchorPoint": "bottom",
+					"ParentAnchorPoint": "bottom",
+					"OffsetX": {
+						"Value": "0.0"
+					},
+					"OffsetY": {
+						"Value": "0.0"
+					}
+				},
+				"Children": [
+					"RTID(ECSDescriptionContainer@.)"
+				]
+			}
+		},
+		{
+			"aliases": [
+				"ECSDescriptionContainer"
+			],
+			"objclass": "HotUIImageProperties",
+			"objdata": {
+				"Name": "ECSDescriptionContainer",
+				"Width": {
+					"Value": "750"
+				},
+				"Height": {
+					"Value": "120"
+				},
+				"Anchor": {
+					"AnchorPoint": "bottom",
+					"ParentAnchorPoint": "bottom",
+					"OffsetX": {
+						"Value": "0.0"
+					},
+					"OffsetY": {
+						"Value": "-150.0"
+					}
+				},
+				"Resources": [
+				],
+				"Children": [
+					"RTID(TimerContainer@.)",
+					"RTID(ECSDescriptionText@.)",
+					"RTID(JoinEventButton@.)",
+					"RTID(HowToPlayButton@.)",
+					"RTID(EventStoreButton@.)",
+					"RTID(BonusPlantButton@.)",
+					"RTID(TaskListButton@.)"
+				],
+				"IgnoreMouseInput": true,
+				"Image": "IMAGE_UI_DIALOG_ASSET_INNER_BKGD",
+				"DrawType": "9slice",
+				"DrawStyle": "stretched"
+			}
+		},
+		{
+			"aliases": [
+				"ECSDescriptionText"
+			],
+			"objclass": "HotUILabelProperties",
+			"objdata": {
+				"Name": "ECSDescriptionText",
+				"Width": {
+					"Value": "90%"
+				},
+				"Height": {
+					"Value": "70%"
+				},
+				"Anchor": {
+					"AnchorPoint": "left",
+					"ParentAnchorPoint": "left",
+					"OffsetX": {
+						"Value": "42.0"
+					},
+					"OffsetY": {
+						"Value": "0.0"
+					}
+				},
+				"Label": "",
+				"HorizontalJustification": "left",
+				"VerticalJustification": "center",
+				"Font": "AVENIR_16",
+				"Color": "Black"
+			}
+		},
+		{
+			"aliases": [
+				"JoinEventButton"
+			],
+			"objclass": "HotUIButtonProperties",
+			"objdata": {
+				"Name": "JoinEventButton",
+				"Width": {
+					"Value": "150"
+				},
+				"Height": {
+					"Value": "50"
+				},
+				"Anchor": {
+					"AnchorPoint": "bottomright",
+					"ParentAnchorPoint": "bottomright",
+					"OffsetX": {
+						"Value": "-10"
+					},
+					"OffsetY": {
+						"Value": "75"
+					}
+				},
+				"Label": "[JOIN_EVENT]",
+				"Font": "BLACK_24_SHADED",
+				"UpImage": "IMAGE_UI_GENERIC_PURPLEBUTTON",
+				"DownImage": "IMAGE_UI_GENERIC_PURPLEBUTTON_DOWN",
+				"UpAudio": "Play_UI_Menu_Cancel_Release",
+				"DownAudio": "Play_UI_Menu_Cancel_Press",
+				"ButtonImageType": "3slice_horizontal",
+				"ButtonImageDrawStyle": "normal"
+			}
+		},
+		{
+			"aliases": [
+				"HowToPlayButton"
+			],
+			"objclass": "HotUIButtonProperties",
+			"objdata": {
+				"Name": "HowToPlayButton",
+				"Width": {
+					"Value": "48"
+				},
+				"Height": {
+					"Value": "51"
+				},
+				"Anchor": {
+					"AnchorPoint": "topright",
+					"ParentAnchorPoint": "bottomright",
+					"OffsetX": {
+						"Value": "-180"
+					},
+					"OffsetY": {
+						"Value": "25"
+					}
+				},
+				"Label": "?",
+				"Font": "BLACK_24_SHADED",
+				"Color": "Dialog_Button_Label_Color",
+				"UpImage": "IMAGE_UI_GENERIC_INFO_BUTTON_UP",
+				"DownImage": "IMAGE_UI_GENERIC_INFO_BUTTON_DOWN",
+				"UpAudio": "Play_UI_Menu_Cancel_Release",
+				"DownAudio": "Play_UI_Menu_Cancel_Press",
+				"ButtonImageType": "normal",
+				"ButtonImageDrawStyle": "stretched"
+			}
+		},
+		{
+			"aliases": [
+				"EventStoreButton"
+			],
+			"objclass": "HotUIButtonProperties",
+			"objdata": {
+				"Name": "EventStoreButton",
+				"Width": {
+					"Value": "75"
+				},
+				"Height": {
+					"Value": "72"
+				},
+				"Anchor": {
+					"AnchorPoint": "bottomleft",
+					"ParentAnchorPoint": "bottomleft",
+					"OffsetX": {
+						"Value": "10"
+					},
+					"OffsetY": {
+						"Value": "80"
+					}
+				},
+				"Children": [
+					"RTID(EventStoreButtonText@.)"
+				],
+				"Label": "",
+				"Font": "BLACK_24_SHADED",
+				"UpImage": "IMAGE_UI_THYMED_EVENTS_ECS_HUD_EVENT_SHOP",
+				"DownImage": "IMAGE_UI_THYMED_EVENTS_ECS_HUD_EVENT_SHOP_DOWN",
+				"UpAudio": "Play_UI_Menu_Cancel_Release",
+				"DownAudio": "Play_UI_Menu_Cancel_Press",
+				"ButtonImageType": "normal",
+				"ButtonImageDrawStyle": "stretched"
+			}
+		},
+		{
+			"aliases": [
+				"EventStoreButtonText"
+			],
+			"objclass": "HotUILabelProperties",
+			"objdata": {
+				"Name": "EventStoreButtonText",
+				"Width": {
+					"Value": "93"
+				},
+				"Height": {
+					"Value": "50"
+				},
+				"Anchor": {
+					"AnchorPoint": "top",
+					"ParentAnchorPoint": "bottom",
+					"OffsetX": {
+						"Value": "0.0"
+					},
+					"OffsetY": {
+						"Value": "1.0"
+					}
+				},
+				"Label": "[EVENT_SHOP]",
+				"HorizontalJustification": "center",
+				"VerticalJustification": "top",
+				"Font": "AVENIR_13",
+				"Color": "White"
+			}
+		},
+		{
+			"aliases": [
+				"BonusPlantButton"
+			],
+			"objclass": "HotUIButtonProperties",
+			"objdata": {
+				"Name": "BonusPlantButton",
+				"Width": {
+					"Value": "75"
+				},
+				"Height": {
+					"Value": "72"
+				},
+				"Anchor": {
+					"AnchorPoint": "bottomleft",
+					"ParentAnchorPoint": "bottomleft",
+					"OffsetX": {
+						"Value": "105"
+					},
+					"OffsetY": {
+						"Value": "80"
+					}
+				},
+				"Children": [
+					"RTID(BonusPlantButtonText@.)"
+				],
+				"Label": "",
+				"Font": "BLACK_24_SHADED",
+				"UpImage": "IMAGE_UI_THYMED_EVENTS_ECS_HUD_BONUS_PLANT",
+				"DownImage": "IMAGE_UI_THYMED_EVENTS_ECS_HUD_BONUS_PLANT_DOWN",
+				"UpAudio": "Play_UI_Menu_Cancel_Release",
+				"DownAudio": "Play_UI_Menu_Cancel_Press",
+				"ButtonImageType": "normal",
+				"ButtonImageDrawStyle": "stretched"
+			}
+		},
+		{
+			"aliases": [
+				"BonusPlantButtonText"
+			],
+			"objclass": "HotUILabelProperties",
+			"objdata": {
+				"Name": "BonusPlantButtonText",
+				"Width": {
+					"Value": "93"
+				},
+				"Height": {
+					"Value": "50"
+				},
+				"Anchor": {
+					"AnchorPoint": "top",
+					"ParentAnchorPoint": "bottom",
+					"OffsetX": {
+						"Value": "0.0"
+					},
+					"OffsetY": {
+						"Value": "1.0"
+					}
+				},
+				"Label": "[BOOST_PLANTS]",
+				"HorizontalJustification": "center",
+				"VerticalJustification": "top",
+				"Font": "AVENIR_13",
+				"Color": "White"
+			}
+		},
+		{
+			"aliases": [
+				"TaskListButton"
+			],
+			"objclass": "HotUIButtonProperties",
+			"objdata": {
+				"Name": "TaskListButton",
+				"Width": {
+					"Value": "75"
+				},
+				"Height": {
+					"Value": "72"
+				},
+				"Anchor": {
+					"AnchorPoint": "bottomleft",
+					"ParentAnchorPoint": "bottomleft",
+					"OffsetX": {
+						"Value": "200"
+					},
+					"OffsetY": {
+						"Value": "80"
+					}
+				},
+				"Children": [
+					"RTID(TaskListButtonText@.)"
+				],
+				"UpImage": "IMAGE_UI_THYMED_EVENTS_ECS_HUD_TASK_LIST",
+				"DownImage": "IMAGE_UI_THYMED_EVENTS_ECS_HUD_TASK_LIST_DOWN",
+				"UpAudio": "Play_UI_Menu_Cancel_Release",
+				"DownAudio": "Play_UI_Menu_Cancel_Press",
+				"ButtonImageType": "normal",
+				"ButtonImageDrawStyle": "stretched"
+			}
+		},
+		{
+			"aliases": [
+				"TaskListButtonText"
+			],
+			"objclass": "HotUILabelProperties",
+			"objdata": {
+				"Name": "TaskListButtonText",
+				"Width": {
+					"Value": "93"
+				},
+				"Height": {
+					"Value": "50"
+				},
+				"Anchor": {
+					"AnchorPoint": "top",
+					"ParentAnchorPoint": "bottom",
+					"OffsetX": {
+						"Value": "0.0"
+					},
+					"OffsetY": {
+						"Value": "1.0"
+					}
+				},
+				"Label": "[TASK_LIST]",
+				"HorizontalJustification": "center",
+				"VerticalJustification": "top",
+				"Font": "AVENIR_13",
+				"Color": "White"
+			}
+		},
+		{
+			"aliases": [
+				"TimerContainer"
+			],
+			"objclass": "HotUIImageProperties",
+			"objdata": {
+				"Name": "TimerContainer",
+				"Width": {
+					"Value": "40%"
+				},
+				"Height": {
+					"Value": "34"
+				},
+				"Anchor": {
+					"AnchorPoint": "bottomleft",
+					"ParentAnchorPoint": "topleft",
+					"OffsetX": {
+						"Value": "0.0"
+					},
+					"OffsetY": {
+						"Value": "0.0"
+					}
+				},
+				"Resources": [
+				],
+				"Children": [
+					"RTID(TimerText@.)",
+					"RTID(ClockIcon@.)"
+				],
+				"IgnoreMouseInput": true,
+				"Image": "IMAGE_UI_QUESTS_EARMARK_PRIMARY",
+				"DrawType": "3slice_horizontal",
+				"DrawStyle": "stretched"
+			}
+		},
+		{
+			"aliases": [
+				"TimerText"
+			],
+			"objclass": "HotUILabelProperties",
+			"objdata": {
+				"Name": "TimerText",
+				"Width": {
+					"Value": "80%"
+				},
+				"Height": {
+					"Value": "100%"
+				},
+				"Anchor": {
+					"AnchorPoint": "left",
+					"ParentAnchorPoint": "left",
+					"OffsetX": {
+						"Value": "20%"
+					},
+					"OffsetY": {
+						"Value": "0.0"
+					}
+				},
+				"Label": "",
+				"HorizontalJustification": "left",
+				"VerticalJustification": "center",
+				"Font": "AVENIR_13_HARDSHADOW",
+				"Color": "White"
+			}
+		},
+		{
+			"aliases": [
+				"ClockIcon"
+			],
+			"objclass": "HotUIAnimProperties",
+			"objdata": {
+				"Name": "ClockIcon",
+				"Width": {
+					"Value": "20%"
+				},
+				"Height": {
+					"Value": "80%"
+				},
+				"Anchor": {
+					"AnchorPoint": "left",
+					"ParentAnchorPoint": "left",
+					"OffsetX": {
+						"Value": "0.0"
+					},
+					"OffsetY": {
+						"Value": "-1.0"
+					}
+				},
+				"Resources": [
+					"UI_Quests"
+				],
+				"PopAnimName": "POPANIM_UI_QUESTS_DAILY_QUEST_CLOCK_ICON",
+				"InitialAnimationName": "default",
+				"DrawStyle": "stretched",
+				"PlayStyle": "playandcontinue"
+			}
+		}
+	]
+}

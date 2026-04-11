@@ -1,0 +1,512 @@
+{
+	"objects": [
+		{
+			"objclass": "LevelDefinition",
+			"objdata": {
+				"Name": "[LTE_LEVEL_NAME_BEACH]",
+				"StartingSun": 1000,
+				"AddBonusStartingSun": false,
+				"SuppressSunSpawn": false,
+				"LevelNumber": 8,
+				"StageModule": "RTID(BeachStage@LevelModules)",
+				"Modules": [
+					"RTID(StandardIntro@LevelModules)",
+					"RTID(LevelEscalationModule@CurrentLevel)",
+					"RTID(FastSunDropper@LevelModules)",
+					"RTID(BeachMowers@LevelModules)",
+					"RTID(NewWaves@CurrentLevel)",
+					"RTID(DefaultZombieWinCondition@LevelModules)",
+					"RTID(SeedBank@CurrentLevel)",
+					"RTID(ZombiesDeadWinCon@LevelModules)",
+					"RTID(Tide@CurrentLevel)",
+					"RTID(ChallengeModule@CurrentLevel)",
+					"RTID(FrozenPlantPlacement@CurrentLevel)"
+				],
+				"Loot": "RTID(DefaultLoot@LevelModules)",
+				"NormalPresentTable": "",
+				"ShinyPresentTable": "",
+				"FirstIntroNarrative": "",
+				"ForceToWorldMap": false,
+				"RepeatPlayForceToWorldMap": false,
+				"LevelPowerupSet": "LevelPowerupsDisabled",
+				"SuppressDynamicTutorial": false,
+				"DisablePlantBoosts": false
+			}
+		},
+		{
+			"aliases": [
+				"SeedBank"
+			],
+			"objclass": "SeedBankProperties",
+			"objdata": {
+				"SelectionMethod": "chooser",
+				"PresetPlantList": [
+					{
+						"PlantType": "lilypad",
+						"Level": -1,
+						"MasteryLevel": -1,
+						"MinLevel": -1
+					},
+					{
+						"PlantType": "seashroom",
+						"Level": -1,
+						"MasteryLevel": -1,
+						"MinLevel": -1
+					},
+					{
+						"PlantType": "dartichoke",
+						"Level": -1,
+						"MasteryLevel": -1,
+						"MinLevel": -1
+					}
+				],
+				"PlantExcludeList": [
+					"spearmint",
+					"peppermint",
+					"appeasemint",
+					"concealmint",
+					"filamint",
+					"wintermint",
+					"bombardmint",
+					"armamint",
+					"ailmint",
+					"reinforcemint",
+					"containmint",
+					"enchantmint",
+					"enforcemint",
+					"enlightenmint",
+					"blover",
+					"thymewarp"
+				]
+			}
+		},
+		{
+			"aliases": [
+				"FrozenPlantPlacement"
+			],
+			"objclass": "InitialPlantProperties",
+			"objdata": {
+				"InitialPlantPlacements": [
+					{
+						"TypeName": "dartichoke",
+						"GridX": 3,
+						"GridY": 2
+					},
+					{
+						"TypeName": "seashroom",
+						"GridX": 5,
+						"GridY": 2
+					},
+					{
+						"TypeName": "lilypad",
+						"GridX": 4,
+						"GridY": 0
+					},
+					{
+						"TypeName": "lilypad",
+						"GridX": 3,
+						"GridY": 1
+					},
+					{
+						"TypeName": "lilypad",
+						"GridX": 6,
+						"GridY": 1
+					},
+					{
+						"TypeName": "lilypad",
+						"GridX": 3,
+						"GridY": 2
+					},
+					{
+						"TypeName": "lilypad",
+						"GridX": 3,
+						"GridY": 3
+					},
+					{
+						"TypeName": "lilypad",
+						"GridX": 6,
+						"GridY": 3
+					},
+					{
+						"TypeName": "lilypad",
+						"GridX": 3,
+						"GridY": 4
+					},
+					{
+						"TypeName": "lilypad",
+						"GridX": 4,
+						"GridY": 4
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Tide"
+			],
+			"objclass": "TideLeftProperties",
+			"objdata": {
+				"StartingWaveLocation": 4.0,
+				"ShowTideMarker": true
+			}
+		},
+		{
+			"aliases": [
+				"ChallengeModule"
+			],
+			"objclass": "StarChallengeModuleProperties",
+			"objdata": {
+				"Challenges": [
+					[
+						"RTID(DoNotPlantBeforeLine@CurrentLevel)"
+					]
+				],
+				"ChallengesAlwaysAvailable": true
+			}
+		},
+		{
+			"aliases": [
+				"DoNotPlantBeforeLine"
+			],
+			"objclass": "MoldColonyChallengeProps",
+			"objdata": {
+				"Locations": "RTID(Column0_To_Column1@BoardGridMaps)"
+			}
+		},
+		{
+			"aliases": [
+				"LevelEscalationModule"
+			],
+			"objclass": "LevelEscalationModuleProperties",
+			"objdata": {
+				"ZombiePool": [
+					"RTID(duckytube@ZombieTypes)"
+				],
+				"FlagCount": 2,
+				"WavesPerFlag": 5,
+				"PlantfoodToSpawnCount": 3,
+				"PointIncrementPerWave": 25,
+				"StartingPoints": 100,
+				"MaxPoints": 9000,
+				"WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+			}
+		},
+		{
+			"aliases": [
+				"WaveManagerProps"
+			],
+			"objclass": "WaveManagerProperties",
+			"objdata": {
+				"Waves": [
+					[
+						"RTID(Wave1@CurrentLevel)"
+					],
+					[
+						"RTID(Wave2@CurrentLevel)"
+					],
+					[
+						"RTID(Wave3@CurrentLevel)"
+					],
+					[
+						"RTID(Wave4@CurrentLevel)",
+						"RTID(Wave4TidalChangeEvent0@CurrentLevel)"
+					],
+					[
+						"RTID(Wave5@CurrentLevel)"
+					],
+					[
+						"RTID(Wave6@CurrentLevel)"
+					],
+					[
+						"RTID(Wave7@CurrentLevel)",
+						"RTID(Wave7TidalChangeEvent0@CurrentLevel)"
+					],
+					[
+						"RTID(Wave8@CurrentLevel)",
+						"RTID(Wave8TidalChangeEvent0@CurrentLevel)"
+					],
+					[
+						"RTID(Wave9@CurrentLevel)",
+						"RTID(Wave9TidalChangeEvent0@CurrentLevel)"
+					],
+					[
+						"RTID(Wave10@CurrentLevel)",
+						"RTID(Wave10LowTideEvent0@CurrentLevel)",
+						"RTID(Wave10LowTideEvent1@CurrentLevel)",
+						"RTID(Wave10TidalChangeEvent0@CurrentLevel)"
+					]
+				],
+				"MinNextWaveHealthPercentage": 0.8,
+				"MaxNextWaveHealthPercentage": 0.9,
+				"ZombieCountdownFirstWaveSecs": 12.0,
+				"ZombieCountdownFirstWaveConveyorSecs": 5.0,
+				"ZombieCountdownHugeWaveDelay": 5.0
+			}
+		},
+		{
+			"aliases": [
+				"Wave1"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(beach_fisherman@ZombieTypes)",
+						"RowZeroIndex": 2
+					}
+				],
+				"AdditionalPlantfood": 0
+			}
+		},
+		{
+			"aliases": [
+				"Wave2"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(beach@ZombieTypes)",
+						"RowZeroIndex": 5
+					}
+				],
+				"AdditionalPlantfood": 1
+			}
+		},
+		{
+			"aliases": [
+				"Wave3"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(beach@ZombieTypes)",
+						"RowZeroIndex": 5
+					},
+					{
+						"Type": "RTID(beach@ZombieTypes)",
+						"RowZeroIndex": 5
+					}
+				],
+				"AdditionalPlantfood": 0
+			}
+		},
+		{
+			"aliases": [
+				"Wave4"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(beach_fisherman@ZombieTypes)",
+						"RowZeroIndex": 4
+					}
+				],
+				"AdditionalPlantfood": 1
+			}
+		},
+		{
+			"aliases": [
+				"Wave5"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(beach_surfer@ZombieTypes)",
+						"RowZeroIndex": 0
+					},
+					{
+						"Type": "RTID(beach_surfer@ZombieTypes)",
+						"RowZeroIndex": 4
+					}
+				],
+				"AdditionalPlantfood": 0
+			}
+		},
+		{
+			"aliases": [
+				"Wave6"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(beach_fisherman@ZombieTypes)",
+						"RowZeroIndex": 5
+					}
+				],
+				"AdditionalPlantfood": 1
+			}
+		},
+		{
+			"aliases": [
+				"Wave7"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(beach_armor2@ZombieTypes)",
+						"RowZeroIndex": 3
+					}
+				],
+				"AdditionalPlantfood": 0
+			}
+		},
+		{
+			"aliases": [
+				"Wave8"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(beach_armor1@ZombieTypes)",
+						"RowZeroIndex": 1
+					}
+				],
+				"AdditionalPlantfood": 1
+			}
+		},
+		{
+			"aliases": [
+				"Wave9"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(beach_fisherman@ZombieTypes)",
+						"RowZeroIndex": 5
+					}
+				],
+				"AdditionalPlantfood": 0
+			}
+		},
+		{
+			"aliases": [
+				"Wave10"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(duckytube_armor2@ZombieTypes)",
+						"RowZeroIndex": 2
+					},
+					{
+						"Type": "RTID(beach@ZombieTypes)",
+						"RowZeroIndex": 2
+					}
+				],
+				"AdditionalPlantfood": 0
+			}
+		},
+		{
+			"aliases": [
+				"Wave4TidalChangeEvent0"
+			],
+			"objclass": "TidalChangeWaveActionProps",
+			"objdata": {
+				"TidalChange": {
+					"ChangeType": "absolute",
+					"ChangeAmount": 1
+				}
+			}
+		},
+		{
+			"aliases": [
+				"Wave7TidalChangeEvent0"
+			],
+			"objclass": "TidalChangeWaveActionProps",
+			"objdata": {
+				"TidalChange": {
+					"ChangeType": "absolute",
+					"ChangeAmount": 3
+				}
+			}
+		},
+		{
+			"aliases": [
+				"Wave8TidalChangeEvent0"
+			],
+			"objclass": "TidalChangeWaveActionProps",
+			"objdata": {
+				"TidalChange": {
+					"ChangeType": "absolute",
+					"ChangeAmount": 6
+				}
+			}
+		},
+		{
+			"aliases": [
+				"Wave9TidalChangeEvent0"
+			],
+			"objclass": "TidalChangeWaveActionProps",
+			"objdata": {
+				"TidalChange": {
+					"ChangeType": "absolute",
+					"ChangeAmount": 5
+				}
+			}
+		},
+		{
+			"aliases": [
+				"Wave10LowTideEvent0"
+			],
+			"objclass": "BeachStageEventZombieSpawnerProps",
+			"objdata": {
+				"GroupSize": 2,
+				"ZombieCount": 2,
+				"TimeBetweenGroups": 0.5,
+				"TimeBeforeFullSpawn": 0.5,
+				"ColumnStart": 4,
+				"ColumnEnd": 7,
+				"ZombieName": "beach_surfer",
+				"WaveStartMessage": "[WARNING_LOW_TIDE]"
+			}
+		},
+		{
+			"aliases": [
+				"Wave10LowTideEvent1"
+			],
+			"objclass": "BeachStageEventZombieSpawnerProps",
+			"objdata": {
+				"GroupSize": 1,
+				"ZombieCount": 1,
+				"TimeBetweenGroups": 0.5,
+				"TimeBeforeFullSpawn": 0.5,
+				"ColumnStart": 5,
+				"ColumnEnd": 6,
+				"ZombieName": "beach_gargantuar",
+				"WaveStartMessage": "[WARNING_LOW_TIDE]"
+			}
+		},
+		{
+			"aliases": [
+				"Wave10TidalChangeEvent0"
+			],
+			"objclass": "TidalChangeWaveActionProps",
+			"objdata": {
+				"TidalChange": {
+					"ChangeType": "absolute",
+					"ChangeAmount": 2
+				}
+			}
+		},
+		{
+			"aliases": [
+				"NewWaves"
+			],
+			"objclass": "WaveManagerModuleProperties",
+			"objdata": {
+				"ManualStartup": false
+			}
+		}
+	],
+	"version": 1,
+	"IgnoreForValidation": false
+}

@@ -1,0 +1,141 @@
+{
+	"objects": [
+		{
+			"aliases": [
+				"JoustSeasonSchedule"
+			],
+			"objclass": "JoustSeasonSchedule",
+			"objdata": {
+				"SeasonDefinitions": [
+					{
+						"EndDate": 1723482000,
+						"Name": "[SEASON_NAME_CHAMPION]",
+						"RewardsKey": "Season69",
+						"StartDate": 1721062800
+					},
+					{
+						"EndDate": 1725901200,
+						"Name": "[SEASON_NAME_70]",
+						"RewardsKey": "Season70",
+						"StartDate": 1723482000
+					},
+					{
+						"EndDate": 1728320400,
+						"Name": "[SEASON_NAME_71]",
+						"RewardsKey": "Season71",
+						"StartDate": 1725901200
+					},
+					{
+						"EndDate": 1730739600,
+						"Name": "[SEASON_NAME_CHAMPION]",
+						"RewardsKey": "Season72",
+						"StartDate": 1728320400
+					},
+					{
+						"EndDate": 1733158800,
+						"Name": "[SEASON_NAME_73]",
+						"RewardsKey": "Season73",
+						"StartDate": 1730739600
+					},
+					{
+						"EndDate": 1735578000,
+						"Name": "[SEASON_NAME_74]",
+						"RewardsKey": "Season74",
+						"StartDate": 1733158800
+					},
+					{
+						"EndDate": 1737997200,
+						"Name": "[SEASON_NAME_75]",
+						"RewardsKey": "Season75",
+						"StartDate": 1735578000
+					},
+					{
+						"EndDate": 1740416400,
+						"Name": "[SEASON_NAME_76]",
+						"RewardsKey": "Season76",
+						"StartDate": 1737997200
+					},
+					{
+						"EndDate": 1742835600,
+						"Name": "[SEASON_NAME_77]",
+						"RewardsKey": "Season77",
+						"StartDate": 1740416400
+					},
+					{
+						"EndDate": 1745254800,
+						"Name": "[SEASON_NAME_78]",
+						"RewardsKey": "Season78",
+						"StartDate": 1742835600
+					},
+					{
+						"EndDate": 1747674000,
+						"Name": "[SEASON_NAME_CHAMPION]",
+						"RewardsKey": "Season79",
+						"StartDate": 1745254800
+					},
+					{
+						"EndDate": 1750093200,
+						"Name": "[SEASON_NAME_80]",
+						"RewardsKey": "Season80",
+						"StartDate": 1747674000
+					},
+					{
+						"EndDate": 1752512400,
+						"Name": "[SEASON_NAME_81]",
+						"RewardsKey": "Season81",
+						"StartDate": 1750093200
+					},
+					{
+						"EndDate": 1754931600,
+						"Name": "[SEASON_NAME_CHAMPION]",
+						"RewardsKey": "Season82",
+						"StartDate": 1752512400
+					},
+					{
+						"EndDate": 1757350800,
+						"Name": "[SEASON_NAME_83]",
+						"RewardsKey": "Season83",
+						"StartDate": 1754931600
+					},
+					{
+						"EndDate": 1759770000,
+						"Name": "[SEASON_NAME_84]",
+						"RewardsKey": "Season84",
+						"StartDate": 1757350800
+					},
+					{
+						"EndDate": 1762189200,
+						"Name": "[SEASON_NAME_85]",
+						"RewardsKey": "Season85",
+						"StartDate": 1759770000
+					},
+					{
+						"EndDate": 1764608400,
+						"Name": "[SEASON_NAME_86]",
+						"RewardsKey": "Season86",
+						"StartDate": 1762189200
+					},
+					{
+						"EndDate": 1767027600,
+						"Name": "[SEASON_NAME_87]",
+						"RewardsKey": "Season87",
+						"StartDate": 1764608400
+					},
+					{
+						"EndDate": 1769446800,
+						"Name": "[SEASON_NAME_88]",
+						"RewardsKey": "Season88",
+						"StartDate": 1767027600
+					},
+					{
+						"EndDate": 1771866000,
+						"Name": "[SEASON_NAME_89]",
+						"RewardsKey": "Season89",
+						"StartDate": 1769446800
+					}
+				]
+			}
+		}
+	],
+	"version": 1
+}

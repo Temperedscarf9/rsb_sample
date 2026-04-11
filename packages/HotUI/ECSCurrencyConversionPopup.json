@@ -1,0 +1,486 @@
+{
+	"version": 1,
+	"objects": [
+		{
+			"aliases": [
+				"ECSCurrencyConversionPopup"
+			],
+			"objclass": "HotUIWidgetProperties",
+			"objdata": {
+				"EntryPoint": true,
+				"DarkenBackground": 0.7,
+				"Name": "ECSCurrencyConversionPopup",
+				"Width": {
+					"Value": "100.0%"
+				},
+				"Height": {
+					"Value": "100.0%"
+				},
+				"Anchor": {
+					"AnchorPoint": "center",
+					"Parent": ""
+				},
+				"IgnoreSafeArea": true,
+				"Children": [
+					"RTID(CurrencyDialog@.)"
+				]
+			}
+		},
+		{
+			"aliases": [
+				"CurrencyDialog"
+			],
+			"objclass": "HotUIImageBorderProperties",
+			"objdata": {
+				"Name": "CurrencyDialog",
+				"Width": {
+					"Value": "520"
+				},
+				"Height": {
+					"Value": "380"
+				},
+				"Anchor": {
+					"AnchorPoint": "center",
+					"OffsetY": {
+						"Value": "0.0"
+					}
+				},
+				"Padding": {
+					"Left": {
+						"Value": "24.0"
+					},
+					"Top": {
+						"Value": "20.0"
+					},
+					"Right": {
+						"Value": "24.0"
+					},
+					"Bottom": {
+						"Value": "20.0"
+					}
+				},
+				"Children": [
+					"RTID(DialogCard@.)",
+					"RTID(ConversionTitle@.)",
+					"RTID(ConfirmButton@.)"
+				],
+				"DrawType": "normal",
+				"DrawStyle": "stretched",
+				"Image": "IMAGE_UI_DIALOG_ASSET_DIALOGTEXTURE",
+				"ImageInsets": {
+					"Left": {
+						"Value": "12.0"
+					},
+					"Top": {
+						"Value": "13.0"
+					},
+					"Right": {
+						"Value": "12.0"
+					},
+					"Bottom": {
+						"Value": "20.0"
+					}
+				},
+				"BorderDrawType": "9slice",
+				"BorderDrawStyle": "normal",
+				"BorderImage": "IMAGE_UI_DIALOG_ASSET_DIALOGBORDER",
+				"BorderInsets": {
+					"Left": {
+						"Value": "0.0"
+					},
+					"Top": {
+						"Value": "0.0"
+					},
+					"Right": {
+						"Value": "0.0"
+					},
+					"Bottom": {
+						"Value": "0.0"
+					}
+				}
+			}
+		},
+		{
+			"aliases": [
+				"ConversionTitle"
+			],
+			"objclass": "HotUILabelProperties",
+			"objdata": {
+				"Name": "ConversionTitle",
+				"Width": {
+					"Value": "90.0%"
+				},
+				"Height": {
+					"Value": "60.0"
+				},
+				"Anchor": {
+					"AnchorPoint": "top",
+					"OffsetY": {
+						"Value": "-5.0"
+					}
+				},
+				"Label": "Currency Exchange Depot",
+				"HorizontalJustification": "center",
+				"VerticalJustification": "center",
+				"Font": "BLACK_36_HARDSHADOW",
+				"Color": "Yellow"
+			}
+		},
+		{
+			"aliases": [
+				"DialogCard"
+			],
+			"objclass": "HotUIImageProperties",
+			"objdata": {
+				"Name": "DialogCard",
+				"Width": {
+					"Value": "480"
+				},
+				"Height": {
+					"Value": "324"
+				},
+				"Anchor": {
+					"AnchorPoint": "center",
+					"ParentAnchorPoint": "center",
+					"OffsetX": {
+						"Value": "0.0"
+					},
+					"OffsetY": {
+						"Value": "-13.0"
+					}
+				},
+				"DrawType": "9slice",
+				"DrawStyle": "stretched",
+				"IgnoreMouseInput": true,
+				"Resources": [
+				],
+				"Image": "IMAGE_UI_THYMED_EVENTS_ECS_CONVRT_PLANT_CARD",
+				"ImageInsets": {
+					"Left": {
+						"Value": "12.0"
+					},
+					"Top": {
+						"Value": "10.0"
+					},
+					"Right": {
+						"Value": "12.0"
+					},
+					"Bottom": {
+						"Value": "13.0"
+					}
+				},
+				"Children": [
+					"RTID(RateBanner@.)",
+					"RTID(ConversionGraphicContainer@.)"
+				]
+			}
+		},
+		{
+			"aliases": [
+				"RateBanner"
+			],
+			"objclass": "HotUIImageProperties",
+			"objdata": {
+				"Name": "RateBanner",
+				"Width": {
+					"Value": "286"
+				},
+				"Height": {
+					"Value": "30"
+				},
+				"Anchor": {
+					"AnchorPoint": "top",
+					"ParentAnchorPoint": "top",
+					"OffsetY": {
+						"Value": "70.0"
+					}
+				},
+				"DrawType": "normal",
+				"DrawStyle": "stretched",
+				"IgnoreMouseInput": true,
+				"Resources": [
+					"UI_ThymedEvents"
+				],
+				"Image": "IMAGE_UI_THYMED_EVENTS_ECS_CONVRT_RATE_BG",
+				"Children": [
+					"RTID(RateLabel@.)"
+				]
+			}
+		},
+		{
+			"aliases": [
+				"RateLabel"
+			],
+			"objclass": "HotUILabelProperties",
+			"objdata": {
+				"Name": "RateLabel",
+				"Width": {
+					"Value": "100%"
+				},
+				"Height": {
+					"Value": "100%"
+				},
+				"Anchor": {
+					"AnchorPoint": "center"
+				},
+				"Label": "Rate 1 Token = (10) coins",
+				"HorizontalJustification": "center",
+				"VerticalJustification": "center",
+				"Font": "AVENIR_16",
+				"Color": "DarkBrown"
+			}
+		},
+		{
+			"aliases": [
+				"ConversionGraphicContainer"
+			],
+			"objclass": "HotUIWidgetProperties",
+			"objdata": {
+				"Name": "ConversionGraphicContainer",
+				"Width": {
+					"Value": "92%"
+				},
+				"Height": {
+					"Value": "140"
+				},
+				"Anchor": {
+					"AnchorPoint": "center",
+					"ParentAnchorPoint": "center",
+					"OffsetY": {
+						"Value": "16.0"
+					}
+				},
+				"Children": [
+					"RTID(CurrencyImage@.)",
+					"RTID(ArrowImage@.)",
+					"RTID(CoinImage@.)",
+					"RTID(CoinSparklesImage@.)"
+				]
+			}
+		},
+		{
+			"aliases": [
+				"CurrencyImage"
+			],
+			"objclass": "HotUIImageProperties",
+			"objdata": {
+				"Name": "CurrencyImage",
+				"Width": {
+					"Value": "175"
+				},
+				"Height": {
+					"Value": "140"
+				},
+				"Anchor": {
+					"AnchorPoint": "center",
+					"ParentAnchorPoint": "center",
+					"OffsetX": {
+						"Value": "-120.0"
+					},
+					"OffsetY": {
+						"Value": "0.0"
+					}
+				},
+				"DrawStyle": "stretched_aspectY",
+				"IgnoreMouseInput": true,
+				"Children": [
+					"RTID(YourTokensText@.)"
+				]
+			}
+		},
+		{
+			"aliases": [
+				"ArrowImage"
+			],
+			"objclass": "HotUIImageProperties",
+			"objdata": {
+				"Name": "ArrowImage",
+				"Width": {
+					"Value": "80"
+				},
+				"Height": {
+					"Value": "60"
+				},
+				"Anchor": {
+					"AnchorPoint": "center",
+					"ParentAnchorPoint": "center",
+					"OffsetX": {
+						"Value": "10.0"
+					}
+				},
+				"Resources": [
+					"UI_ThymedEvents"
+				],
+				"Image": "IMAGE_UI_THYMED_EVENTS_ECS_CONVRT_ARROW",
+				"DrawStyle": "stretched_aspectY",
+				"IgnoreMouseInput": true
+			}
+		},
+		{
+			"aliases": [
+				"CoinImage"
+			],
+			"objclass": "HotUIImageProperties",
+			"objdata": {
+				"Name": "CoinImage",
+				"Width": {
+					"Value": "100"
+				},
+				"Height": {
+					"Value": "100"
+				},
+				"Anchor": {
+					"AnchorPoint": "center",
+					"ParentAnchorPoint": "center",
+					"OffsetX": {
+						"Value": "120.0"
+					},
+					"OffsetY": {
+						"Value": "5.0"
+					}
+				},
+				"Resources": [
+					"UI_ThymedEvents"
+				],
+				"Image": "IMAGE_UI_THYMED_EVENTS_ECS_CONVRT_COIN",
+				"DrawStyle": "stretched_aspectY",
+				"IgnoreMouseInput": true
+			}
+		},
+		{
+			"aliases": [
+				"CoinSparklesImage"
+			],
+			"objclass": "HotUIImageProperties",
+			"objdata": {
+				"Name": "CoinSparklesImage",
+				"Width": {
+					"Value": "128"
+				},
+				"Height": {
+					"Value": "111"
+				},
+				"Anchor": {
+					"AnchorPoint": "center",
+					"ParentAnchorPoint": "center",
+					"OffsetX": {
+						"Value": "120.0"
+					},
+					"OffsetY": {
+						"Value": "0.0"
+					}
+				},
+				"Resources": [
+					"UI_ThymedEvents"
+				],
+				"Image": "IMAGE_UI_THYMED_EVENTS_ECS_CONVRT_SPARKLES",
+				"DrawStyle": "stretched_aspectY",
+				"IgnoreMouseInput": true,
+				"Children": [
+					"RTID(ReceiveCoinsText@.)"
+				]
+			}
+		},
+		{
+			"aliases": [
+				"YourTokensText"
+			],
+			"objclass": "HotUILabelProperties",
+			"objdata": {
+				"Name": "YourTokensText",
+				"Width": {
+					"Value": "200"
+				},
+				"Height": {
+					"Value": "40"
+				},
+				"Anchor": {
+					"AnchorPoint": "center",
+					"ParentAnchorPoint": "center",
+					"OffsetY": {
+						"Value": "100.0"
+					}
+				},
+				"Label": "Your Tokens = 30",
+				"HorizontalJustification": "center",
+				"VerticalJustification": "top",
+				"Font": "AVENIR_16",
+				"Color": "DarkBrown"
+			}
+		},
+		{
+			"aliases": [
+				"ReceiveCoinsText"
+			],
+			"objclass": "HotUILabelProperties",
+			"objdata": {
+				"Name": "ReceiveCoinsText",
+				"Width": {
+					"Value": "200"
+				},
+				"Height": {
+					"Value": "40"
+				},
+				"Anchor": {
+					"AnchorPoint": "center",
+					"ParentAnchorPoint": "center",
+					"OffsetY": {
+						"Value": "100.0"
+					}
+				},
+				"Label": "Receive Coins = 10",
+				"HorizontalJustification": "center",
+				"VerticalJustification": "top",
+				"Font": "AVENIR_16",
+				"Color": "DarkBrown"
+			}
+		},
+		{
+			"aliases": [
+				"ConfirmButton"
+			],
+			"objclass": "HotUIButtonProperties",
+			"objdata": {
+				"Name": "ConfirmButton",
+				"Anchor": {
+					"AnchorPoint": "bottom",
+					"ParentAnchorPoint": "bottom",
+					"OffsetX": {
+						"Value": "0.0"
+					},
+					"OffsetY": {
+						"Value": "28.0"
+					}
+				},
+				"Width": {
+					"Value": "130.0"
+				},
+				"Height": {
+					"Value": "45"
+				},
+				"Children": [
+				],
+				"Label": "GREAT",
+				"LabelInset": {
+					"Left": {
+						"Value": "10.0"
+					},
+					"Top": {
+						"Value": "5.0"
+					},
+					"Right": {
+						"Value": "10.0"
+					},
+					"Bottom": {
+						"Value": "5.0"
+					}
+				},
+				"LabelHorizontalJustification": "center",
+				"Font": "Dialog_Header_Font_36",
+				"ButtonImageType": "9slice",
+				"UpAudio": "Play_UI_Menu_Button_Continue_Release",
+				"DownAudio": "Play_UI_Menu_Button_Continue_Press"
+			}
+		}
+	]
+}

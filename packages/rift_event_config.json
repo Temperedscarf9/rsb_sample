@@ -1,0 +1,389 @@
+{
+	"objects": [
+		{
+			"aliases": [
+				"RiftBase1ConfigKey"
+			],
+			"objclass": "RiftConfigSheet",
+			"objdata": {
+				"EnergyRefillCap": 15,
+				"EnergyRefillPeriodSeconds": 960,
+				"FirstClearRewards": {
+					"DefaultLevelClearRewards": {
+						"FirstClearRewards": [
+							{
+								"Award": "coins",
+								"AwardQuantity": 500
+							},
+							{
+								"Award": "coins",
+								"AwardQuantity": 1000
+							},
+							{
+								"Award": "coins",
+								"AwardQuantity": 1500
+							}
+						]
+					},
+					"LevelClearRewards": [
+						{
+							"FirstClearRewards": [
+								{
+									"Award": "coins",
+									"AwardQuantity": 600
+								},
+								{
+									"Award": "plantXP",
+									"AwardParam": "featured_plant",
+									"AwardQuantity": 5
+								},
+								{
+									"Award": "gems",
+									"AwardQuantity": 4
+								}
+							]
+						},
+						{
+							"FirstClearRewards": [
+								{
+									"Award": "coins",
+									"AwardQuantity": 800
+								},
+								{
+									"Award": "gems",
+									"AwardQuantity": 4
+								},
+								{
+									"Award": "plantXP",
+									"AwardParam": "featured_plant",
+									"AwardQuantity": 10
+								}
+							]
+						},
+						{
+							"FirstClearRewards": [
+								{
+									"Award": "coins",
+									"AwardQuantity": 1000
+								},
+								{
+									"Award": "plantXP",
+									"AwardParam": "featured_plant",
+									"AwardQuantity": 5
+								},
+								{
+									"Award": "gems",
+									"AwardQuantity": 4
+								}
+							]
+						},
+						{
+							"FirstClearRewards": [
+								{
+									"Award": "coins",
+									"AwardQuantity": 1200
+								},
+								{
+									"Award": "gems",
+									"AwardQuantity": 4
+								},
+								{
+									"Award": "plantXP",
+									"AwardParam": "featured_plant",
+									"AwardQuantity": 15
+								}
+							]
+						},
+						{
+							"FirstClearRewards": [
+								{
+									"Award": "coins",
+									"AwardQuantity": 1400
+								},
+								{
+									"Award": "plantXP",
+									"AwardParam": "featured_plant",
+									"AwardQuantity": 10
+								},
+								{
+									"Award": "gems",
+									"AwardQuantity": 4
+								}
+							]
+						}
+					]
+				},
+				"PerkSelectionCosts": [
+					0,
+					5,
+					10
+				],
+				"RiftLength": 604800,
+				"RiftLevelCosts": [
+					5,
+					5,
+					5
+				],
+				"RotationStartDate": 1704585600,
+				"TitleText": "[RIFT_TITLE_TEXT_BASE]",
+				"ZPSBackupRewards": [
+					{
+						"Award": "coins",
+						"AwardQuantity": 1000
+					},
+					{
+						"Award": "coins",
+						"AwardQuantity": 1500
+					},
+					{
+						"Award": "coins",
+						"AwardQuantity": 2000
+					}
+				],
+				"ZPSCap": 150,
+				"ZPSDecayPeriodSeconds": 0,
+				"ZPSGainedPerDifficultyLevel": [
+					20,
+					25,
+					30
+				],
+				"ZPSResetValue": 0,
+				"ZombossAvailableHours": 999,
+				"ZombossCycleHours": 12,
+				"ZombossFightsPerCycle": 1,
+				"ZombossRewards": {
+					"PinataTypeForOpeningSequence": "free",
+					"ProgressionRewards": [
+						{
+							"Attempt": 0,
+							"DifficultyList": [
+								{
+									"Rewards": [
+										{
+											"Award": "coins",
+											"AwardQuantity": 500
+										},
+										{
+											"Award": "pinata",
+											"AwardParam": "free_rift_world_plant_5",
+											"AwardQuantity": 2
+										},
+										{
+											"Award": "plantXP",
+											"AwardParam": "featured_plant",
+											"AwardQuantity": 10
+										}
+									]
+								},
+								{
+									"Rewards": [
+										{
+											"Award": "coins",
+											"AwardQuantity": 1000
+										},
+										{
+											"Award": "pinata",
+											"AwardParam": "free_rift_world_plant_5",
+											"AwardQuantity": 3
+										},
+										{
+											"Award": "plantXP",
+											"AwardParam": "featured_plant",
+											"AwardQuantity": 15
+										}
+									]
+								},
+								{
+									"Rewards": [
+										{
+											"Award": "coins",
+											"AwardQuantity": 2000
+										},
+										{
+											"Award": "pinata",
+											"AwardParam": "free_rift_world_plant_5",
+											"AwardQuantity": 4
+										},
+										{
+											"Award": "plantXP",
+											"AwardParam": "featured_plant",
+											"AwardQuantity": 20
+										}
+									]
+								},
+								{
+									"Rewards": [
+										{
+											"Award": "coins",
+											"AwardQuantity": 1700
+										},
+										{
+											"Award": "coins",
+											"AwardQuantity": 0
+										},
+										{
+											"Award": "coins",
+											"AwardQuantity": 0
+										}
+									]
+								}
+							]
+						},
+						{
+							"Attempt": 1,
+							"DifficultyList": [
+								{
+									"Rewards": [
+										{
+											"Award": "coins",
+											"AwardQuantity": 500
+										},
+										{
+											"Award": "pinata",
+											"AwardParam": "free_rift_world_plant_5",
+											"AwardQuantity": 2
+										},
+										{
+											"Award": "plantXP",
+											"AwardParam": "featured_plant",
+											"AwardQuantity": 10
+										}
+									]
+								},
+								{
+									"Rewards": [
+										{
+											"Award": "coins",
+											"AwardQuantity": 1000
+										},
+										{
+											"Award": "pinata",
+											"AwardParam": "free_rift_world_plant_5",
+											"AwardQuantity": 3
+										},
+										{
+											"Award": "plantXP",
+											"AwardParam": "featured_plant",
+											"AwardQuantity": 15
+										}
+									]
+								},
+								{
+									"Rewards": [
+										{
+											"Award": "coins",
+											"AwardQuantity": 2000
+										},
+										{
+											"Award": "pinata",
+											"AwardParam": "free_rift_world_plant_5",
+											"AwardQuantity": 4
+										},
+										{
+											"Award": "plantXP",
+											"AwardParam": "featured_plant",
+											"AwardQuantity": 20
+										}
+									]
+								},
+								{
+									"Rewards": [
+										{
+											"Award": "coins",
+											"AwardQuantity": 1700
+										},
+										{
+											"Award": "coins",
+											"AwardQuantity": 0
+										},
+										{
+											"Award": "coins",
+											"AwardQuantity": 0
+										}
+									]
+								}
+							]
+						},
+						{
+							"Attempt": 2,
+							"DifficultyList": [
+								{
+									"Rewards": [
+										{
+											"Award": "coins",
+											"AwardQuantity": 500
+										},
+										{
+											"Award": "pinata",
+											"AwardParam": "free_rift_world_plant_5",
+											"AwardQuantity": 2
+										},
+										{
+											"Award": "plantXP",
+											"AwardParam": "featured_plant",
+											"AwardQuantity": 10
+										}
+									]
+								},
+								{
+									"Rewards": [
+										{
+											"Award": "coins",
+											"AwardQuantity": 1000
+										},
+										{
+											"Award": "pinata",
+											"AwardParam": "free_rift_world_plant_5",
+											"AwardQuantity": 3
+										},
+										{
+											"Award": "plantXP",
+											"AwardParam": "featured_plant",
+											"AwardQuantity": 15
+										}
+									]
+								},
+								{
+									"Rewards": [
+										{
+											"Award": "coins",
+											"AwardQuantity": 2000
+										},
+										{
+											"Award": "pinata",
+											"AwardParam": "free_rift_world_plant_5",
+											"AwardQuantity": 4
+										},
+										{
+											"Award": "plantXP",
+											"AwardParam": "featured_plant",
+											"AwardQuantity": 20
+										}
+									]
+								},
+								{
+									"Rewards": [
+										{
+											"Award": "coins",
+											"AwardQuantity": 1700
+										},
+										{
+											"Award": "coins",
+											"AwardQuantity": 0
+										},
+										{
+											"Award": "coins",
+											"AwardQuantity": 0
+										}
+									]
+								}
+							]
+						}
+					]
+				},
+				"ZombossUnlockCost": 100
+			}
+		}
+	],
+	"version": 1
+}

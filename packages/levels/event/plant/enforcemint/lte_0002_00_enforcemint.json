@@ -1,0 +1,414 @@
+{
+	"objects": [
+		{
+			"objclass": "LevelDefinition",
+			"objdata": {
+				"Name": "[LTE_POTW_LEVEL_NAME]",
+				"LevelNumber": 2,
+				"StageModule": "RTID(IceageStage@LevelModules)",
+				"Modules": [
+					"RTID(StandardIntro@LevelModules)",
+					"RTID(LevelEscalationModule@CurrentLevel)",
+					"RTID(FastSunDropper@LevelModules)",
+					"RTID(IceageMowers@LevelModules)",
+					"RTID(NewWaves@CurrentLevel)",
+					"RTID(DefaultZombieWinCondition@LevelModules)",
+					"RTID(SeedBank@CurrentLevel)",
+					"RTID(ZombiesDeadWinCon@LevelModules)",
+					"RTID(FrozenPlantPlacement@CurrentLevel)"
+				],
+				"Loot": "RTID(DefaultLoot@LevelModules)",
+				"NormalPresentTable": "egypt_normal_01",
+				"ShinyPresentTable": "egypt_shiny_01",
+				"FirstIntroNarrative": "EMPOWERMINT_LEVELUP_INTRO",
+				"LevelPowerupSet": "LevelPowerupsDisabled",
+				"AssociatedPlant": "enforcemint",
+				"StartingSun": 250
+			}
+		},
+		{
+			"aliases": [
+				"SeedBank"
+			],
+			"objclass": "SeedBankProperties",
+			"objdata": {
+				"PlantExcludeList": [
+				],
+				"PresetPlantList": [
+					{
+						"Level": 10,
+						"PlantType": "enforcemint"
+					},
+					{
+						"Level": -1,
+						"PlantType": "wasabiwhip"
+					}
+				],
+				"SelectionMethod": "chooser"
+			}
+		},
+		{
+			"aliases": [
+				"FrozenPlantPlacement"
+			],
+			"objclass": "InitialPlantProperties",
+			"objdata": {
+				"InitialPlantPlacements": [
+					{
+						"Condition": "icecubed",
+						"GridX": 4,
+						"GridY": 0,
+						"Level": "-1",
+						"TypeName": "iceburg"
+					},
+					{
+						"Condition": "icecubed",
+						"GridX": 5,
+						"GridY": 0,
+						"Level": "-1",
+						"TypeName": "iceburg"
+					},
+					{
+						"Condition": "icecubed",
+						"GridX": 6,
+						"GridY": 0,
+						"Level": "-1",
+						"TypeName": "iceburg"
+					},
+					{
+						"Condition": "icecubed",
+						"GridX": 7,
+						"GridY": 0,
+						"Level": "-1",
+						"TypeName": "iceburg"
+					},
+					{
+						"Condition": "icecubed",
+						"GridX": 8,
+						"GridY": 0,
+						"Level": "-1",
+						"TypeName": "iceburg"
+					},
+					{
+						"Condition": "icecubed",
+						"GridX": 4,
+						"GridY": 1,
+						"Level": "-1",
+						"TypeName": "iceburg"
+					},
+					{
+						"Condition": "icecubed",
+						"GridX": 5,
+						"GridY": 1,
+						"Level": "-1",
+						"TypeName": "iceburg"
+					},
+					{
+						"Condition": "icecubed",
+						"GridX": 6,
+						"GridY": 1,
+						"Level": "-1",
+						"TypeName": "iceburg"
+					},
+					{
+						"Condition": "icecubed",
+						"GridX": 7,
+						"GridY": 1,
+						"Level": "-1",
+						"TypeName": "iceburg"
+					},
+					{
+						"Condition": "icecubed",
+						"GridX": 8,
+						"GridY": 1,
+						"Level": "-1",
+						"TypeName": "iceburg"
+					},
+					{
+						"Condition": "icecubed",
+						"GridX": 4,
+						"GridY": 2,
+						"Level": "-1",
+						"TypeName": "iceburg"
+					},
+					{
+						"Condition": "icecubed",
+						"GridX": 5,
+						"GridY": 2,
+						"Level": "-1",
+						"TypeName": "iceburg"
+					},
+					{
+						"Condition": "icecubed",
+						"GridX": 6,
+						"GridY": 2,
+						"Level": "-1",
+						"TypeName": "iceburg"
+					},
+					{
+						"Condition": "icecubed",
+						"GridX": 7,
+						"GridY": 2,
+						"Level": "-1",
+						"TypeName": "iceburg"
+					},
+					{
+						"Condition": "icecubed",
+						"GridX": 8,
+						"GridY": 2,
+						"Level": "-1",
+						"TypeName": "iceburg"
+					},
+					{
+						"Condition": "icecubed",
+						"GridX": 4,
+						"GridY": 3,
+						"Level": "-1",
+						"TypeName": "iceburg"
+					},
+					{
+						"Condition": "icecubed",
+						"GridX": 5,
+						"GridY": 3,
+						"Level": "-1",
+						"TypeName": "iceburg"
+					},
+					{
+						"Condition": "icecubed",
+						"GridX": 6,
+						"GridY": 3,
+						"Level": "-1",
+						"TypeName": "iceburg"
+					},
+					{
+						"Condition": "icecubed",
+						"GridX": 7,
+						"GridY": 3,
+						"Level": "-1",
+						"TypeName": "iceburg"
+					},
+					{
+						"Condition": "icecubed",
+						"GridX": 8,
+						"GridY": 3,
+						"Level": "-1",
+						"TypeName": "iceburg"
+					},
+					{
+						"Condition": "icecubed",
+						"GridX": 4,
+						"GridY": 4,
+						"Level": "-1",
+						"TypeName": "iceburg"
+					},
+					{
+						"Condition": "icecubed",
+						"GridX": 5,
+						"GridY": 4,
+						"Level": "-1",
+						"TypeName": "iceburg"
+					},
+					{
+						"Condition": "icecubed",
+						"GridX": 6,
+						"GridY": 4,
+						"Level": "-1",
+						"TypeName": "iceburg"
+					},
+					{
+						"Condition": "icecubed",
+						"GridX": 7,
+						"GridY": 4,
+						"Level": "-1",
+						"TypeName": "iceburg"
+					},
+					{
+						"Condition": "icecubed",
+						"GridX": 8,
+						"GridY": 4,
+						"Level": "-1",
+						"TypeName": "iceburg"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"LevelEscalationModule"
+			],
+			"objclass": "LevelEscalationModuleProperties",
+			"objdata": {
+				"FlagCount": 2,
+				"PlantfoodToSpawnCount": 2,
+				"PointIncrementPerWave": 150,
+				"StartingPoints": 100,
+				"WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)",
+				"WavesPerFlag": 4,
+				"ZombiePool": [
+					"RTID(iceage@ZombieTypes)",
+					"RTID(iceage_armor1@ZombieTypes)",
+					"RTID(iceage_armor2@ZombieTypes)",
+					"RTID(iceage_troglobite@ZombieTypes)",
+					"RTID(iceage_dodo@ZombieTypes)"
+				]
+			}
+		},
+		{
+			"aliases": [
+				"WaveManagerProps"
+			],
+			"objclass": "WaveManagerProperties",
+			"objdata": {
+				"MaxNextWaveHealthPercentage": 0.6,
+				"MinNextWaveHealthPercentage": 0.5,
+				"Waves": [
+					[
+						"RTID(Wave1@CurrentLevel)"
+					],
+					[
+						"RTID(Wave2@CurrentLevel)"
+					],
+					[
+						"RTID(Wave3@CurrentLevel)"
+					],
+					[
+						"RTID(Wave4@CurrentLevel)"
+					],
+					[
+						"RTID(Wave5@CurrentLevel)"
+					],
+					[
+						"RTID(Wave6@CurrentLevel)"
+					],
+					[
+						"RTID(Wave7@CurrentLevel)"
+					],
+					[
+						"RTID(Wave8@CurrentLevel)"
+					]
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave1"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"Zombies": [
+					{
+						"Type": "RTID(iceage@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave2"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+					{
+						"Type": "RTID(iceage_troglobite@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(iceage_troglobite@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave3"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+					{
+						"Type": "RTID(iceage_troglobite@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave4"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(iceage_troglobite@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave5"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+					{
+						"Type": "RTID(iceage_troglobite@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave6"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(iceage_troglobite@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave7"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(iceage_troglobite@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave8"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+					{
+						"Type": "RTID(iceage_troglobite@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"NewWaves"
+			],
+			"objclass": "WaveManagerModuleProperties",
+			"objdata": {
+			}
+		}
+	],
+	"version": 1
+}

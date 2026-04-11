@@ -1,0 +1,26 @@
+{
+	"version": 1,
+	"objects": [
+		{
+			"aliases": [
+				"VisualTagsScreen"
+			],
+			"objclass": "HotUIWidgetProperties",
+			"objdata": {
+				"EntryPoint": true,
+				"Name": "VisualTagsScreen",
+				"Width": {
+					"Value": "screen_width"
+				},
+				"Height": {
+					"Value": "100%"
+				},
+				"Anchor": {
+					"AnchorPoint": "center",
+					"ParentAnchorPoint": "center"
+				},
+				"IgnoreMouseInput": true
+			}
+		}
+	]
+}

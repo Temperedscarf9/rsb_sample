@@ -1,0 +1,792 @@
+{
+	"#comment": "Rift Eighties Zomboss",
+	"objects": [
+		{
+			"objclass": "LevelDefinition",
+			"objdata": {
+				"Description": "[PLAYERS_TRIP_TO_RIFT]",
+				"DisablePlantBoosts": false,
+				"GridItemLevel": 1,
+				"LevelMutator": "RTID(LevelMutator@CurrentLevel)",
+				"LevelNumber": 0,
+				"LevelPowerupSet": "",
+				"Loot": "RTID(NoLoot@LevelModules)",
+				"LossModule": "RTID(RiftOutro@LevelModules)",
+				"Modules": [
+					"RTID(DefaultSunDropper@LevelModules)",
+					"RTID(EightiesZombossMowers@LevelModules)",
+					"RTID(SeedBank@CurrentLevel)",
+					"RTID(DefaultZombieWinCondition@LevelModules)",
+					"RTID(NewWaves@CurrentLevel)",
+					"RTID(LastStand@CurrentLevel)",
+					"RTID(LevelDifficultyScaling@CurrentLevel)",
+					"RTID(SeedPacketHalfTimeModule@LevelModules)",
+					"RTID(ZombossBattle@CurrentLevel)",
+					"RTID(WaveDuplicator@CurrentLevel)",
+					"RTID(PerkActivator@CurrentLevel)",
+					"RTID(DefaultZombossRiftPointOfLoss@LevelModules)",
+					"RTID(FutureLinkedTileGroups@CurrentLevel)",
+					"RTID(Speakers@CurrentLevel)"
+				],
+				"Name": "",
+				"NormalPresentTable": "dark_normal_01",
+				"PerksDisabledInLevel": [
+					"moarscore",
+					"applyconditionsuncarrier50"
+				],
+				"PerksDisabledPerDifficulty": [
+					[
+					],
+					[
+					],
+					[
+					]
+				],
+				"ShinyPresentTable": "dark_shiny_01",
+				"StageModule": "RTID(EightiesStage@LevelModules)",
+				"SuppressAccountUpgrades": true,
+				"SuppressDynamicTutorial": true,
+				"SuppressPlantfoodPurchase": false,
+				"VictoryModule": "RTID(RiftOutro@LevelModules)"
+			}
+		},
+		{
+			"aliases": [
+				"PerkActivator"
+			],
+			"objclass": "PerkHandlerModuleProperties",
+			"objdata": {
+			}
+		},
+		{
+			"aliases": [
+				"LevelMutator"
+			],
+			"objclass": "LevelMutatorModuleProperties",
+			"objdata": {
+				"MutatorTables": [
+					"RTID(MutatorPropsRiftZomboss_IceAge@LevelMutatorTables)",
+					"RTID(MutatorRiftZombossBattery1@LevelMutatorTables)",
+					"RTID(MutatorGridRiftLinkedTiles3@LevelMutatorTables)"
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Speakers"
+			],
+			"objclass": "InitialGridItemProperties",
+			"objdata": {
+				"InitialGridItemPlacements": [
+					{
+						"GridX": 6,
+						"GridY": 0,
+						"TypeName": "speaker_zomboss"
+					},
+					{
+						"GridX": 6,
+						"GridY": 1,
+						"TypeName": "speaker_zomboss"
+					},
+					{
+						"GridX": 6,
+						"GridY": 2,
+						"TypeName": "speaker_zomboss"
+					},
+					{
+						"GridX": 6,
+						"GridY": 3,
+						"TypeName": "speaker_zomboss"
+					},
+					{
+						"GridX": 6,
+						"GridY": 4,
+						"TypeName": "speaker_zomboss"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"WaveDuplicator"
+			],
+			"objclass": "WaveDuplicatorModuleProperties",
+			"objdata": {
+				"PeriodOfWavesToLoop": 7,
+				"WaveSetsToAppend": 20
+			}
+		},
+		{
+			"aliases": [
+				"FutureLinkedTileGroups"
+			],
+			"objclass": "PowerTileProperties",
+			"objdata": {
+				"LinkedTiles": [
+					{
+						"Group": "delta",
+						"Location": {
+							"mX": 3,
+							"mY": 0
+						},
+						"PropagationDelay": 1.5
+					},
+					{
+						"Group": "delta",
+						"Location": {
+							"mX": 0,
+							"mY": 1
+						},
+						"PropagationDelay": 1.5
+					},
+					{
+						"Group": "delta",
+						"Location": {
+							"mX": 2,
+							"mY": 2
+						},
+						"PropagationDelay": 1.5
+					},
+					{
+						"Group": "delta",
+						"Location": {
+							"mX": 0,
+							"mY": 3
+						},
+						"PropagationDelay": 1.5
+					},
+					{
+						"Group": "delta",
+						"Location": {
+							"mX": 3,
+							"mY": 4
+						},
+						"PropagationDelay": 1.5
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"ZombossBattle"
+			],
+			"objclass": "ZombossRiftBattleModuleProperties",
+			"objdata": {
+				"ReservedColumnCount": 3,
+				"ZombossDeathColumn": 5,
+				"ZombossDeathRow": 3,
+				"ZombossMechType": "zombossmech_eighties_rift",
+				"ZombossSpawnGridPosition": {
+					"mX": 6,
+					"mY": 4
+				}
+			}
+		},
+		{
+			"aliases": [
+				"SeedBank"
+			],
+			"objclass": "SeedBankProperties",
+			"objdata": {
+				"PlantExcludeList": [
+				],
+				"PresetPlantList": [
+					{
+						"PlantType": "powerlily",
+						"Level": -1
+					}
+				],
+				"SelectionMethod": "chooser"
+			}
+		},
+		{
+			"aliases": [
+				"LastStand"
+			],
+			"objclass": "LastStandMinigameProperties",
+			"objdata": {
+				"PreSeedchooserFlow": "rift",
+				"StartingPlantfood": 1,
+				"StartingSun": 1850
+			}
+		},
+		{
+			"aliases": [
+				"LevelDifficultyScaling"
+			],
+			"objclass": "LevelDifficultyScalingModuleProperties",
+			"objdata": {
+				"DifficultyRulesType": "RiftDifficulty",
+				"ZombieLevelSwaps": [
+					{
+						"Level": 0,
+						"Swaps": [
+							{
+								"From": "RTID(eighties@ZombieTypes)",
+								"To": [
+									"RTID(eighties_glitter@ZombieTypes)",
+									"RTID(future_armor1@ZombieTypes)",
+									"RTID(eighties_imp@ZombieTypes)"
+								]
+							},
+							{
+								"From": "RTID(eighties_armor1@ZombieTypes)",
+								"To": [
+									"RTID(poncho@ZombieTypes)",
+									"RTID(ra@ZombieTypes)",
+									"RTID(eighties_punk@ZombieTypes)"
+								]
+							},
+							{
+								"From": "RTID(eighties_armor2@ZombieTypes)",
+								"To": [
+									"RTID(eighties_mc@ZombieTypes)",
+									"RTID(poncho@ZombieTypes)"
+								]
+							},
+							{
+								"From": "RTID(eighties_gargantuar@ZombieTypes)",
+								"To": [
+									"RTID(eighties_gargantuar@ZombieTypes)",
+									"RTID(ra@ZombieTypes)"
+								]
+							}
+						]
+					},
+					{
+						"Level": 4,
+						"Swaps": [
+							{
+								"From": "RTID(eighties@ZombieTypes)",
+								"To": [
+									"RTID(eighties_boombox@ZombieTypes)",
+									"RTID(eighties_imp@ZombieTypes)",
+									"RTID(future_armor1@ZombieTypes)"
+								]
+							},
+							{
+								"From": "RTID(eighties_armor1@ZombieTypes)",
+								"To": [
+									"RTID(ra@ZombieTypes)",
+									"RTID(poncho@ZombieTypes)",
+									"RTID(eighties_breakdancer@ZombieTypes)"
+								]
+							},
+							{
+								"From": "RTID(eighties_armor2@ZombieTypes)",
+								"To": [
+									"RTID(ra@ZombieTypes)",
+									"RTID(eighties_mc@ZombieTypes)",
+									"RTID(eighties_imp@ZombieTypes)"
+								]
+							},
+							{
+								"From": "RTID(eighties_gargantuar@ZombieTypes)",
+								"To": [
+									"RTID(eighties_gargantuar@ZombieTypes)"
+								]
+							}
+						]
+					},
+					{
+						"Level": 7,
+						"Swaps": [
+							{
+								"From": "RTID(eighties@ZombieTypes)",
+								"To": [
+									"RTID(ra@ZombieTypes)",
+									"RTID(eighties_arcade@ZombieTypes)",
+									"RTID(poncho@ZombieTypes)"
+								]
+							},
+							{
+								"From": "RTID(eighties_armor1@ZombieTypes)",
+								"To": [
+									"RTID(eighties_8bit_armor1@ZombieTypes)",
+									"RTID(eighties_imp@ZombieTypes)"
+								]
+							},
+							{
+								"From": "RTID(eighties_armor2@ZombieTypes)",
+								"To": [
+									"RTID(eighties_punk@ZombieTypes)",
+									"RTID(ra@ZombieTypes)",
+									"RTID(poncho@ZombieTypes)"
+								]
+							},
+							{
+								"From": "RTID(eighties_gargantuar@ZombieTypes)",
+								"To": [
+									"RTID(eighties_gargantuar@ZombieTypes)"
+								]
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"NewWaves"
+			],
+			"objclass": "WaveManagerModuleProperties",
+			"objdata": {
+				"DynamicZombies": [
+					{
+						"PointIncrementPerWave": -1,
+						"StartingPoints": -1,
+						"StartingWave": 3,
+						"ZombiePool": [
+							"RTID(eighties@ZombieTypes)",
+							"RTID(eighties_armor1@ZombieTypes)",
+							"RTID(eighties_armor2@ZombieTypes)"
+						]
+					},
+					{
+						"PointIncrementPerWave": -1,
+						"StartingPoints": -1,
+						"StartingWave": 4,
+						"ZombiePool": [
+							"RTID(eighties@ZombieTypes)",
+							"RTID(eighties_armor1@ZombieTypes)",
+							"RTID(eighties_armor2@ZombieTypes)"
+						]
+					},
+					{
+						"PointIncrementPerWave": -1,
+						"StartingPoints": -1,
+						"StartingWave": 5,
+						"ZombiePool": [
+							"RTID(eighties@ZombieTypes)",
+							"RTID(eighties_armor1@ZombieTypes)",
+							"RTID(eighties_armor2@ZombieTypes)"
+						]
+					},
+					{
+						"PointIncrementPerWave": 50,
+						"StartingPoints": 200,
+						"StartingWave": 1,
+						"ZombiePool": [
+							"RTID(eighties@ZombieTypes)",
+							"RTID(eighties_armor1@ZombieTypes)",
+							"RTID(eighties_armor2@ZombieTypes)"
+						]
+					},
+					{
+						"PointIncrementPerWave": 1,
+						"StartingPoints": 1,
+						"StartingWave": 5,
+						"ZombiePool": [
+							"RTID(eighties@ZombieTypes)",
+							"RTID(eighties_armor1@ZombieTypes)",
+							"RTID(eighties_armor2@ZombieTypes)"
+						]
+					},
+					{
+						"PointIncrementPerWave": 1,
+						"StartingPoints": 1,
+						"StartingWave": 4,
+						"ZombiePool": [
+							"RTID(eighties@ZombieTypes)",
+							"RTID(eighties_armor1@ZombieTypes)",
+							"RTID(eighties_armor2@ZombieTypes)"
+						]
+					},
+					{
+						"PointIncrementPerWave": 1,
+						"StartingPoints": 1,
+						"StartingWave": 3,
+						"ZombiePool": [
+							"RTID(eighties@ZombieTypes)",
+							"RTID(eighties_armor1@ZombieTypes)",
+							"RTID(eighties_armor2@ZombieTypes)"
+						]
+					}
+				],
+				"ManualStartup": true,
+				"WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+			}
+		},
+		{
+			"aliases": [
+				"WaveManagerProps"
+			],
+			"objclass": "WaveManagerProperties",
+			"objdata": {
+				"FlagWaveInterval": 100,
+				"WaveCount": 10,
+				"WaveSpendingPointIncrement": 200,
+				"WaveSpendingPoints": 200,
+				"Waves": [
+					[
+						"RTID(Wave1@CurrentLevel)"
+					],
+					[
+						"RTID(Wave2@CurrentLevel)",
+						"RTID(Wave2SunDropperEvent0@CurrentLevel)"
+					],
+					[
+						"RTID(Wave3@CurrentLevel)"
+					],
+					[
+						"RTID(Wave4@CurrentLevel)",
+						"RTID(Wave4PortalsEvent0@CurrentLevel)",
+						"RTID(Wave4PortalsEvent1@CurrentLevel)",
+						"RTID(Wave4SunDropperEvent0@CurrentLevel)"
+					],
+					[
+						"RTID(Wave5@CurrentLevel)"
+					],
+					[
+						"RTID(Wave6@CurrentLevel)",
+						"RTID(Wave6SunDropperEvent0@CurrentLevel)"
+					],
+					[
+						"RTID(Wave7@CurrentLevel)",
+						"RTID(Wave7PortalsEvent0@CurrentLevel)"
+					],
+					[
+						"RTID(Wave8@CurrentLevel)",
+						"RTID(Wave8SunDropperEvent0@CurrentLevel)"
+					],
+					[
+						"RTID(Wave9@CurrentLevel)"
+					],
+					[
+						"RTID(Wave10@CurrentLevel)",
+						"RTID(Wave10PortalsEvent0@CurrentLevel)",
+						"RTID(Wave10SunDropperEvent0@CurrentLevel)"
+					]
+				],
+				"WavesAlwaysRandomized": true
+			}
+		},
+		{
+			"aliases": [
+				"Wave1"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Row": "3",
+						"Type": "RTID(eighties_gargantuar@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave2"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Row": "5",
+						"Type": "RTID(eighties@ZombieTypes)"
+					},
+					{
+						"Row": "5",
+						"Type": "RTID(eighties@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave3"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Row": "4",
+						"Type": "RTID(eighties@ZombieTypes)"
+					},
+					{
+						"Row": "4",
+						"Type": "RTID(eighties@ZombieTypes)"
+					},
+					{
+						"Row": "2",
+						"Type": "RTID(eighties_gargantuar@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave4"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Row": "3",
+						"Type": "RTID(eighties@ZombieTypes)"
+					},
+					{
+						"Row": "3",
+						"Type": "RTID(eighties@ZombieTypes)"
+					},
+					{
+						"Row": "2",
+						"Type": "RTID(eighties@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave5"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Row": "5",
+						"Type": "RTID(eighties_gargantuar@ZombieTypes)"
+					},
+					{
+						"Row": "3",
+						"Type": "RTID(eighties_breakdancer@ZombieTypes)"
+					},
+					{
+						"Row": "1",
+						"Type": "RTID(eighties_breakdancer@ZombieTypes)"
+					},
+					{
+						"Row": "1",
+						"Type": "RTID(eighties_breakdancer@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave6"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"ForcedCondition": {
+					"Zombies": [
+						{
+							"Row": "4",
+							"Type": "RTID(eighties_boombox@ZombieTypes)"
+						},
+						{
+							"Row": "2",
+							"Type": "RTID(eighties_boombox@ZombieTypes)"
+						},
+						{
+							"Row": "2",
+							"Type": "RTID(eighties_breakdancer@ZombieTypes)"
+						}
+					]
+				}
+			}
+		},
+		{
+			"aliases": [
+				"Wave7"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"ForcedCondition": {
+				},
+				"Zombies": [
+					{
+						"Row": "5",
+						"Type": "RTID(roman_ballista@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave8"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"ForcedCondition": {
+					"Zombies": [
+						{
+							"Row": "5",
+							"Type": "RTID(eighties@ZombieTypes)"
+						},
+						{
+							"Row": "5",
+							"Type": "RTID(eighties@ZombieTypes)"
+						},
+						{
+							"Row": "1",
+							"Type": "RTID(eighties@ZombieTypes)"
+						},
+						{
+							"Row": "1",
+							"Type": "RTID(eighties@ZombieTypes)"
+						}
+					]
+				}
+			}
+		},
+		{
+			"aliases": [
+				"Wave9"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"ForcedCondition": {
+					"Zombies": [
+						{
+							"Row": "5",
+							"Type": "RTID(eighties_boombox@ZombieTypes)"
+						},
+						{
+							"Row": "3",
+							"Type": "RTID(eighties_gargantuar@ZombieTypes)"
+						},
+						{
+							"Row": "3",
+							"Type": "RTID(eighties_breakdancer@ZombieTypes)"
+						}
+					]
+				}
+			}
+		},
+		{
+			"aliases": [
+				"Wave10"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"ForcedCondition": {
+				},
+				"Zombies": [
+					{
+						"Row": "5",
+						"Type": "RTID(eighties_gargantuar@ZombieTypes)"
+					},
+					{
+						"Row": "5",
+						"Type": "RTID(eighties_breakdancer@ZombieTypes)"
+					},
+					{
+						"Row": "3",
+						"Type": "RTID(eighties_armor2@ZombieTypes)"
+					},
+					{
+						"Row": "2",
+						"Type": "RTID(eighties_armor2@ZombieTypes)"
+					},
+					{
+						"Row": "1",
+						"Type": "RTID(eighties_armor2@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave2SunDropperEvent0"
+			],
+			"objclass": "SunDropperWaveActionProps",
+			"objdata": {
+				"SunAmountToDrop": 125
+			}
+		},
+		{
+			"aliases": [
+				"Wave4SunDropperEvent0"
+			],
+			"objclass": "SunDropperWaveActionProps",
+			"objdata": {
+				"SunAmountToDrop": 250
+			}
+		},
+		{
+			"aliases": [
+				"Wave6SunDropperEvent0"
+			],
+			"objclass": "SunDropperWaveActionProps",
+			"objdata": {
+				"SunAmountToDrop": 250
+			}
+		},
+		{
+			"aliases": [
+				"Wave8SunDropperEvent0"
+			],
+			"objclass": "SunDropperWaveActionProps",
+			"objdata": {
+				"SunAmountToDrop": 250
+			}
+		},
+		{
+			"aliases": [
+				"Wave10SunDropperEvent0"
+			],
+			"objclass": "SunDropperWaveActionProps",
+			"objdata": {
+				"SunAmountToDrop": 500
+			}
+		},
+		{
+			"aliases": [
+				"Wave4PortalsEvent0"
+			],
+			"objclass": "SpawnModernPortalsWaveActionProps",
+			"objdata": {
+				"PortalColumn": 5,
+				"PortalRow": 1,
+				"PortalType": "eighties",
+				"SpawnEffectAnimID": "",
+				"SpawnSoundID": ""
+			}
+		},
+		{
+			"aliases": [
+				"Wave4PortalsEvent1"
+			],
+			"objclass": "SpawnModernPortalsWaveActionProps",
+			"objdata": {
+				"PortalColumn": 5,
+				"PortalRow": 3,
+				"PortalType": "eighties",
+				"SpawnEffectAnimID": "",
+				"SpawnSoundID": ""
+			}
+		},
+		{
+			"aliases": [
+				"Wave7PortalsEvent0"
+			],
+			"objclass": "SpawnModernPortalsWaveActionProps",
+			"objdata": {
+				"PortalColumn": 5,
+				"PortalRow": 0,
+				"PortalType": "eighties",
+				"SpawnEffectAnimID": "",
+				"SpawnSoundID": ""
+			}
+		},
+		{
+			"aliases": [
+				"Wave10PortalsEvent0"
+			],
+			"objclass": "SpawnModernPortalsWaveActionProps",
+			"objdata": {
+				"PortalColumn": 5,
+				"PortalRow": 4,
+				"PortalType": "eighties",
+				"SpawnEffectAnimID": "",
+				"SpawnSoundID": ""
+			}
+		}
+	],
+	"version": 1
+}

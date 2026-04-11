@@ -1,0 +1,351 @@
+{
+	"objects": [
+		{
+			"aliases": [
+				"RiftSchedule"
+			],
+			"objclass": "RiftSchedule",
+			"objdata": {
+				"Events": [
+					{
+						"PerkProgressionKey": "Rift79ProgressionKey",
+						"RiftWorld": "rift79",
+						"ZombossLevel": "rifts/rift_zombosses/rift_zomboss_egypt2",
+						"FeaturedPlant": "buduhboom",
+						"FeaturedPinata": "",
+						"RiftID": 1
+					},
+					{
+						"PerkProgressionKey": "Rift56ProgressionKey",
+						"RiftWorld": "rift56",
+						"ZombossLevel": "rifts/rift_zombosses/rift_zomboss_pirate2",
+						"FeaturedPlant": "teleportatomine",
+						"FeaturedPinata": "",
+						"RiftID": 2
+					},
+					{
+						"PerkProgressionKey": "Rift77ProgressionKey",
+						"RiftWorld": "rift77",
+						"ZombossLevel": "rifts/rift_zombosses/rift_zomboss_cowboy2",
+						"FeaturedPlant": "gloomvine",
+						"FeaturedPinata": "",
+						"RiftID": 3
+					},
+					{
+						"PerkProgressionKey": "Rift36ProgressionKey",
+						"RiftWorld": "rift36",
+						"ZombossLevel": "rifts/rift_zombosses/rift_zomboss_iceage2",
+						"FeaturedPlant": "murkadamia",
+						"FeaturedPinata": "",
+						"RiftID": 4
+					},
+					{
+						"PerkProgressionKey": "Rift45ProgressionKey",
+						"RiftWorld": "rift45",
+						"ZombossLevel": "rifts/rift_zombosses/rift_zomboss_lostcity2",
+						"FeaturedPlant": "shadowpeashooter",
+						"FeaturedPinata": "",
+						"RiftID": 5
+					},
+					{
+						"PerkProgressionKey": "Rift53ProgressionKey",
+						"RiftWorld": "rift53",
+						"ZombossLevel": "rifts/rift_zombosses/rift_zomboss_future2",
+						"FeaturedPlant": "blastspinner",
+						"FeaturedPinata": "",
+						"RiftID": 6
+					},
+					{
+						"PerkProgressionKey": "Rift76ProgressionKey",
+						"RiftWorld": "rift76",
+						"ZombossLevel": "rifts/rift_zombosses/rift_zomboss_dark2",
+						"FeaturedPlant": "olivepit",
+						"FeaturedPinata": "",
+						"RiftID": 7
+					},
+					{
+						"PerkProgressionKey": "Rift61ProgressionKey",
+						"RiftWorld": "rift61",
+						"ZombossLevel": "rifts/rift_zombosses/rift_zomboss_dino2",
+						"FeaturedPlant": "dazeychain",
+						"FeaturedPinata": "",
+						"RiftID": 8
+					},
+					{
+						"PerkProgressionKey": "Rift51ProgressionKey",
+						"RiftWorld": "rift51",
+						"ZombossLevel": "rifts/rift_zombosses/rift_zomboss_cowboy4",
+						"FeaturedPlant": "levitater",
+						"FeaturedPinata": "",
+						"RiftID": 9
+					},
+					{
+						"PerkProgressionKey": "Rift43ProgressionKey",
+						"RiftWorld": "rift43",
+						"ZombossLevel": "rifts/rift_zombosses/rift_zomboss_future4",
+						"FeaturedPlant": "zoybeanpod",
+						"FeaturedPinata": "",
+						"RiftID": 10
+					},
+					{
+						"PerkProgressionKey": "Rift806ProgressionKey",
+						"RiftWorld": "rift806",
+						"ZombossLevel": "rifts/rift_zombosses/rift_zomboss_circus2",
+						"FeaturedPlant": "maybee",
+						"FeaturedPinata": "",
+						"RiftID": 11
+					},
+					{
+						"PerkProgressionKey": "Rift63ProgressionKey",
+						"RiftWorld": "rift63",
+						"ZombossLevel": "rifts/rift_zombosses/rift_zomboss_egypt3",
+						"FeaturedPlant": "rhubarbarian",
+						"FeaturedPinata": "",
+						"RiftID": 12
+					},
+					{
+						"PerkProgressionKey": "Rift78ProgressionKey",
+						"RiftWorld": "rift78",
+						"ZombossLevel": "rifts/rift_zombosses/rift_zomboss_pirate3",
+						"FeaturedPlant": "snappea",
+						"FeaturedPinata": "",
+						"RiftID": 13
+					},
+					{
+						"PerkProgressionKey": "Rift60ProgressionKey",
+						"RiftWorld": "rift60",
+						"ZombossLevel": "rifts/rift_zombosses/rift_zomboss_cowboy3",
+						"FeaturedPlant": "headbutter",
+						"FeaturedPinata": "",
+						"RiftID": 14
+					},
+					{
+						"PerkProgressionKey": "Rift48ProgressionKey",
+						"RiftWorld": "rift48",
+						"ZombossLevel": "rifts/rift_zombosses/rift_zomboss_iceage3",
+						"FeaturedPlant": "shinevine",
+						"FeaturedPinata": "",
+						"RiftID": 15
+					},
+					{
+						"PerkProgressionKey": "Rift39ProgressionKey",
+						"RiftWorld": "rift39",
+						"ZombossLevel": "rifts/rift_zombosses/rift_zomboss_lostcity3",
+						"FeaturedPlant": "solarsage",
+						"FeaturedPinata": "",
+						"RiftID": 16
+					},
+					{
+						"PerkProgressionKey": "Rift38ProgressionKey",
+						"RiftWorld": "rift38",
+						"ZombossLevel": "rifts/rift_zombosses/rift_zomboss_future3",
+						"FeaturedPlant": "sundewtangler",
+						"FeaturedPinata": "",
+						"RiftID": 17
+					},
+					{
+						"PerkProgressionKey": "Rift64ProgressionKey",
+						"RiftWorld": "rift64",
+						"ZombossLevel": "rifts/rift_zombosses/rift_zomboss_dark3",
+						"FeaturedPlant": "buzzbutton",
+						"FeaturedPinata": "",
+						"RiftID": 18
+					},
+					{
+						"PerkProgressionKey": "Rift49ProgressionKey",
+						"RiftWorld": "rift49",
+						"ZombossLevel": "rifts/rift_zombosses/rift_zomboss_dino3",
+						"FeaturedPlant": "electricitea",
+						"FeaturedPinata": "",
+						"RiftID": 19
+					},
+					{
+						"PerkProgressionKey": "Rift33ProgressionKey",
+						"RiftWorld": "rift33",
+						"ZombossLevel": "rifts/rift_zombosses/rift_zomboss_egypt2",
+						"FeaturedPlant": "electricpeel",
+						"FeaturedPinata": "",
+						"RiftID": 20
+					},
+					{
+						"PerkProgressionKey": "Rift40ProgressionKey",
+						"RiftWorld": "rift40",
+						"ZombossLevel": "rifts/rift_zombosses/rift_zomboss_dino2",
+						"FeaturedPlant": "inferno",
+						"FeaturedPinata": "",
+						"RiftID": 21
+					},
+					{
+						"PerkProgressionKey": "Rift54ProgressionKey",
+						"RiftWorld": "rift54",
+						"ZombossLevel": "rifts/rift_zombosses/rift_zomboss_egypt4",
+						"FeaturedPlant": "meteorflower",
+						"FeaturedPinata": "",
+						"RiftID": 22
+					},
+					{
+						"PerkProgressionKey": "Rift73ProgressionKey",
+						"RiftWorld": "rift73",
+						"ZombossLevel": "rifts/rift_zombosses/rift_zomboss_pirate4",
+						"FeaturedPlant": "pyrevine",
+						"FeaturedPinata": "",
+						"RiftID": 23
+					},
+					{
+						"PerkProgressionKey": "Rift71ProgressionKey",
+						"RiftWorld": "rift71",
+						"ZombossLevel": "rifts/rift_zombosses/rift_zomboss_cowboy4",
+						"FeaturedPlant": "beansprout",
+						"FeaturedPinata": "",
+						"RiftID": 24
+					},
+					{
+						"PerkProgressionKey": "Rift80ProgressionKey",
+						"RiftWorld": "rift80",
+						"ZombossLevel": "rifts/rift_zombosses/rift_zomboss_iceage1",
+						"FeaturedPlant": "blockoli",
+						"FeaturedPinata": "",
+						"RiftID": 25
+					},
+					{
+						"PerkProgressionKey": "Rift58ProgressionKey",
+						"RiftWorld": "rift58",
+						"ZombossLevel": "rifts/rift_zombosses/rift_zomboss_lostcity4",
+						"FeaturedPlant": "guardshroom",
+						"FeaturedPinata": "",
+						"RiftID": 26
+					},
+					{
+						"PerkProgressionKey": "Rift62ProgressionKey",
+						"RiftWorld": "rift62",
+						"ZombossLevel": "rifts/rift_zombosses/rift_zomboss_future4",
+						"FeaturedPlant": "aquavine",
+						"FeaturedPinata": "",
+						"RiftID": 27
+					},
+					{
+						"PerkProgressionKey": "Rift69ProgressionKey",
+						"RiftWorld": "rift69",
+						"ZombossLevel": "rifts/rift_zombosses/rift_zomboss_dark4",
+						"FeaturedPlant": "bamboospartan",
+						"FeaturedPinata": "",
+						"RiftID": 28
+					},
+					{
+						"PerkProgressionKey": "Rift70ProgressionKey",
+						"RiftWorld": "rift70",
+						"ZombossLevel": "rifts/rift_zombosses/rift_zomboss_dino4",
+						"FeaturedPlant": "dartichoke",
+						"FeaturedPinata": "",
+						"RiftID": 29
+					},
+					{
+						"PerkProgressionKey": "Rift50ProgressionKey",
+						"RiftWorld": "rift50",
+						"ZombossLevel": "rifts/rift_zombosses/rift_zomboss_dark5",
+						"FeaturedPlant": "chillypepper",
+						"FeaturedPinata": "",
+						"RiftID": 30
+					},
+					{
+						"PerkProgressionKey": "Rift28ProgressionKey",
+						"RiftWorld": "rift28",
+						"ZombossLevel": "rifts/rift_zombosses/rift_zomboss_pirate1",
+						"FeaturedPlant": "iceshroom",
+						"FeaturedPinata": "",
+						"RiftID": 31
+					},
+					{
+						"PerkProgressionKey": "Rift19ProgressionKey",
+						"RiftWorld": "rift19",
+						"ZombossLevel": "rifts/rift_zombosses/rift_zomboss_future1",
+						"FeaturedPlant": "iceweed",
+						"FeaturedPinata": "",
+						"RiftID": 32
+					},
+					{
+						"PerkProgressionKey": "Rift74ProgressionKey",
+						"RiftWorld": "rift74",
+						"ZombossLevel": "rifts/rift_zombosses/rift_zomboss_egypt1",
+						"FeaturedPlant": "imppear",
+						"FeaturedPinata": "",
+						"RiftID": 33
+					},
+					{
+						"PerkProgressionKey": "Rift66ProgressionKey",
+						"RiftWorld": "rift66",
+						"ZombossLevel": "rifts/rift_zombosses/rift_zomboss_pirate1",
+						"FeaturedPlant": "nightcap",
+						"FeaturedPinata": "",
+						"RiftID": 34
+					},
+					{
+						"PerkProgressionKey": "Rift41ProgressionKey",
+						"RiftWorld": "rift41",
+						"ZombossLevel": "rifts/rift_zombosses/rift_zomboss_cowboy1",
+						"FeaturedPlant": "poisonpeashooter",
+						"FeaturedPinata": "",
+						"RiftID": 35
+					},
+					{
+						"PerkProgressionKey": "Rift59ProgressionKey",
+						"RiftWorld": "rift59",
+						"ZombossLevel": "rifts/rift_zombosses/rift_zomboss_iceage1",
+						"FeaturedPlant": "megagatling",
+						"FeaturedPinata": "",
+						"RiftID": 36
+					},
+					{
+						"PerkProgressionKey": "Rift67ProgressionKey",
+						"RiftWorld": "rift67",
+						"ZombossLevel": "rifts/rift_zombosses/rift_zomboss_lostcity1",
+						"FeaturedPlant": "pvine",
+						"FeaturedPinata": "",
+						"RiftID": 37
+					},
+					{
+						"PerkProgressionKey": "Rift72ProgressionKey",
+						"RiftWorld": "rift72",
+						"ZombossLevel": "rifts/rift_zombosses/rift_zomboss_future1",
+						"FeaturedPlant": "tumbleweed",
+						"FeaturedPinata": "",
+						"RiftID": 38
+					},
+					{
+						"PerkProgressionKey": "Rift57ProgressionKey",
+						"RiftWorld": "rift57",
+						"ZombossLevel": "rifts/rift_zombosses/rift_zomboss_dark1",
+						"FeaturedPlant": "blastberry",
+						"FeaturedPinata": "",
+						"RiftID": 39
+					},
+					{
+						"PerkProgressionKey": "Rift44ProgressionKey",
+						"RiftWorld": "rift44",
+						"ZombossLevel": "rifts/rift_zombosses/rift_zomboss_dino1",
+						"FeaturedPlant": "boomberry",
+						"FeaturedPinata": "",
+						"RiftID": 40
+					},
+					{
+						"PerkProgressionKey": "Rift85ProgressionKey",
+						"RiftWorld": "rift85",
+						"ZombossLevel": "rifts/rift_zombosses/rift_zomboss_circus1",
+						"FeaturedPlant": "mangofier",
+						"FeaturedPinata": "",
+						"RiftID": 41
+					},
+					{
+						"PerkProgressionKey": "Rift86ProgressionKey",
+						"RiftWorld": "rift86",
+						"ZombossLevel": "rifts/rift_zombosses/rift_zomboss_roman1",
+						"FeaturedPlant": "boomflower",
+						"FeaturedPinata": "",
+						"RiftID": 42
+					}
+				]
+			}
+		}
+	],
+	"version": 1
+}

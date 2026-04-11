@@ -1,0 +1,127 @@
+{
+	"version": 1,
+	"objects": [
+		{
+			"aliases": [
+				"RentAPlantRerollCurrency"
+			],
+			"objclass": "RentAPlantRerollCurrency",
+			"objdata": {
+				"RerollCosts": [
+					{
+						"Mode": "adventure",
+						"Costs": [
+							{
+								"Currency": "free",
+								"Cost": 0
+							},
+							{
+								"Currency": "coins",
+								"Cost": 1000
+							},
+							{
+								"Currency": "coins",
+								"Cost": 10000
+							},
+							{
+								"Currency": "gems",
+								"Cost": 5
+							},
+							{
+								"Currency": "gems",
+								"Cost": 15
+							},
+							{
+								"Currency": "gems",
+								"Cost": 50
+							}
+						]
+					},
+					{
+						"Mode": "joust",
+						"Costs": [
+							{
+								"Currency": "free",
+								"Cost": 0
+							},
+							{
+								"Currency": "gems",
+								"Cost": 5
+							},
+							{
+								"Currency": "gems",
+								"Cost": 15
+							},
+							{
+								"Currency": "gems",
+								"Cost": 50
+							},
+							{
+								"Currency": "gems",
+								"Cost": 100
+							}
+						]
+					},
+					{
+						"Mode": "rift",
+						"Costs": [
+							{
+								"Currency": "free",
+								"Cost": 0
+							},
+							{
+								"Currency": "coins",
+								"Cost": 500
+							},
+							{
+								"Currency": "coins",
+								"Cost": 1000
+							},
+							{
+								"Currency": "gems",
+								"Cost": 5
+							},
+							{
+								"Currency": "gems",
+								"Cost": 15
+							},
+							{
+								"Currency": "gems",
+								"Cost": 50
+							}
+						]
+					},
+					{
+						"Mode": "lte",
+						"Costs": [
+							{
+								"Currency": "free",
+								"Cost": 0
+							},
+							{
+								"Currency": "coins",
+								"Cost": 500
+							},
+							{
+								"Currency": "coins",
+								"Cost": 1000
+							},
+							{
+								"Currency": "gems",
+								"Cost": 5
+							},
+							{
+								"Currency": "gems",
+								"Cost": 15
+							},
+							{
+								"Currency": "gems",
+								"Cost": 50
+							}
+						]
+					}
+				]
+			}
+		}
+	]
+}

@@ -1,0 +1,62 @@
+{
+	"version": 1,
+	"objects": [
+		{
+			"aliases": [
+				"VisualTagsItem"
+			],
+			"objclass": "HotUIImageProperties",
+			"objdata": {
+				"EntryPoint": true,
+				"Name": "VisualTagsItem",
+				"Width": {
+					"Value": "150"
+				},
+				"Height": {
+					"Value": "23"
+				},
+				"Image": "IMAGE_UI_GENERIC_VTB",
+				"Anchor": {
+					"AnchorPoint": "center",
+					"ParentAnchorPoint": "center"
+				},
+				"DrawType": "normal",
+				"DrawStyle": "stretched",
+				"IgnoreMouseInput": true,
+				"Children": [
+					"RTID(DescriptionLabel@.)"
+				]
+			}
+		},
+		{
+			"aliases": [
+				"DescriptionLabel"
+			],
+			"objclass": "HotUILabelProperties",
+			"objdata": {
+				"Name": "DescriptionLabel",
+				"Width": {
+					"Value": "140"
+				},
+				"Height": {
+					"Value": "25"
+				},
+				"Anchor": {
+					"AnchorPoint": "center",
+					"ParentAnchorPoint": "center",
+					"OffsetY": {
+						"Value": "-2"
+					},
+					"OffsetX": {
+						"Value": "0"
+					}
+				},
+				"Label": "",
+				"HorizontalJustification": "center",
+				"VerticalJustification": "center",
+				"Font": "BLACK_14_SHADED",
+				"Color": "White"
+			}
+		}
+	]
+}

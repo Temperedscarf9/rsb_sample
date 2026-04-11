@@ -1,0 +1,383 @@
+{
+	"version": 1,
+	"objects": [
+		{
+			"aliases": [
+				"ECSBonusBoostPlantAlmanac"
+			],
+			"objclass": "HotUIWidgetProperties",
+			"objdata": {
+				"EntryPoint": true,
+				"DarkenBackground": 0.8,
+				"Name": "ECSBonusBoostPlantAlmanac",
+				"Width": {
+					"Value": "100%"
+				},
+				"Height": {
+					"Value": "100%"
+				},
+				"Anchor": {
+					"AnchorPoint": "center",
+					"ParentAnchorPoint": "center"
+				},
+				"Children": [
+					"RTID(BackgroundImage@.)"
+				],
+				"IgnoreMouseInput": false,
+				"IgnoreSafeArea": true
+			}
+		},
+		{
+			"aliases": [
+				"BackgroundImage"
+			],
+			"objclass": "HotUIImageBorderProperties",
+			"objdata": {
+				"Name": "BackgroundImage",
+				"Width": {
+					"Value": "570"
+				},
+				"Height": {
+					"Value": "425"
+				},
+				"Anchor": {
+					"AnchorPoint": "center",
+					"ParentAnchorPoint": "center",
+					"OffsetX": {
+						"Value": "0.0"
+					},
+					"OffsetY": {
+						"Value": "0.0"
+					}
+				},
+				"Resources": [
+				],
+				"Children": [
+					"RTID(ECSBBPContainerImage@.)",
+					"RTID(ECSDescriptionText@.)",
+					"RTID(DialogTitle@.)",
+					"RTID(NotAvailableText@.)",
+					"RTID(CloseButton@.)",
+					"RTID(ScrollList@.)"
+				],
+				"IgnoreMouseInput": true,
+				"Image": "IMAGE_UI_DIALOG_ASSET_DIALOGTEXTURE",
+				"DrawType": "normal",
+				"DrawStyle": "stretched",
+				"ImageInsets": {
+					"Left": {
+						"Value": "12.0"
+					},
+					"Top": {
+						"Value": "13.0"
+					},
+					"Right": {
+						"Value": "12.0"
+					},
+					"Bottom": {
+						"Value": "20.0"
+					}
+				},
+				"BorderDrawType": "9slice",
+				"BorderDrawStyle": "normal",
+				"BorderImage": "IMAGE_UI_DIALOG_ASSET_DIALOGBORDER",
+				"BorderInsets": {
+					"Left": {
+						"Value": "0.0"
+					},
+					"Top": {
+						"Value": "0.0"
+					},
+					"Right": {
+						"Value": "0.0"
+					},
+					"Bottom": {
+						"Value": "0.0"
+					}
+				}
+			}
+		},
+		{
+			"aliases": [
+				"ECSBBPContainerImage"
+			],
+			"objclass": "HotUIImageProperties",
+			"objdata": {
+				"Name": "ECSBBPContainerImage",
+				"Width": {
+					"Value": "425"
+				},
+				"Height": {
+					"Value": "300"
+				},
+				"Anchor": {
+					"AnchorPoint": "center",
+					"ParentAnchorPoint": "center",
+					"OffsetX": {
+						"Value": "0.0"
+					},
+					"OffsetY": {
+						"Value": "25.0"
+					}
+				},
+				"Resources": [
+					"UI_Almanac_StatIcons"
+				],
+				"Children": [
+				],
+				"IgnoreMouseInput": true,
+				"Image": "IMAGE_UI_ALMANAC_ALMANAC_STAT_BACKGROUND",
+				"DrawType": "9slice",
+				"DrawStyle": "stretched"
+			}
+		},
+		{
+			"aliases": [
+				"Background"
+			],
+			"objclass": "HotUIWidgetProperties",
+			"objdata": {
+				"Name": "Background",
+				"Width": {
+					"Value": "70%"
+				},
+				"Height": {
+					"Value": "70%"
+				},
+				"Anchor": {
+					"AnchorPoint": "center",
+					"ParentAnchorPoint": "center",
+					"OffsetX": {
+						"Value": "0.0"
+					},
+					"OffsetY": {
+						"Value": "0.0"
+					}
+				},
+				"Resources": [
+				],
+				"Children": [
+					"RTID(ECSBBPContainer@.)",
+					"RTID(ScrollList@.)"
+				],
+				"IgnoreMouseInput": true
+			}
+		},
+		{
+			"aliases": [
+				"ECSBBPContainer"
+			],
+			"objclass": "HotUIWidgetProperties",
+			"objdata": {
+				"Name": "ECSBBPContainer",
+				"Width": {
+					"Value": "85%"
+				},
+				"Height": {
+					"Value": "70%"
+				},
+				"Anchor": {
+					"AnchorPoint": "center",
+					"ParentAnchorPoint": "center",
+					"OffsetX": {
+						"Value": "0.0"
+					},
+					"OffsetY": {
+						"Value": "20.0"
+					}
+				},
+				"IgnoreMouseInput": true
+			}
+		},
+		{
+			"aliases": [
+				"ECSDescriptionText"
+			],
+			"objclass": "HotUILabelProperties",
+			"objdata": {
+				"Name": "ECSDescriptionText",
+				"Width": {
+					"Value": "80%"
+				},
+				"Height": {
+					"Value": "10%"
+				},
+				"Anchor": {
+					"AnchorPoint": "top",
+					"ParentAnchorPoint": "top",
+					"OffsetX": {
+						"Value": "0.0"
+					},
+					"OffsetY": {
+						"Value": "51.0"
+					}
+				},
+				"Label": "[BONUS_BOOST_PLANT_ALMANAC_DESCRIPTION]",
+				"HorizontalJustification": "center",
+				"VerticalJustification": "center",
+				"Font": "AVENIR_16_OUTLINE",
+				"Color": "Yellow"
+			}
+		},
+		{
+			"aliases": [
+				"DialogTitle"
+			],
+			"objclass": "HotUILabelProperties",
+			"objdata": {
+				"Name": "DialogTitle",
+				"Width": {
+					"Value": "76.0%"
+				},
+				"Height": {
+					"Value": "60.0"
+				},
+				"Anchor": {
+					"AnchorPoint": "top",
+					"OffsetY": {
+						"Value": "10.0"
+					},
+					"ParentAnchorPoint": "top"
+				},
+				"Label": "[BONUS_BOOST_PLANT_ALMANAC_TITLE]",
+				"HorizontalJustification": "center",
+				"VerticalJustification": "center",
+				"Font": "BLACK_30_HARDSHADOW",
+				"Color": "White"
+			}
+		},
+		{
+			"aliases": [
+				"ScrollList"
+			],
+			"objclass": "HotUIScrollWidgetProperties",
+			"objdata": {
+				"Name": "ScrollList",
+				"Width": {
+					"Value": "456"
+				},
+				"Height": {
+					"Value": "272"
+				},
+				"Padding": {
+					"Left": {
+						"Value": "0.0"
+					},
+					"Top": {
+						"Value": "0.0"
+					},
+					"Right": {
+						"Value": "0.0"
+					},
+					"Bottom": {
+						"Value": "0.0"
+					}
+				},
+				"Anchor": {
+					"AnchorPoint": "center",
+					"ParentAnchorPoint": "center",
+					"OffsetX": {
+						"Value": "12.0"
+					},
+					"OffsetY": {
+						"Value": "22.0"
+					}
+				},
+				"IgnoreSafeArea": false,
+				"Children": [
+					"RTID(ItemList@.)"
+				],
+				"ScrollMode": "vertical",
+				"ShowScrollIndicators": false
+			}
+		},
+		{
+			"aliases": [
+				"ItemList"
+			],
+			"objclass": "HotUIVerticalListProperties",
+			"objdata": {
+				"Name": "ItemList",
+				"Width": {
+					"Value": "450"
+				},
+				"Height": {
+					"Value": "270"
+				},
+				"SpaceBetweenWidgets": {
+					"Value": "1"
+				},
+				"Anchor": {
+					"AnchorPoint": "center",
+					"ParentAnchorPoint": "center",
+					"OffsetX": {
+						"Value": "0.0"
+					}
+				},
+				"NumColumns": "3",
+				"AutoAlignColumnSpace": false
+			}
+		},
+		{
+			"aliases": [
+				"CloseButton"
+			],
+			"objclass": "HotUIButtonProperties",
+			"objdata": {
+				"Name": "CloseButton",
+				"Anchor": {
+					"AnchorPoint": "topright",
+					"ParentAnchorPoint": "topright",
+					"OffsetX": {
+						"Value": "-23.0"
+					},
+					"OffsetY": {
+						"Value": "21.0"
+					}
+				},
+				"Width": {
+					"Value": "40"
+				},
+				"Height": {
+					"Value": "40"
+				},
+				"UpAudio": "Play_UI_Menu_Almanac_Close_Press",
+				"DownAudio": "Play_UI_Menu_Almanac_Close_Release",
+				"ButtonImageDrawStyle": "stretched",
+				"ButtonImageType": "normal",
+				"UpImage": "IMAGE_UI_GENERIC_CLOSE_CIRCLE",
+				"DownImage": "IMAGE_UI_GENERIC_CLOSE_CIRCLE_DOWN"
+			}
+		},
+		{
+			"aliases": [
+				"NotAvailableText"
+			],
+			"objclass": "HotUILabelProperties",
+			"objdata": {
+				"Name": "NotAvailableText",
+				"Width": {
+					"Value": "100%"
+				},
+				"Height": {
+					"Value": "100%"
+				},
+				"Anchor": {
+					"AnchorPoint": "center",
+					"ParentAnchorPoint": "center",
+					"OffsetX": {
+						"Value": "0"
+					},
+					"OffsetY": {
+						"Value": "-55"
+					}
+				},
+				"Label": "$ALMANAC_EMPTY_FILTER",
+				"HorizontalJustification": "center",
+				"VerticalJustification": "center",
+				"Font": "Dialog_Contents_Font_24",
+				"Color": "Yellow"
+			}
+		}
+	]
+}
