@@ -1,0 +1,858 @@
+{
+	"version": 1,
+	"objects": [
+		{
+			"uid": "1.0.ffffffff",
+			"objclass": "WorldMapList",
+			"objdata": {
+				"MapList": [
+					{
+						"MapName": "tutorial",
+						"UnlockedFrom": "",
+						"RevealedFrom": "tutorial4",
+						"EntryPoint": "tutorial_level_intro1",
+						"ExitPoint": "",
+						"LastLevel": "",
+						"TotalStars": 0,
+						"ComingSoon": false,
+						"Hidden": true,
+						"UniverseIconOffset": {
+							"mX": 0,
+							"mY": 0
+						},
+						"Disabled": false,
+						"WorldResources": {
+							"ID": 0,
+							"ResGroups": [
+								"WorldMap_Tutorial"
+							],
+							"ImagePrefix": "IMAGE_WORLDMAP_TUTORIAL",
+							"AnimationPrefix": "",
+							"AnimationDelays": [
+								{
+									"TimeMin": 0.0,
+									"TimeMax": 0.0
+								}
+							]
+						}
+					},
+					{
+						"MapName": "egypt",
+						"UnlockedFrom": "",
+						"RevealedFrom": "tutorial4",
+						"EntryPoint": "egypt_level_1",
+						"ExitPoint": "egypt_stargate_exit",
+						"LastLevel": "egypt11",
+						"TotalStars": 40,
+						"ComingSoon": false,
+						"Hidden": false,
+						"UniverseIconOffset": {
+							"mX": 9,
+							"mY": 0
+						},
+						"Disabled": false,
+						"WorldResources": {
+							"ID": 1,
+							"ResGroups": [
+								"WorldMap_Egypt",
+								"WorldMap_Egypt_NonPVR"
+							],
+							"ImagePrefix": "IMAGE_WORLDMAP_EGYPT",
+							"AnimationPrefix": "POPANIM_WORLDMAP_ANIM_EGYPT",
+							"AnimationDelays": [
+								{
+									"TimeMin": 6.0,
+									"TimeMax": 12.0
+								}
+							]
+						}
+					},
+					{
+						"MapName": "pirate",
+						"UnlockedFrom": "pirate_stargate_start",
+						"RevealedFrom": "tutorial4",
+						"EntryPoint": "pirate_level_11",
+						"ExitPoint": "pirate_stargate_exit",
+						"LastLevel": "pirate10",
+						"TotalStars": 38,
+						"ComingSoon": false,
+						"Hidden": false,
+						"UniverseIconOffset": {
+							"mX": 19,
+							"mY": 0
+						},
+						"Disabled": false,
+						"WorldResources": {
+							"ID": 2,
+							"ResGroups": [
+								"WorldMap_Pirate",
+								"WorldMap_Pirate_NonPVR"
+							],
+							"ImagePrefix": "IMAGE_WORLDMAP_PIRATE",
+							"AnimationPrefix": "POPANIM_WORLDMAP_ANIM_PIRATE",
+							"AnimationDelays": [
+								{
+									"TimeMin": 0.0,
+									"TimeMax": 3.0
+								},
+								{
+									"TimeMin": 0.0,
+									"TimeMax": 0.0
+								},
+								{
+									"TimeMin": 0.0,
+									"TimeMax": 3.0
+								},
+								{
+									"TimeMin": 0.0,
+									"TimeMax": 3.0
+								}
+							]
+						}
+					},
+					{
+						"MapName": "cowboy",
+						"UnlockedFrom": "cowboy_stargate_start",
+						"RevealedFrom": "tutorial4",
+						"EntryPoint": "cowboy_level_21",
+						"ExitPoint": "cowboy_stargate_exit",
+						"LastLevel": "cowboy10",
+						"TotalStars": 38,
+						"ComingSoon": false,
+						"Hidden": false,
+						"UniverseIconOffset": {
+							"mX": 21,
+							"mY": 0
+						},
+						"Disabled": false,
+						"WorldResources": {
+							"ID": 3,
+							"ResGroups": [
+								"WorldMap_Cowboy",
+								"WorldMap_Cowboy_NonPVR"
+							],
+							"ImagePrefix": "IMAGE_WORLDMAP_COWBOY",
+							"AnimationPrefix": "POPANIM_WORLDMAP_ANIM_COWBOY",
+							"AnimationDelays": [
+								{
+									"TimeMin": 6.0,
+									"TimeMax": 12.0
+								}
+							]
+						}
+					},
+					{
+						"MapName": "future",
+						"UnlockedFrom": "future_stargate_start",
+						"RevealedFrom": "tutorial4",
+						"EntryPoint": "future_level_31",
+						"ExitPoint": "future_stargate_exit",
+						"LastLevel": "",
+						"TotalStars": 38,
+						"ComingSoon": true,
+						"Hidden": false,
+						"UniverseIconOffset": {
+							"mX": 17,
+							"mY": 0
+						},
+						"Disabled": false,
+						"WorldResources": {
+							"ID": 4,
+							"ResGroups": [
+								"WorldMap_Future",
+								"WorldMap_Future_NonPVR"
+							],
+							"ImagePrefix": "IMAGE_WORLDMAP_FUTURE",
+							"AnimationPrefix": "POPANIM_WORLDMAP_ANIM_FUTURE",
+							"AnimationDelays": [
+								{
+									"TimeMin": 6.0,
+									"TimeMax": 12.0
+								}
+							]
+						}
+					},
+					{
+						"MapName": "ptt",
+						"UnlockedFrom": "",
+						"RevealedFrom": "",
+						"EntryPoint": "",
+						"ExitPoint": "",
+						"LastLevel": "",
+						"TotalStars": 0,
+						"ComingSoon": false,
+						"Hidden": false,
+						"UniverseIconOffset": {
+							"mX": 0,
+							"mY": 0
+						},
+						"Disabled": false,
+						"WorldResources": {
+							"ID": 5,
+							"ResGroups": [
+								"WorldMap_Ptt",
+								"WorldMap_Ptt_NonPVR"
+							],
+							"ImagePrefix": "IMAGE_WORLDMAP_PTT",
+							"AnimationPrefix": "POPANIM_WORLDMAP_ANIM_PTT",
+							"AnimationDelays": [
+								{
+									"TimeMin": 0.0,
+									"TimeMax": 0.0
+								}
+							]
+						}
+					}
+				],
+				"MapResourceGrid": [
+					[
+						0,
+						1
+					],
+					[
+						0,
+						1,
+						2
+					],
+					[
+						0,
+						1,
+						2
+					],
+					[
+						0,
+						1,
+						2
+					],
+					[
+						0,
+						1,
+						2
+					],
+					[
+						1,
+						0,
+						2
+					],
+					[
+						1,
+						0,
+						2,
+						3
+					],
+					[
+						1,
+						0,
+						2,
+						3
+					],
+					[
+						1,
+						2,
+						3
+					],
+					[
+						1,
+						2,
+						3,
+						4
+					],
+					[
+						1,
+						2,
+						3,
+						4
+					],
+					[
+						1,
+						2,
+						3,
+						4
+					],
+					[
+						2,
+						3,
+						4
+					],
+					[
+						2,
+						3,
+						4
+					],
+					[
+						2,
+						3,
+						4
+					],
+					[
+						3,
+						4,
+						5
+					],
+					[
+						3,
+						4,
+						5
+					],
+					[
+						4,
+						3,
+						5
+					],
+					[
+						4,
+						3,
+						5
+					],
+					[
+						4,
+						5
+					],
+					[
+						4,
+						5
+					],
+					[
+						0,
+						1
+					],
+					[
+						0,
+						1,
+						2
+					],
+					[
+						0,
+						1,
+						2
+					],
+					[
+						0,
+						1,
+						2
+					],
+					[
+						0,
+						1,
+						2
+					],
+					[
+						1,
+						0,
+						2
+					],
+					[
+						1,
+						0,
+						2,
+						3
+					],
+					[
+						1,
+						0,
+						2,
+						3
+					],
+					[
+						1,
+						2,
+						3
+					],
+					[
+						1,
+						2,
+						3,
+						4
+					],
+					[
+						1,
+						2,
+						3,
+						4
+					],
+					[
+						1,
+						2,
+						3,
+						4
+					],
+					[
+						2,
+						3,
+						4
+					],
+					[
+						2,
+						3,
+						4
+					],
+					[
+						2,
+						3,
+						4
+					],
+					[
+						3,
+						4,
+						5
+					],
+					[
+						3,
+						4,
+						5
+					],
+					[
+						4,
+						3,
+						5
+					],
+					[
+						4,
+						3,
+						5
+					],
+					[
+						4,
+						5
+					],
+					[
+						4,
+						5
+					],
+					[
+						0,
+						1
+					],
+					[
+						0,
+						1,
+						2
+					],
+					[
+						0,
+						1,
+						2
+					],
+					[
+						0,
+						1,
+						2
+					],
+					[
+						0,
+						1,
+						2
+					],
+					[
+						1,
+						0,
+						2
+					],
+					[
+						1,
+						0,
+						2,
+						3
+					],
+					[
+						1,
+						0,
+						2,
+						3
+					],
+					[
+						1,
+						2,
+						3
+					],
+					[
+						1,
+						2,
+						3,
+						4
+					],
+					[
+						1,
+						2,
+						3,
+						4
+					],
+					[
+						1,
+						2,
+						3,
+						4
+					],
+					[
+						2,
+						3,
+						4
+					],
+					[
+						2,
+						3,
+						4
+					],
+					[
+						2,
+						3,
+						4
+					],
+					[
+						3,
+						4,
+						5
+					],
+					[
+						3,
+						4,
+						5
+					],
+					[
+						4,
+						3,
+						5
+					],
+					[
+						4,
+						3,
+						5
+					],
+					[
+						4,
+						5
+					],
+					[
+						4,
+						5
+					],
+					[
+						0,
+						1
+					],
+					[
+						0,
+						1,
+						2
+					],
+					[
+						0,
+						1,
+						2
+					],
+					[
+						0,
+						1,
+						2
+					],
+					[
+						0,
+						1,
+						2
+					],
+					[
+						1,
+						0,
+						2
+					],
+					[
+						1,
+						0,
+						2,
+						3
+					],
+					[
+						1,
+						0,
+						2,
+						3
+					],
+					[
+						1,
+						2,
+						3
+					],
+					[
+						1,
+						2,
+						3,
+						4
+					],
+					[
+						1,
+						2,
+						3,
+						4
+					],
+					[
+						1,
+						2,
+						3,
+						4
+					],
+					[
+						2,
+						3,
+						4
+					],
+					[
+						2,
+						3,
+						4
+					],
+					[
+						2,
+						3,
+						4
+					],
+					[
+						3,
+						4,
+						5
+					],
+					[
+						3,
+						4,
+						5
+					],
+					[
+						4,
+						3,
+						5
+					],
+					[
+						4,
+						3,
+						5
+					],
+					[
+						4,
+						5
+					],
+					[
+						4,
+						5
+					],
+					[
+						0,
+						1
+					],
+					[
+						0,
+						1,
+						2
+					],
+					[
+						0,
+						1,
+						2
+					],
+					[
+						0,
+						1,
+						2
+					],
+					[
+						0,
+						1,
+						2
+					],
+					[
+						1,
+						0,
+						2
+					],
+					[
+						1,
+						0,
+						2,
+						3
+					],
+					[
+						1,
+						0,
+						2,
+						3
+					],
+					[
+						1,
+						2,
+						3
+					],
+					[
+						1,
+						2,
+						3,
+						4
+					],
+					[
+						1,
+						2,
+						3,
+						4
+					],
+					[
+						1,
+						2,
+						3,
+						4
+					],
+					[
+						2,
+						3,
+						4
+					],
+					[
+						2,
+						3,
+						4
+					],
+					[
+						2,
+						3,
+						4
+					],
+					[
+						3,
+						4,
+						5
+					],
+					[
+						3,
+						4,
+						5
+					],
+					[
+						4,
+						3,
+						5
+					],
+					[
+						4,
+						3,
+						5
+					],
+					[
+						4,
+						5
+					],
+					[
+						4,
+						5
+					],
+					[
+						0,
+						1
+					],
+					[
+						0,
+						1,
+						2
+					],
+					[
+						0,
+						1,
+						2
+					],
+					[
+						0,
+						1,
+						2
+					],
+					[
+						0,
+						1,
+						2
+					],
+					[
+						1,
+						0,
+						2
+					],
+					[
+						1,
+						0,
+						2,
+						3
+					],
+					[
+						1,
+						0,
+						2,
+						3
+					],
+					[
+						1,
+						2,
+						3
+					],
+					[
+						1,
+						2,
+						3,
+						4
+					],
+					[
+						1,
+						2,
+						3,
+						4
+					],
+					[
+						1,
+						2,
+						3,
+						4
+					],
+					[
+						2,
+						3,
+						4
+					],
+					[
+						2,
+						3,
+						4
+					],
+					[
+						2,
+						3,
+						4
+					],
+					[
+						3,
+						4,
+						5
+					],
+					[
+						3,
+						4,
+						5
+					],
+					[
+						3,
+						4,
+						5
+					],
+					[
+						3,
+						4,
+						5
+					],
+					[
+						4,
+						5
+					],
+					[
+						4,
+						5
+					]
+				],
+				"MapResourceGridWidth": 21,
+				"MapResourceGridHeight": 6,
+				"MapResourceGridOffsetX": -1509,
+				"MapResourceGridOffsetY": -1108
+			}
+		}
+	]
+}

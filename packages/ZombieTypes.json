@@ -1,0 +1,1228 @@
+{
+	"#comment": "Make new zombie types here!",
+	"version": 1,
+	"objects": [
+		{
+			"#comment": "####### Tutorial Zombies #######",
+			"uid": "1.1.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"tutorial"
+			],
+			"objdata": {
+				"TypeName": "tutorial",
+				"ZombieClass": "ZombieBasic",
+				"Properties": "RTID(ZombieTutorialDefault@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieTutorialGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_Tutorial",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_TUTORIAL",
+				"HomeWorld": "tutorial"
+			}
+		},
+		{
+			"uid": "1.2.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"tutorial_armor1"
+			],
+			"objdata": {
+				"TypeName": "tutorial_armor1",
+				"ZombieClass": "ZombieBasic",
+				"Properties": "RTID(ZombieTutorialArmor1Default@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieTutorialGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_Tutorial",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_TUTORIAL",
+				"HomeWorld": "tutorial"
+			}
+		},
+		{
+			"uid": "1.3.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"tutorial_armor2"
+			],
+			"objdata": {
+				"TypeName": "tutorial_armor2",
+				"ZombieClass": "ZombieBasic",
+				"Properties": "RTID(ZombieTutorialArmor2Default@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieTutorialGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_Tutorial",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_TUTORIAL",
+				"HomeWorld": "tutorial"
+			}
+		},
+		{
+			"uid": "1.4.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"tutorial_flag"
+			],
+			"objdata": {
+				"TypeName": "tutorial_flag",
+				"ZombieClass": "ZombieBasic",
+				"Properties": "RTID(ZombieTutorialFlagDefault@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieTutorialGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_Tutorial",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_TUTORIAL_FLAG",
+				"HomeWorld": "tutorial"
+			}
+		},
+		{
+			"#comment": "####### Egypt Zombies #######",
+			"uid": "1.5.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"mummy"
+			],
+			"objdata": {
+				"TypeName": "mummy",
+				"ZombieClass": "ZombieBasic",
+				"Properties": "RTID(ZombieMummyDefault@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieEgyptBasicGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_EgyptBasic",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_EGYPT_BASIC",
+				"HomeWorld": "egypt"
+			}
+		},
+		{
+			"uid": "1.6.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"mummy_armor1"
+			],
+			"objdata": {
+				"TypeName": "mummy_armor1",
+				"ZombieClass": "ZombieBasic",
+				"Properties": "RTID(ZombieMummyArmor1Default@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieEgyptBasicGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_EgyptBasic",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_EGYPT_BASIC",
+				"HomeWorld": "egypt"
+			}
+		},
+		{
+			"uid": "1.7.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"mummy_armor2"
+			],
+			"objdata": {
+				"TypeName": "mummy_armor2",
+				"ZombieClass": "ZombieBasic",
+				"Properties": "RTID(ZombieMummyArmor2Default@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieEgyptBasicGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_EgyptBasic",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_EGYPT_BASIC",
+				"HomeWorld": "egypt"
+			}
+		},
+		{
+			"uid": "1.8.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"mummy_flag"
+			],
+			"objdata": {
+				"TypeName": "mummy_flag",
+				"ZombieClass": "ZombieBasic",
+				"Properties": "RTID(ZombieMummyFlagDefault@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieEgyptBasicGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_EgyptFlag",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_EGYPT_FLAG",
+				"HomeWorld": "egypt"
+			}
+		},
+		{
+			"uid": "1.9.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"camel_almanac"
+			],
+			"objdata": {
+				"TypeName": "camel_almanac",
+				"ZombieClass": "ZombieCamel",
+				"Properties": "RTID(ZombieCamelDefault@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieEgyptCamelGroup",
+					"ZombieEgyptBasicGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_CamelAlmanac",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_EGYPT_CAMEL",
+				"Placeable": false,
+				"HomeWorld": "egypt"
+			}
+		},
+		{
+			"objclass": "ZombieType",
+			"aliases": [
+				"camel_onehump"
+			],
+			"objdata": {
+				"TypeName": "camel_onehump",
+				"ZombieClass": "ZombieCamel",
+				"Properties": "RTID(ZombieCamelDefault@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieEgyptCamelGroup",
+					"ZombieEgyptBasicGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_Camel",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_EGYPT_CAMEL",
+				"HomeWorld": "egypt"
+			}
+		},
+		{
+			"uid": "1.10.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"camel_twohump"
+			],
+			"objdata": {
+				"TypeName": "camel_twohump",
+				"ZombieClass": "ZombieCamel",
+				"Properties": "RTID(ZombieCamelDefault@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieEgyptCamelGroup",
+					"ZombieEgyptBasicGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_Camel",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_EGYPT_CAMEL",
+				"HomeWorld": "egypt"
+			}
+		},
+		{
+			"uid": "1.11.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"camel_manyhump"
+			],
+			"objdata": {
+				"TypeName": "camel_manyhump",
+				"ZombieClass": "ZombieCamel",
+				"Properties": "RTID(ZombieCamelDefault@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieEgyptCamelGroup",
+					"ZombieEgyptBasicGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_Camel",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_EGYPT_CAMEL",
+				"HomeWorld": "egypt"
+			}
+		},
+		{
+			"uid": "1.12.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"camel_segment"
+			],
+			"objdata": {
+				"TypeName": "camel_segment",
+				"ZombieClass": "ZombieCamel",
+				"Properties": "RTID(ZombieCamelDefault@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieEgyptCamelGroup",
+					"ZombieEgyptBasicGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_Camel",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_EGYPT_CAMEL",
+				"Placeable": false,
+				"HomeWorld": "egypt"
+			}
+		},
+		{
+			"uid": "1.13.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"camel_onehump_touch"
+			],
+			"objdata": {
+				"TypeName": "camel_onehump_touch",
+				"ZombieClass": "ZombieCamelTouch",
+				"Properties": "RTID(ZombieCamelTouchDefault@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieEgyptCamelGroup",
+					"ZombieEgyptBasicGroup",
+					"ZombieEgyptCamelTouchGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_Camel",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_EGYPT_CAMEL",
+				"Placeable": false,
+				"HomeWorld": "egypt"
+			}
+		},
+		{
+			"uid": "1.14.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"camel_twohump_touch"
+			],
+			"objdata": {
+				"TypeName": "camel_twohump_touch",
+				"ZombieClass": "ZombieCamelTouch",
+				"Properties": "RTID(ZombieCamelTouchDefault@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieEgyptCamelGroup",
+					"ZombieEgyptBasicGroup",
+					"ZombieEgyptCamelTouchGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_Camel",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_EGYPT_CAMEL",
+				"Placeable": false,
+				"HomeWorld": "egypt"
+			}
+		},
+		{
+			"uid": "1.15.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"camel_manyhump_touch"
+			],
+			"objdata": {
+				"TypeName": "camel_manyhump_touch",
+				"ZombieClass": "ZombieCamelTouch",
+				"Properties": "RTID(ZombieCamelTouchDefault@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieEgyptCamelGroup",
+					"ZombieEgyptBasicGroup",
+					"ZombieEgyptCamelTouchGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_Camel",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_EGYPT_CAMEL",
+				"Placeable": false,
+				"HomeWorld": "egypt"
+			}
+		},
+		{
+			"uid": "1.16.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"camel_segment_touch"
+			],
+			"objdata": {
+				"TypeName": "camel_segment_touch",
+				"ZombieClass": "ZombieCamelTouch",
+				"Properties": "RTID(ZombieCamelTouchDefault@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieEgyptCamelGroup",
+					"ZombieEgyptBasicGroup",
+					"ZombieEgyptCamelTouchGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_Camel",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_EGYPT_CAMEL",
+				"Placeable": false,
+				"HomeWorld": "egypt"
+			}
+		},
+		{
+			"uid": "1.17.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"pharaoh"
+			],
+			"objdata": {
+				"TypeName": "pharaoh",
+				"ZombieClass": "ZombiePharaoh",
+				"Properties": "RTID(ZombiePharaohDefault@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieEgyptPharaohGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_Sarcophagus",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_EGYPT_SARCOPHAGUS",
+				"HomeWorld": "egypt"
+			}
+		},
+		{
+			"uid": "1.18.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"ra"
+			],
+			"objdata": {
+				"TypeName": "ra",
+				"ZombieClass": "ZombieRa",
+				"Properties": "RTID(ZombieRaDefault@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieEgyptRaGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_Ra",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_EGYPT_RA",
+				"HomeWorld": "egypt"
+			}
+		},
+		{
+			"uid": "1.19.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"tomb_raiser"
+			],
+			"objdata": {
+				"TypeName": "tomb_raiser",
+				"ZombieClass": "ZombieTombRaiser",
+				"Properties": "RTID(ZombieTombRaiserDefault@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieEgyptTombRaiserGroup",
+					"Tombstone_Egypt_Hieroglyph"
+				],
+				"AnimRigClass": "ZombieAnimRig_TombRaiser",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_EGYPT_TOMBRAISER",
+				"HomeWorld": "egypt"
+			}
+		},
+		{
+			"uid": "1.20.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"explorer"
+			],
+			"objdata": {
+				"TypeName": "explorer",
+				"ZombieClass": "ZombieExplorer",
+				"Properties": "RTID(ZombieExplorerDefault@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieEgyptExplorerGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_Explorer",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_EXPLORER",
+				"HomeWorld": "egypt"
+			}
+		},
+		{
+		},
+		{
+			"#comment": "####### Pirate Zombies #######",
+			"uid": "1.21.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"pirate"
+			],
+			"objdata": {
+				"TypeName": "pirate",
+				"ZombieClass": "ZombieBasic",
+				"Properties": "RTID(ZombiePirateDefault@PropertySheets)",
+				"ResourceGroups": [
+					"ZombiePirateBasicGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_PirateBasic",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_PIRATE_BASIC",
+				"HomeWorld": "pirate"
+			}
+		},
+		{
+			"uid": "1.22.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"pirate_armor1"
+			],
+			"objdata": {
+				"TypeName": "pirate_armor1",
+				"ZombieClass": "ZombieBasic",
+				"Properties": "RTID(ZombiePirateArmor1Default@PropertySheets)",
+				"ResourceGroups": [
+					"ZombiePirateBasicGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_PirateBasic",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_PIRATE_BASIC",
+				"HomeWorld": "pirate"
+			}
+		},
+		{
+			"uid": "1.23.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"pirate_armor2"
+			],
+			"objdata": {
+				"TypeName": "pirate_armor2",
+				"ZombieClass": "ZombieBasic",
+				"Properties": "RTID(ZombiePirateArmor2Default@PropertySheets)",
+				"ResourceGroups": [
+					"ZombiePirateBasicGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_PirateBasic",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_PIRATE_BASIC",
+				"HomeWorld": "pirate"
+			}
+		},
+		{
+			"uid": "1.24.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"pirate_flag"
+			],
+			"objdata": {
+				"TypeName": "pirate_flag",
+				"ZombieClass": "ZombieBasic",
+				"Properties": "RTID(ZombiePirateFlagDefault@PropertySheets)",
+				"ResourceGroups": [
+					"ZombiePirateBasicGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_PirateFlag",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_PIRATE_BASIC_FLAG",
+				"HomeWorld": "pirate"
+			}
+		},
+		{
+			"uid": "1.25.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"barrelroller"
+			],
+			"objdata": {
+				"TypeName": "barrelroller",
+				"ZombieClass": "ZombiePirateBarrelPusher",
+				"Properties": "RTID(ZombiePirateBarrelPusherDefault@PropertySheets)",
+				"ResourceGroups": [
+					"ZombiePirateBarrelPusherGroup",
+					"ZombiePirateImpGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_PirateBarrelPusher",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_PIRATE_BARREL_PUSHER",
+				"HomeWorld": "pirate"
+			}
+		},
+		{
+			"uid": "1.26.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"cannon"
+			],
+			"objdata": {
+				"TypeName": "cannon",
+				"ZombieClass": "ZombiePirateCannon",
+				"Properties": "RTID(ZombiePirateCannonDefault@PropertySheets)",
+				"ResourceGroups": [
+					"ZombiePirateCannonGroup",
+					"ZombiePirateImpGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_PirateCannon",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_PIRATE_CANNON",
+				"HomeWorld": "pirate"
+			}
+		},
+		{
+			"uid": "1.27.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"pirate_imp"
+			],
+			"objdata": {
+				"TypeName": "pirate_imp",
+				"ZombieClass": "ZombieImp",
+				"Properties": "RTID(ZombiePirateImpDefault@PropertySheets)",
+				"ResourceGroups": [
+					"ZombiePirateImpGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_Imp",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_PIRATE_IMP",
+				"Placeable": false,
+				"HomeWorld": "pirate"
+			}
+		},
+		{
+			"uid": "1.28.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"seagull"
+			],
+			"objdata": {
+				"TypeName": "seagull",
+				"ZombieClass": "ZombiePirateSeagull",
+				"Properties": "RTID(ZombiePirateSeagullDefault@PropertySheets)",
+				"ResourceGroups": [
+					"ZombiePirateSeagullGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_Seagull",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_PIRATE_SEAGULL",
+				"HomeWorld": "pirate"
+			}
+		},
+		{
+			"uid": "1.29.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"pirate_captain"
+			],
+			"objdata": {
+				"TypeName": "pirate_captain",
+				"ZombieClass": "ZombiePirateCaptain",
+				"Properties": "RTID(ZombiePirateCaptainDefault@PropertySheets)",
+				"ResourceGroups": [
+					"ZombiePirateCaptainGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_PirateCaptain",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_PIRATE_CAPTAIN",
+				"HomeWorld": "pirate"
+			}
+		},
+		{
+			"uid": "1.30.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"pirate_captain_parrot"
+			],
+			"objdata": {
+				"TypeName": "pirate_captain_parrot",
+				"ZombieClass": "ZombiePirateParrot",
+				"Properties": "RTID(ZombiePirateCaptainParrotDefault@PropertySheets)",
+				"ResourceGroups": [
+					"ZombiePirateCaptainGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_Parrot",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_PIRATE_CAPTAIN_PARROT",
+				"Placeable": false,
+				"HomeWorld": "pirate"
+			}
+		},
+		{
+			"uid": "1.31.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"swashbuckler"
+			],
+			"objdata": {
+				"TypeName": "swashbuckler",
+				"ZombieClass": "ZombieSwashbuckler",
+				"Properties": "RTID(ZombieSwashbucklerDefault@PropertySheets)",
+				"ResourceGroups": [
+					"ZombiePirateSwashbucklerGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_Swashbuckler",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_SWASHBUCKLER",
+				"HomeWorld": "pirate"
+			}
+		},
+		{
+			"uid": "1.32.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"pirate_barrel"
+			],
+			"objdata": {
+				"TypeName": "pirate_barrel",
+				"ZombieClass": "ZombiePirateBarrel",
+				"Properties": "RTID(ZombiePirateBarrelDefault@PropertySheets)",
+				"ResourceGroups": [
+					"ZombiePirateBarrelPusherGroup",
+					"ZombiePirateImpGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_PirateBarrel",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_PIRATE_BARREL_PUSHER_BARREL",
+				"Placeable": false,
+				"HomeWorld": "pirate"
+			}
+		},
+		{
+		},
+		{
+			"#comment": "####### West Zombies #######",
+			"uid": "1.33.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"cowboy"
+			],
+			"objdata": {
+				"TypeName": "cowboy",
+				"ZombieClass": "ZombieCowboyBasic",
+				"Properties": "RTID(ZombieCowboyDefault@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieWestBasicGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_CowboyBasic",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_WEST_BASIC",
+				"HomeWorld": "cowboy"
+			}
+		},
+		{
+			"uid": "1.34.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"cowboy_armor1"
+			],
+			"objdata": {
+				"TypeName": "cowboy_armor1",
+				"ZombieClass": "ZombieCowboyBasic",
+				"Properties": "RTID(ZombieCowboyArmor1Default@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieWestBasicGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_CowboyBasic",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_WEST_BASIC",
+				"HomeWorld": "cowboy"
+			}
+		},
+		{
+			"uid": "1.35.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"cowboy_armor2"
+			],
+			"objdata": {
+				"TypeName": "cowboy_armor2",
+				"ZombieClass": "ZombieCowboyBasic",
+				"Properties": "RTID(ZombieCowboyArmor2Default@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieWestBasicGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_CowboyBasic",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_WEST_BASIC",
+				"HomeWorld": "cowboy"
+			}
+		},
+		{
+			"uid": "1.36.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"cowboy_flag"
+			],
+			"objdata": {
+				"TypeName": "cowboy_flag",
+				"ZombieClass": "ZombieCowboyBasic",
+				"Properties": "RTID(ZombieCowboyFlagDefault@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieWestBasicGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_CowboyFlag",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_WEST_FLAG",
+				"HomeWorld": "cowboy"
+			}
+		},
+		{
+			"uid": "1.37.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"prospector"
+			],
+			"objdata": {
+				"TypeName": "prospector",
+				"ZombieClass": "ZombieProspector",
+				"Properties": "RTID(ZombieProspectorDefault@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieWestProspectorGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_Prospector",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_PROSPECTOR",
+				"HomeWorld": "cowboy"
+			}
+		},
+		{
+			"uid": "1.38.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"west_bullrider"
+			],
+			"objdata": {
+				"TypeName": "west_bullrider",
+				"ZombieClass": "ZombieImp",
+				"Properties": "RTID(ZombieBullRiderDefault@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieWestBullRiderGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_BullRider",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_WEST_BULLRIDER",
+				"HomeWorld": "cowboy"
+			}
+		},
+		{
+			"uid": "1.39.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"west_bull"
+			],
+			"objdata": {
+				"TypeName": "west_bull",
+				"ZombieClass": "ZombieBull",
+				"Properties": "RTID(ZombieBullDefault@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieWestBullRiderGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_Bull",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_WEST_BULLRIDER",
+				"HomeWorld": "cowboy"
+			}
+		},
+		{
+			"uid": "1.40.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"poncho"
+			],
+			"objdata": {
+				"TypeName": "poncho",
+				"ZombieClass": "ZombiePoncho",
+				"Properties": "RTID(ZombiePonchoDefault@$PropertySheets)",
+				"ResourceGroups": [
+					"ZombieWestPonchoGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_Poncho",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_PONCHO",
+				"HomeWorld": "cowboy"
+			}
+		},
+		{
+			"uid": "1.40.2",
+			"objclass": "ZombieType",
+			"aliases": [
+				"poncho_no_plate"
+			],
+			"objdata": {
+				"TypeName": "poncho_no_plate",
+				"ZombieClass": "ZombiePoncho",
+				"Properties": "RTID(ZombiePonchoNoPlate@$PropertySheets)",
+				"ResourceGroups": [
+					"ZombieWestPonchoGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_Poncho",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_PONCHO",
+				"HomeWorld": "cowboy"
+			}
+		},
+		{
+			"uid": "1.40.3",
+			"objclass": "ZombieType",
+			"aliases": [
+				"poncho_plate"
+			],
+			"objdata": {
+				"TypeName": "poncho_plate",
+				"ZombieClass": "ZombiePoncho",
+				"Properties": "RTID(ZombiePonchoPlate@$PropertySheets)",
+				"ResourceGroups": [
+					"ZombieWestPonchoGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_Poncho",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_PONCHO",
+				"HomeWorld": "cowboy"
+			}
+		},
+		{
+			"uid": "1.41.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"piano"
+			],
+			"objdata": {
+				"TypeName": "piano",
+				"ZombieClass": "ZombiePiano",
+				"Properties": "RTID(ZombiePianoDefault@$PropertySheets)",
+				"ResourceGroups": [
+					"ZombieWestPianoGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_Piano",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_PIANO",
+				"HomeWorld": "cowboy"
+			}
+		},
+		{
+			"uid": "1.42.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"chicken_farmer"
+			],
+			"objdata": {
+				"TypeName": "chicken_farmer",
+				"ZombieClass": "ZombieChickenFarmer",
+				"Properties": "RTID(ZombieChickenFarmerDefault@$PropertySheets)",
+				"ResourceGroups": [
+					"ZombieWestChickenFarmerGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_ChickenFarmer",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_FARMER",
+				"HomeWorld": "cowboy"
+			}
+		},
+		{
+			"uid": "1.43.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"chicken"
+			],
+			"objdata": {
+				"TypeName": "chicken",
+				"ZombieClass": "ZombieChicken",
+				"Properties": "RTID(ZombieChickenDefault@$PropertySheets)",
+				"ResourceGroups": [
+					"ZombieWestChickenFarmerGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_Chicken",
+				"PopAnim": "POPANIM_ZOMBIE_CHICKEN",
+				"Placeable": false,
+				"HomeWorld": "cowboy"
+			}
+		},
+		{
+			"#comment": "######## Prototype Zombies ########",
+			"uid": "1.44.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"mech_cone"
+			],
+			"objdata": {
+				"TypeName": "mech_cone",
+				"ZombieClass": "ZombieMech",
+				"Properties": "RTID(ZombieMechCone@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieFutureMechConeGroup",
+					"EMPeachEffects"
+				],
+				"AnimRigClass": "ZombieAnimRig_Mech",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_MECH_CONE",
+				"HomeWorld": "future"
+			}
+		},
+		{
+			"#comment": "######## Prototype Zombies ########",
+			"uid": "1.45.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"football_mech"
+			],
+			"objdata": {
+				"TypeName": "football_mech",
+				"ZombieClass": "ZombieMechFootball",
+				"Properties": "RTID(ZombieMechFootball@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieFutureMechFootballGroup",
+					"EMPeachEffects"
+				],
+				"AnimRigClass": "ZombieAnimRig_Mech",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_MECH_FOOTBALL",
+				"HomeWorld": "future"
+			}
+		},
+		{
+			"#comment": "######## Prototype Zombies ########",
+			"uid": "1.46.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"disco_mech"
+			],
+			"objdata": {
+				"TypeName": "disco_mech",
+				"ZombieClass": "ZombieMechDisco",
+				"Properties": "RTID(ZombieMechDisco@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieFutureMechDiscoGroup",
+					"ZombieFutureJetpackGroup",
+					"EMPeachEffects"
+				],
+				"AnimRigClass": "ZombieAnimRig_DiscoMech",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_MECH_DISCO",
+				"HomeWorld": "future"
+			}
+		},
+		{
+		},
+		{
+			"#comment": "####### Future Zombies #######",
+			"uid": "1.48.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"future"
+			],
+			"objdata": {
+				"TypeName": "future",
+				"ZombieClass": "ZombieBasic",
+				"Properties": "RTID(ZombieFutureDefault@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieFutureBasicGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_FutureBasic",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_FUTURE_BASIC",
+				"HomeWorld": "future"
+			}
+		},
+		{
+			"uid": "1.49.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"future_armor1"
+			],
+			"objdata": {
+				"TypeName": "future_armor1",
+				"ZombieClass": "ZombieBasic",
+				"Properties": "RTID(ZombieFutureArmor1Default@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieFutureBasicGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_FutureBasic",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_FUTURE_BASIC",
+				"HomeWorld": "future"
+			}
+		},
+		{
+			"uid": "1.50.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"future_armor2"
+			],
+			"objdata": {
+				"TypeName": "future_armor2",
+				"ZombieClass": "ZombieBasic",
+				"Properties": "RTID(ZombieFutureArmor2Default@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieFutureBasicGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_FutureBasic",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_FUTURE_BASIC",
+				"HomeWorld": "future"
+			}
+		},
+		{
+			"uid": "1.51.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"future_flag"
+			],
+			"objdata": {
+				"TypeName": "future_flag",
+				"ZombieClass": "ZombieBasic",
+				"Properties": "RTID(ZombieFutureFlagDefault@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieFutureBasicGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_FutureBasic",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_FUTURE_BASIC",
+				"HomeWorld": "future"
+			}
+		},
+		{
+			"uid": "1.52.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"future_jetpack"
+			],
+			"objdata": {
+				"TypeName": "future_jetpack",
+				"ZombieClass": "ZombieFutureJetpack",
+				"Properties": "RTID(ZombieFutureJetpackDefault@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieFutureJetpackGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_FutureJetpack",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_FUTURE_JETPACK",
+				"HomeWorld": "future"
+			}
+		},
+		{
+			"uid": "1.53.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"future_gargantuar"
+			],
+			"objdata": {
+				"TypeName": "future_gargantuar",
+				"ZombieClass": "ZombieGargantuarMech",
+				"Properties": "RTID(ZombieGargantuarMech@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieFutureGargantuarGroup",
+					"ZombieFutureImpGroup",
+					"EMPeachEffects"
+				],
+				"AnimRigClass": "ZombieAnimRig_Mech",
+				"PopAnim": "POPANIM_ZOMBIE_GARGANTUAR",
+				"HomeWorld": "future"
+			}
+		},
+		{
+			"uid": "1.54.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"future_imp"
+			],
+			"objdata": {
+				"TypeName": "future_imp",
+				"ZombieClass": "ZombieFutureImp",
+				"Properties": "RTID(ZombieFutureImpDefault@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieFutureImpGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_Imp",
+				"PopAnim": "POPANIM_ZOMBIE_GARGANTUAR_IMP",
+				"HomeWorld": "future",
+				"Placeable": true
+			}
+		},
+		{
+			"uid": "1.55.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"cleopatra"
+			],
+			"objdata": {
+				"TypeName": "cleopatra",
+				"ZombieClass": "ZombieHero",
+				"Properties": "RTID(ZombieHeroCleopatraDefault@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieHeroCleopatraGroup",
+					"ZombieEgyptBasicGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_Hero",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_HERO_CLEOPATRA",
+				"Placeable": false,
+				"HomeWorld": "egypt"
+			}
+		},
+		{
+			"uid": "1.56.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"treasureyeti"
+			],
+			"objdata": {
+				"TypeName": "treasureyeti",
+				"ZombieClass": "ZombieTreasureYeti",
+				"Properties": "RTID(ZombieTreasureYetiDefault@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieTreasureYetiGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_TreasureYeti",
+				"PopAnim": "POPANIM_ZOMBIE_YETI",
+				"Placeable": false,
+				"HomeWorld": "tutorial"
+			}
+		},
+		{
+			"#comment": "####### Future Zombies #######",
+			"uid": "1.57.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"future_protector"
+			],
+			"objdata": {
+				"TypeName": "future_protector",
+				"ZombieClass": "ZombieFutureProtector",
+				"Properties": "RTID(ZombieFutureProtectorDefault@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieFutureProtectorGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_FutureProtector",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_FUTURE_PROTECTOR",
+				"HomeWorld": "future"
+			}
+		},
+		{
+			"#comment": "####### Dark Zombies #######",
+			"uid": "1.58.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"dark"
+			],
+			"objdata": {
+				"TypeName": "dark",
+				"ZombieClass": "ZombieBasic",
+				"Properties": "RTID(ZombieDarkDefault@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieDarkBasicGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_DarkBasic",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_DARK_BASIC",
+				"HomeWorld": "dark"
+			}
+		},
+		{
+			"uid": "1.59.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"dark_armor1"
+			],
+			"objdata": {
+				"TypeName": "dark_armor1",
+				"ZombieClass": "ZombieBasic",
+				"Properties": "RTID(ZombieDarkArmor1Default@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieDarkBasicGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_DarkBasic",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_DARK_BASIC",
+				"HomeWorld": "dark"
+			}
+		},
+		{
+			"uid": "1.60.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"dark_armor2"
+			],
+			"objdata": {
+				"TypeName": "dark_armor2",
+				"ZombieClass": "ZombieBasic",
+				"Properties": "RTID(ZombieDarkArmor2Default@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieDarkBasicGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_DarkBasic",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_DARK_BASIC",
+				"HomeWorld": "dark"
+			}
+		},
+		{
+			"uid": "1.61.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"dark_flag"
+			],
+			"objdata": {
+				"TypeName": "dark_flag",
+				"ZombieClass": "ZombieBasic",
+				"Properties": "RTID(ZombieDarkFlagDefault@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieDarkBasicGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_DarkFlag",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_DARK_FLAG",
+				"HomeWorld": "dark"
+			}
+		},
+		{
+			"uid": "1.62.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"pvza_barrel"
+			],
+			"objdata": {
+				"TypeName": "pvza_barrel",
+				"ZombieClass": "ZombieHelmDroppedSprinter",
+				"Properties": "RTID(ZombieHelmDroppedSprinterDefault@PropertySheets)",
+				"ResourceGroups": [
+					"ZombiePVZABarrelGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_PVZABarrel",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_BARREL",
+				"HomeWorld": "dark"
+			}
+		},
+		{
+			"uid": "1.63.1",
+			"objclass": "ZombieType",
+			"aliases": [
+				"dark_gravedropper"
+			],
+			"objdata": {
+				"TypeName": "dark_gravedropper",
+				"ZombieClass": "ZombieDarkGravedropper",
+				"Properties": "RTID(ZombieDarkGravedropperDefault@PropertySheets)",
+				"ResourceGroups": [
+					"ZombieDarkGravedropperGroup"
+				],
+				"AnimRigClass": "ZombieAnimRig_DarkGravedropper",
+				"PopAnim": "POPANIM_ZOMBIE_ZOMBIE_DARK_GRAVEDROPPER",
+				"HomeWorld": "dark"
+			}
+		}
+	]
+}

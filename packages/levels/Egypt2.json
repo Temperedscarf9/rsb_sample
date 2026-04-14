@@ -1,0 +1,476 @@
+{
+	"#comment": "Egypt 2",
+	"objects": [
+		{
+			"objclass": "LevelDefinition",
+			"objdata": {
+				"Description": "[PLAYERS_TRIP_TO_EGYPT]",
+				"FirstRewardParam": "cabbagepult",
+				"FirstRewardType": "seed_packet",
+				"GameFeaturesToUnlock": [
+					"feature_almanac",
+					"feature_plantfood_purchase"
+				],
+				"LevelNumber": 2,
+				"Loot": "RTID(DefaultLoot@LevelModules)",
+				"Modules": [
+					"RTID(PlantfoodTutorial@CurrentLevel)",
+					"RTID(DefaultSunDropper@LevelModules)",
+					"RTID(ZombiesDeadWinCon@LevelModules)",
+					"RTID(TutorialPeashooterDeath@LevelModules)",
+					"RTID(EgyptMowers@LevelModules)",
+					"RTID(Egypt2Waves@CurrentLevel)",
+					"RTID(Egypt2SeedBank@CurrentLevel)",
+					"RTID(DefaultZombieWinCondition@LevelModules)",
+					"RTID(ChallengeModule@CurrentLevel)",
+					"RTID(NewWaves@CurrentLevel)"
+				],
+				"Name": "[EGYPT_LEVEL_NAME]",
+				"NormalPresentTable": "egypt_normal_01",
+				"ShinyPresentTable": "egypt_shiny_01",
+				"StageModule": "RTID(EgyptStage@LevelModules)"
+			}
+		},
+		{
+			"aliases": [
+				"Egypt2Waves"
+			],
+			"objclass": "WaveGeneratorProperties",
+			"objdata": {
+				"AddToZombiePool": [
+					{
+						"Type": "RTID(mummy@ZombieTypes)"
+					}
+				],
+				"FlagWaveInterval": 9,
+				"LevelXMLFilename": "egypt2.xml",
+				"WaveCount": 9,
+				"WaveSpendingPointIncrement": 40,
+				"WaveSpendingPoints": 100,
+				"Waves": [
+					{
+						"DisableRandomSpawns": true,
+						"Zombies": [
+							{
+								"Row": "?",
+								"Type": "RTID(mummy@ZombieTypes)"
+							}
+						]
+					},
+					{
+						"DisableRandomSpawns": true,
+						"SpawnPlantFoodCount": 1,
+						"Zombies": [
+							{
+								"Row": "?",
+								"Type": "RTID(mummy@ZombieTypes)"
+							}
+						]
+					},
+					{
+						"DisableRandomSpawns": true,
+						"Zombies": [
+							{
+								"Row": "3",
+								"Type": "RTID(mummy_armor2@ZombieTypes)"
+							}
+						]
+					},
+					{
+						"DisableRandomSpawns": true,
+						"Zombies": [
+							{
+								"Row": "?",
+								"Type": "RTID(mummy@ZombieTypes)"
+							}
+						]
+					},
+					{
+						"DisableRandomSpawns": true,
+						"SpawnPlantFoodCount": 1,
+						"Zombies": [
+							{
+								"Row": "?",
+								"Type": "RTID(mummy@ZombieTypes)"
+							},
+							{
+								"Row": "?",
+								"Type": "RTID(ra@ZombieTypes)"
+							}
+						]
+					},
+					{
+						"DisableRandomSpawns": true,
+						"Zombies": [
+							{
+								"Row": "?",
+								"Type": "RTID(mummy_armor1@ZombieTypes)"
+							},
+							{
+								"Row": "?",
+								"Type": "RTID(mummy@ZombieTypes)"
+							}
+						]
+					},
+					{
+						"DisableRandomSpawns": true,
+						"SpawnPlantFoodCount": 1,
+						"Zombies": [
+							{
+								"Row": "?",
+								"Type": "RTID(mummy@ZombieTypes)"
+							},
+							{
+								"Row": "?",
+								"Type": "RTID(mummy@ZombieTypes)"
+							},
+							{
+								"Row": "?",
+								"Type": "RTID(mummy@ZombieTypes)"
+							}
+						]
+					},
+					{
+						"DisableRandomSpawns": true,
+						"Zombies": [
+							{
+								"Row": "?",
+								"Type": "RTID(mummy@ZombieTypes)"
+							},
+							{
+								"Row": "?",
+								"Type": "RTID(mummy@ZombieTypes)"
+							},
+							{
+								"Row": "?",
+								"Type": "RTID(mummy_armor1@ZombieTypes)"
+							}
+						]
+					},
+					{
+						"DisableRandomSpawns": true,
+						"SpawnPlantFoodCount": 1,
+						"Zombies": [
+							{
+								"Row": "?",
+								"Type": "RTID(mummy_armor1@ZombieTypes)"
+							},
+							{
+								"Row": "?",
+								"Type": "RTID(ra@ZombieTypes)"
+							},
+							{
+								"Row": "?",
+								"Type": "RTID(mummy_armor2@ZombieTypes)"
+							},
+							{
+								"Row": "?",
+								"Type": "RTID(mummy_armor1@ZombieTypes)"
+							},
+							{
+								"Row": "?",
+								"Type": "RTID(mummy@ZombieTypes)"
+							},
+							{
+								"Row": "?",
+								"Type": "RTID(mummy@ZombieTypes)"
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"PlantfoodTutorial"
+			],
+			"objclass": "PlantfoodTutorialIntroProperties",
+			"objdata": {
+			}
+		},
+		{
+			"aliases": [
+				"Egypt2SeedBank"
+			],
+			"objclass": "SeedBankProperties",
+			"objdata": {
+				"SelectionMethod": "chooser"
+			}
+		},
+		{
+			"aliases": [
+				"ChallengeModule"
+			],
+			"objclass": "StarChallengeModuleProperties",
+			"objdata": {
+				"Challenges": [
+					[
+						"RTID(SunHoldout@CurrentLevel)",
+						"RTID(SaveMowers@LevelModules)"
+					],
+					[
+						"RTID(ZombieDistance@CurrentLevel)",
+						"RTID(PlantsLost@CurrentLevel)",
+						"RTID(SaveMowers@LevelModules)"
+					],
+					[
+						"RTID(SunProduced@CurrentLevel)",
+						"RTID(SimultaneousPlants@CurrentLevel)",
+						"RTID(SaveMowers@LevelModules)"
+					]
+				]
+			}
+		},
+		{
+			"aliases": [
+				"SunHoldout"
+			],
+			"objclass": "StarChallengeSpendSunHoldoutProps",
+			"objdata": {
+				"HoldoutSeconds": 30
+			}
+		},
+		{
+			"aliases": [
+				"ZombieDistance"
+			],
+			"objclass": "StarChallengeZombieDistanceProps",
+			"objdata": {
+				"TargetDistance": 4
+			}
+		},
+		{
+			"aliases": [
+				"PlantsLost"
+			],
+			"objclass": "StarChallengePlantsLostProps",
+			"objdata": {
+				"MaximumPlantsLost": 2
+			}
+		},
+		{
+			"aliases": [
+				"SunProduced"
+			],
+			"objclass": "StarChallengeSunProducedProps",
+			"objdata": {
+				"TargetSun": 2500
+			}
+		},
+		{
+			"aliases": [
+				"SimultaneousPlants"
+			],
+			"objclass": "StarChallengeSimultaneousPlantsProps",
+			"objdata": {
+				"MaximumPlants": 15
+			}
+		},
+		{
+			"aliases": [
+				"NewWaves"
+			],
+			"objclass": "WaveManagerModuleProperties",
+			"objdata": {
+				"WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+			}
+		},
+		{
+			"aliases": [
+				"WaveManagerProps"
+			],
+			"objclass": "WaveManagerProperties",
+			"objdata": {
+				"FlagWaveInterval": 9,
+				"WaveCount": 9,
+				"WaveSpendingPointIncrement": 40,
+				"WaveSpendingPoints": 100,
+				"Waves": [
+					[
+						"RTID(Wave1@CurrentLevel)"
+					],
+					[
+						"RTID(Wave2@CurrentLevel)"
+					],
+					[
+						"RTID(Wave3@CurrentLevel)"
+					],
+					[
+						"RTID(Wave4@CurrentLevel)"
+					],
+					[
+						"RTID(Wave5@CurrentLevel)"
+					],
+					[
+						"RTID(Wave6@CurrentLevel)"
+					],
+					[
+						"RTID(Wave7@CurrentLevel)"
+					],
+					[
+						"RTID(Wave8@CurrentLevel)"
+					],
+					[
+						"RTID(Wave9@CurrentLevel)"
+					]
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave1"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(mummy@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave2"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+					{
+						"Type": "RTID(mummy@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave3"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Row": "3",
+						"Type": "RTID(mummy_armor2@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave4"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(mummy@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave5"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+					{
+						"Type": "RTID(mummy@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(ra@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave6"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(mummy_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(mummy@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave7"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+					{
+						"Type": "RTID(mummy@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(mummy@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(mummy@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave8"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"Zombies": [
+					{
+						"Type": "RTID(mummy@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(mummy@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(mummy_armor1@ZombieTypes)"
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Wave9"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 1,
+				"Zombies": [
+					{
+						"Type": "RTID(mummy_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(ra@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(mummy_armor2@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(mummy_armor1@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(mummy@ZombieTypes)"
+					},
+					{
+						"Type": "RTID(mummy@ZombieTypes)"
+					}
+				]
+			}
+		}
+	],
+	"version": 1
+}

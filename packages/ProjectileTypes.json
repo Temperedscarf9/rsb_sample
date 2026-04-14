@@ -1,0 +1,2126 @@
+{
+	"#comment": "Make new projectile types here!",
+	"version": 1,
+	"objects": [
+		{
+			"objclass": "ProjectilePropertySheet",
+			"#comment": "Template! Copy + Paste me!",
+			"aliases": [
+				"ProjectilePropertySheetTemplate"
+			],
+			"objdata": {
+				"BaseDamage": 0.0,
+				"SplashDamage": 0.0,
+				"SplashType": "none",
+				"#comment": "none, 3x3, 5x5, row, column, square, enemy",
+				"ShakeBoardOnSplash": false,
+				"CollisionFlags": [
+					"none"
+				],
+				"#comment": "none, ground_zombies, off_ground_zombies, dying_zombies, griditems, plants, ground, all_zombies, everything",
+				"DamageFlags": [
+					"none"
+				],
+				"#comment": "none, bypass_shield, hits_shield_and_body, hits_only_shield, lightning, no_flash, doesnt_leave_body, fire, rolling, lobbed",
+				"DiesOnImpact": true,
+				"InitialVelocity": [
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					}
+				],
+				"InitialAcceleration": [
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					}
+				],
+				"InitialVelocityScale": [
+					{
+						"Min": 1.0,
+						"Max": 1.0
+					},
+					{
+						"Min": 1.0,
+						"Max": 1.0
+					},
+					{
+						"Min": 1.0,
+						"Max": 1.0
+					}
+				],
+				"InitialHeight": {
+					"Min": 0.0,
+					"Max": 0.0
+				},
+				"InitialRotation": {
+					"Min": 0.0,
+					"Max": 0.0
+				},
+				"InitialAngularVelocity": {
+					"Min": 0.0,
+					"Max": 0.0
+				},
+				"InitialScale": {
+					"Min": 0.0,
+					"Max": 0.0
+				},
+				"AttachedPAM": "",
+				"AttachedPAMAnimRigClass": "",
+				"AttachedPAMOffset": {
+					"x": 0.0,
+					"y": 0.0
+				},
+				"AttachedPAMAnimationToPlay": "",
+				"RenderImage": "",
+				"CollisionRect": {
+					"mX": 0.0,
+					"mY": 0.0,
+					"mWidth": 0.0,
+					"mHeight": 0.0
+				},
+				"ImpactSoundEvent": "",
+				"ImpactSoundThrottleTimer": 0.0,
+				"ImpactPAM": "",
+				"ImpactPAMAnimationToPlay": "",
+				"ImpactOffset": [
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					}
+				],
+				"#comment": "This ImpactOffset affects both the particle and the PAM"
+			}
+		},
+		{
+		},
+		{
+			"objclass": "ProjectilePropertySheet",
+			"aliases": [
+				"PeaDefault"
+			],
+			"objdata": {
+				"BaseDamage": 20,
+				"CollisionFlags": [
+					"griditems",
+					"ground_zombies",
+					"off_ground_zombies"
+				],
+				"InitialVelocity": [
+					{
+						"Min": 333.0,
+						"Max": 333.0
+					},
+					{
+						"Min": 1.0,
+						"Max": 1.0
+					},
+					{
+						"Min": 1.0,
+						"Max": 1.0
+					}
+				],
+				"InitialScale": {
+					"Min": 0.95,
+					"Max": 1.05
+				},
+				"RenderImage": "IMAGE_PROJECTILEPEA",
+				"CollisionRect": {
+					"mX": -15.0,
+					"mY": -15.0,
+					"mWidth": 30.0,
+					"mHeight": 30.0
+				},
+				"ImpactSoundEvent": "Play_Splat",
+				"ImpactSoundThrottleTimer": 0.075,
+				"ImpactPAM": "POPANIM_EFFECTS_SPLAT_PEA",
+				"ImpactPAMAnimationToPlay": "animation",
+				"ImpactOffset": [
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					}
+				]
+			}
+		},
+		{
+			"objclass": "ProjectilePropertySheet",
+			"aliases": [
+				"ThreepeaterPeaDefault"
+			],
+			"objdata": {
+				"ClassName": "ThreepeaterProjectile",
+				"BaseDamage": 20,
+				"CollisionFlags": [
+					"griditems",
+					"ground_zombies",
+					"off_ground_zombies"
+				],
+				"InitialVelocity": [
+					{
+						"Min": 333.0,
+						"Max": 333.0
+					},
+					{
+						"Min": 1.0,
+						"Max": 1.0
+					},
+					{
+						"Min": 1.0,
+						"Max": 1.0
+					}
+				],
+				"InitialScale": {
+					"Min": 0.95,
+					"Max": 1.05
+				},
+				"RenderImage": "IMAGE_PROJECTILEPEA",
+				"CollisionRect": {
+					"mX": -15.0,
+					"mY": -15.0,
+					"mWidth": 30.0,
+					"mHeight": 30.0
+				},
+				"ImpactSoundEvent": "Play_Splat",
+				"ImpactSoundThrottleTimer": 0.075,
+				"ImpactPAM": "POPANIM_EFFECTS_SPLAT_PEA",
+				"ImpactPAMAnimationToPlay": "animation",
+				"ImpactOffset": [
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					}
+				]
+			}
+		},
+		{
+			"objclass": "ProjectilePropertySheet",
+			"aliases": [
+				"PlantfoodPeaDefault"
+			],
+			"objdata": {
+				"BaseDamage": 20,
+				"CollisionFlags": [
+					"griditems",
+					"ground_zombies",
+					"off_ground_zombies"
+				],
+				"InitialVelocity": [
+					{
+						"Min": 300.0,
+						"Max": 366.0
+					},
+					{
+						"Min": -50.0,
+						"Max": 50.0
+					},
+					{
+						"Min": -20.0,
+						"Max": 20.0
+					}
+				],
+				"InitialScale": {
+					"Min": 0.95,
+					"Max": 1.05
+				},
+				"RenderImage": "IMAGE_PROJECTILEPEA",
+				"CollisionRect": {
+					"mX": -15.0,
+					"mY": -15.0,
+					"mWidth": 30.0,
+					"mHeight": 30.0
+				},
+				"ImpactSoundEvent": "Play_Splat",
+				"ImpactSoundThrottleTimer": 0.05,
+				"ImpactPAM": "POPANIM_EFFECTS_SPLAT_PEA",
+				"ImpactPAMAnimationToPlay": "animation",
+				"ImpactOffset": [
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					}
+				]
+			}
+		},
+		{
+			"objclass": "ProjectilePropertySheet",
+			"aliases": [
+				"FirePeaDefault"
+			],
+			"objdata": {
+				"BaseDamage": 40,
+				"CollisionFlags": [
+					"griditems",
+					"ground_zombies",
+					"off_ground_zombies"
+				],
+				"DamageFlags": [
+					"fire"
+				],
+				"InitialVelocity": [
+					{
+						"Min": 333.0,
+						"Max": 333.0
+					},
+					{
+						"Min": 1.0,
+						"Max": 1.0
+					},
+					{
+						"Min": 1.0,
+						"Max": 1.0
+					}
+				],
+				"InitialScale": {
+					"Min": 1.27,
+					"Max": 1.27
+				},
+				"AttachedPAM": "POPANIM_EFFECTS_FIRE_PEA",
+				"AttachedPAMOffset": {
+					"x": -141,
+					"y": -141
+				},
+				"AttachedPAMAnimationToPlay": "animation",
+				"CollisionRect": {
+					"mX": -15.0,
+					"mY": -15.0,
+					"mWidth": 30.0,
+					"mHeight": 30.0
+				},
+				"ImpactSoundEvent": "Play_Ignite",
+				"ImpactSoundThrottleTimer": 0.075,
+				"ImpactPAM": "POPANIM_EFFECTS_SPLAT_FIRE_PEA",
+				"ImpactPAMAnimationToPlay": "animation",
+				"ImpactOffset": [
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					}
+				]
+			}
+		},
+		{
+			"objclass": "ProjectilePropertySheet",
+			"aliases": [
+				"UltraFirePeaDefault"
+			],
+			"objdata": {
+				"BaseDamage": 60,
+				"CollisionFlags": [
+					"griditems",
+					"ground_zombies",
+					"off_ground_zombies"
+				],
+				"DamageFlags": [
+					"fire"
+				],
+				"InitialVelocity": [
+					{
+						"Min": 333.0,
+						"Max": 333.0
+					},
+					{
+						"Min": 1.0,
+						"Max": 1.0
+					},
+					{
+						"Min": 1.0,
+						"Max": 1.0
+					}
+				],
+				"InitialScale": {
+					"Min": 1.27,
+					"Max": 1.27
+				},
+				"AttachedPAM": "POPANIM_EFFECTS_FIRE_PEA_BLUE",
+				"AttachedPAMOffset": {
+					"x": -141,
+					"y": -141
+				},
+				"AttachedPAMAnimationToPlay": "animation",
+				"CollisionRect": {
+					"mX": -15.0,
+					"mY": -15.0,
+					"mWidth": 30.0,
+					"mHeight": 30.0
+				},
+				"ImpactSoundEvent": "Play_Ignite",
+				"ImpactSoundThrottleTimer": 0.075,
+				"ImpactPAM": "POPANIM_EFFECTS_SPLAT_FIRE_PEA_BLUE",
+				"ImpactPAMAnimationToPlay": "animation",
+				"ImpactOffset": [
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					}
+				]
+			}
+		},
+		{
+			"objclass": "ProjectilePropertySheet",
+			"aliases": [
+				"SnowPeaDefault"
+			],
+			"objdata": {
+				"BaseDamage": 20,
+				"CollisionFlags": [
+					"griditems",
+					"ground_zombies",
+					"off_ground_zombies"
+				],
+				"DamageFlags": [
+					"none"
+				],
+				"Conditions": [
+					{
+						"Condition": "chill",
+						"Duration": {
+							"Min": 10.0,
+							"Max": 10.0
+						}
+					}
+				],
+				"InitialVelocity": [
+					{
+						"Min": 333.0,
+						"Max": 333.0
+					},
+					{
+						"Min": 1.0,
+						"Max": 1.0
+					},
+					{
+						"Min": 1.0,
+						"Max": 1.0
+					}
+				],
+				"InitialScale": {
+					"Min": 0.95,
+					"Max": 1.05
+				},
+				"RenderImage": "IMAGE_PROJECTILESNOWPEA",
+				"CollisionRect": {
+					"mX": -15.0,
+					"mY": -15.0,
+					"mWidth": 30.0,
+					"mHeight": 30.0
+				},
+				"ImpactSoundEvent": "Play_SnowPea_Impact",
+				"ImpactSoundThrottleTimer": 0.075,
+				"ImpactPAM": "POPANIM_EFFECTS_SPLAT_SNOW_PEA",
+				"ImpactPAMAnimationToPlay": "animation",
+				"ImpactOffset": [
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					}
+				]
+			}
+		},
+		{
+			"objclass": "ProjectilePropertySheet",
+			"aliases": [
+				"GiantPeaDefault"
+			],
+			"objdata": {
+				"BaseDamage": 400,
+				"CollisionFlags": [
+					"griditems",
+					"ground_zombies",
+					"off_ground_zombies"
+				],
+				"InitialVelocity": [
+					{
+						"Min": 400.0,
+						"Max": 400.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					}
+				],
+				"InitialScale": {
+					"Min": 1.0,
+					"Max": 1.0
+				},
+				"AttachedPAM": "POPANIM_EFFECTS_REPEATER_PLANTFOOD_GIANTPEA",
+				"AttachedPAMAnimationToPlay": "animation",
+				"AttachedPAMOffset": {
+					"x": -98,
+					"y": -98
+				},
+				"CollisionRect": {
+					"mX": -20.0,
+					"mY": -20.0,
+					"mWidth": 40.0,
+					"mHeight": 40.0
+				},
+				"ImpactPAM": "POPANIM_EFFECTS_SPLAT_GIANTPEA",
+				"ImpactPAMAnimationToPlay": "animation",
+				"ImpactSoundEvent": "Play_Plant_Peapod_Impact_Nitro",
+				"ImpactOffset": [
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					}
+				]
+			}
+		},
+		{
+			"objclass": "ProjectilePropertySheet",
+			"aliases": [
+				"PeapodPlantfoodPea"
+			],
+			"objdata": {
+				"BaseDamage": 400,
+				"CollisionFlags": [
+					"griditems",
+					"ground_zombies",
+					"off_ground_zombies"
+				],
+				"InitialVelocity": [
+					{
+						"Min": 450.0,
+						"Max": 450.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					}
+				],
+				"InitialScale": {
+					"Min": 1.0,
+					"Max": 1.0
+				},
+				"AttachedPAM": "POPANIM_EFFECTS_PEAPOD_PLANTFOOD_GIANTPEA",
+				"AttachedPAMAnimationToPlay": "animation",
+				"AttachedPAMOffset": {
+					"x": -110,
+					"y": -108
+				},
+				"CollisionRect": {
+					"mX": -20.0,
+					"mY": -20.0,
+					"mWidth": 40.0,
+					"mHeight": 40.0
+				},
+				"ImpactPAM": "POPANIM_EFFECTS_SPLAT_GIANTPEA",
+				"ImpactPAMAnimationToPlay": "animation",
+				"ImpactSoundEvent": "Play_Plant_Peapod_Impact_Nitro",
+				"ImpactOffset": [
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					}
+				]
+			}
+		},
+		{
+			"objclass": "ProjectilePropertySheet",
+			"aliases": [
+				"PlasmaBall"
+			],
+			"objdata": {
+				"BaseDamage": 800,
+				"CollisionFlags": [
+					"griditems",
+					"ground_zombies",
+					"off_ground_zombies"
+				],
+				"InitialVelocity": [
+					{
+						"Min": 200.0,
+						"Max": 220.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					}
+				],
+				"InitialScale": {
+					"Min": 1.25,
+					"Max": 1.25
+				},
+				"AttachedPAM": "POPANIM_EFFECTS_REPEATER_PLANTFOOD_GIANTPEA",
+				"AttachedPAMAnimationToPlay": "animation",
+				"AttachedPAMOffset": {
+					"x": -110,
+					"y": -108
+				},
+				"CollisionRect": {
+					"mX": -20.0,
+					"mY": -20.0,
+					"mWidth": 40.0,
+					"mHeight": 40.0
+				},
+				"ImpactPAM": "POPANIM_EFFECTS_SPLAT_GIANTPEA",
+				"ImpactPAMAnimationToPlay": "animation",
+				"ImpactSoundEvent": "Play_Plant_Peapod_Impact_Nitro",
+				"ImpactOffset": [
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					}
+				]
+			}
+		},
+		{
+			"objclass": "ProjectilePropertySheet",
+			"aliases": [
+				"GiantPlasmaBall"
+			],
+			"objdata": {
+				"BaseDamage": 2000,
+				"CollisionFlags": [
+					"griditems",
+					"ground_zombies",
+					"off_ground_zombies"
+				],
+				"InitialVelocity": [
+					{
+						"Min": 200.0,
+						"Max": 220.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					}
+				],
+				"InitialScale": {
+					"Min": 1.5,
+					"Max": 1.5
+				},
+				"AttachedPAM": "POPANIM_EFFECTS_REPEATER_PLANTFOOD_GIANTPEA",
+				"AttachedPAMAnimationToPlay": "animation",
+				"AttachedPAMOffset": {
+					"x": -110,
+					"y": -108
+				},
+				"CollisionRect": {
+					"mX": -20.0,
+					"mY": -20.0,
+					"mWidth": 40.0,
+					"mHeight": 40.0
+				},
+				"ImpactPAM": "POPANIM_EFFECTS_SPLAT_GIANTPEA",
+				"ImpactPAMAnimationToPlay": "animation",
+				"ImpactSoundEvent": "Play_Plant_Peapod_Impact_Nitro",
+				"ImpactOffset": [
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					}
+				]
+			}
+		},
+		{
+			"objclass": "ProjectilePropertySheet",
+			"aliases": [
+				"GiantFirePeaDefault"
+			],
+			"objdata": {
+				"BaseDamage": 800,
+				"CollisionFlags": [
+					"griditems",
+					"ground_zombies",
+					"off_ground_zombies"
+				],
+				"DamageFlags": [
+					"fire"
+				],
+				"InitialVelocity": [
+					{
+						"Min": 400.0,
+						"Max": 400.0
+					},
+					{
+						"Min": 1.0,
+						"Max": 1.0
+					},
+					{
+						"Min": 1.0,
+						"Max": 1.0
+					}
+				],
+				"InitialScale": {
+					"Min": 1.9,
+					"Max": 1.9
+				},
+				"AttachedPAM": "POPANIM_EFFECTS_FIRE_PEA",
+				"AttachedPAMOffset": {
+					"x": -212,
+					"y": -212
+				},
+				"AttachedPAMAnimationToPlay": "animation",
+				"CollisionRect": {
+					"mX": -20.0,
+					"mY": -20.0,
+					"mWidth": 40.0,
+					"mHeight": 40.0
+				},
+				"ImpactSoundEvent": "Play_Repeater_Cannon_Fire",
+				"ImpactSoundThrottleTimer": 0.075,
+				"ImpactPAM": "POPANIM_EFFECTS_SPLAT_FIRE_PEA",
+				"ImpactPAMAnimationToPlay": "animation",
+				"ImpactOffset": [
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					}
+				]
+			}
+		},
+		{
+			"objclass": "ProjectilePropertySheet",
+			"aliases": [
+				"GiantUltraFirePeaDefault"
+			],
+			"objdata": {
+				"BaseDamage": 1200,
+				"CollisionFlags": [
+					"griditems",
+					"ground_zombies",
+					"off_ground_zombies"
+				],
+				"DamageFlags": [
+					"fire"
+				],
+				"InitialVelocity": [
+					{
+						"Min": 400.0,
+						"Max": 400.0
+					},
+					{
+						"Min": 1.0,
+						"Max": 1.0
+					},
+					{
+						"Min": 1.0,
+						"Max": 1.0
+					}
+				],
+				"InitialScale": {
+					"Min": 1.9,
+					"Max": 1.9
+				},
+				"AttachedPAM": "POPANIM_EFFECTS_FIRE_PEA_BLUE",
+				"AttachedPAMOffset": {
+					"x": -212,
+					"y": -212
+				},
+				"AttachedPAMAnimationToPlay": "animation",
+				"CollisionRect": {
+					"mX": -20.0,
+					"mY": -20.0,
+					"mWidth": 40.0,
+					"mHeight": 40.0
+				},
+				"ImpactSoundEvent": "Play_Repeater_Cannon_Fire",
+				"ImpactSoundThrottleTimer": 0.075,
+				"ImpactPAM": "POPANIM_EFFECTS_SPLAT_FIRE_PEA_BLUE",
+				"ImpactPAMAnimationToPlay": "animation",
+				"ImpactOffset": [
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					}
+				]
+			}
+		},
+		{
+			"objclass": "ProjectilePropertySheet",
+			"aliases": [
+				"PeapodGiantFirePeaDefault"
+			],
+			"objdata": {
+				"BaseDamage": 800,
+				"CollisionFlags": [
+					"griditems",
+					"ground_zombies",
+					"off_ground_zombies"
+				],
+				"DamageFlags": [
+					"fire"
+				],
+				"InitialVelocity": [
+					{
+						"Min": 450.0,
+						"Max": 450.0
+					},
+					{
+						"Min": 1.0,
+						"Max": 1.0
+					},
+					{
+						"Min": 1.0,
+						"Max": 1.0
+					}
+				],
+				"InitialScale": {
+					"Min": 2.9,
+					"Max": 2.9
+				},
+				"AttachedPAM": "POPANIM_EFFECTS_FIRE_PEA",
+				"AttachedPAMOffset": {
+					"x": -330,
+					"y": -330
+				},
+				"AttachedPAMAnimationToPlay": "animation",
+				"CollisionRect": {
+					"mX": -20.0,
+					"mY": -20.0,
+					"mWidth": 40.0,
+					"mHeight": 40.0
+				},
+				"ImpactSoundEvent": "Play_Repeater_Cannon_Fire",
+				"ImpactSoundThrottleTimer": 0.075,
+				"ImpactPAM": "POPANIM_EFFECTS_SPLAT_FIRE_PEA",
+				"ImpactPAMAnimationToPlay": "animation",
+				"ImpactOffset": [
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					}
+				]
+			}
+		},
+		{
+			"objclass": "ProjectilePropertySheet",
+			"aliases": [
+				"PeapodGiantUltraFirePeaDefault"
+			],
+			"objdata": {
+				"BaseDamage": 1200,
+				"CollisionFlags": [
+					"griditems",
+					"ground_zombies",
+					"off_ground_zombies"
+				],
+				"DamageFlags": [
+					"fire"
+				],
+				"InitialVelocity": [
+					{
+						"Min": 450.0,
+						"Max": 450.0
+					},
+					{
+						"Min": 1.0,
+						"Max": 1.0
+					},
+					{
+						"Min": 1.0,
+						"Max": 1.0
+					}
+				],
+				"InitialScale": {
+					"Min": 2.9,
+					"Max": 2.9
+				},
+				"AttachedPAM": "POPANIM_EFFECTS_FIRE_PEA_BLUE",
+				"AttachedPAMOffset": {
+					"x": -330,
+					"y": -330
+				},
+				"AttachedPAMAnimationToPlay": "animation",
+				"CollisionRect": {
+					"mX": -20.0,
+					"mY": -20.0,
+					"mWidth": 40.0,
+					"mHeight": 40.0
+				},
+				"ImpactSoundEvent": "Play_Repeater_Cannon_Fire",
+				"ImpactSoundThrottleTimer": 0.075,
+				"ImpactPAM": "POPANIM_EFFECTS_SPLAT_FIRE_PEA_BLUE",
+				"ImpactPAMAnimationToPlay": "animation",
+				"ImpactOffset": [
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					}
+				]
+			}
+		},
+		{
+			"objclass": "ProjectilePropertySheet",
+			"aliases": [
+				"CannonballDefault"
+			],
+			"objdata": {
+				"BaseDamage": 900,
+				"SplashDamage": 300,
+				"SplashType": "3x3",
+				"ShakeBoardOnSplash": true,
+				"CollisionFlags": [
+					"griditems",
+					"ground_zombies",
+					"off_ground_zombies"
+				],
+				"DamageFlags": [
+					"lobbed"
+				],
+				"InitialVelocity": [
+					{
+						"Min": 900.0,
+						"Max": 1100.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					}
+				],
+				"InitialAcceleration": [
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					}
+				],
+				"InitialScale": {
+					"Min": 1.0,
+					"Max": 1.0
+				},
+				"AttachedPAM": "POPANIM_EFFECTS_COCONUT_PROJECTILE_EXPLOSION",
+				"AttachedPAMAnimRigClass": "EffectAnimRig_CoconutCannonball",
+				"AttachedPAMOffset": {
+					"x": -100,
+					"y": -97
+				},
+				"CollisionRect": {
+					"mX": -15.0,
+					"mY": -15.0,
+					"mWidth": 30.0,
+					"mHeight": 30.0
+				},
+				"ImpactPAM": "POPANIM_EFFECTS_COCONUT_PROJECTILE_EXPLOSION",
+				"ImpactPAMAnimationToPlay": "coconut_explosion",
+				"ImpactOffset": [
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					}
+				],
+				"ImpactSoundEvent": "Play_PVZ_CoconutCannon_PF_Impact"
+			}
+		},
+		{
+			"objclass": "ProjectilePropertySheet",
+			"aliases": [
+				"PlantfoodCannonballDefault"
+			],
+			"objdata": {
+				"ClassName": "CoconutCannonProjectile",
+				"BaseDamage": 1200,
+				"SplashDamage": 1200,
+				"SplashType": "3x3",
+				"ShakeBoardOnSplash": true,
+				"CollisionFlags": [
+					"griditems",
+					"ground_zombies",
+					"off_ground_zombies"
+				],
+				"DiesOnImpact": false,
+				"DamageFlags": [
+					"lobbed"
+				],
+				"InitialVelocity": [
+					{
+						"Min": 200.0,
+						"Max": 200.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					}
+				],
+				"InitialScale": {
+					"Min": 1.0,
+					"Max": 1.0
+				},
+				"AttachedPAM": "POPANIM_EFFECTS_COCONUT_PROJECTILE_EXPLOSION",
+				"AttachedPAMAnimRigClass": "EffectAnimRig_CoconutCannonball",
+				"AttachedPAMOffset": {
+					"x": -100,
+					"y": -97
+				},
+				"CollisionRect": {
+					"mX": -15.0,
+					"mY": -15.0,
+					"mWidth": 30.0,
+					"mHeight": 30.0
+				}
+			}
+		},
+		{
+			"objclass": "ProjectilePropertySheet",
+			"aliases": [
+				"CabbageDefault"
+			],
+			"objdata": {
+				"BaseDamage": 40,
+				"CollisionFlags": [
+					"griditems",
+					"ground_zombies",
+					"off_ground_zombies",
+					"ground"
+				],
+				"DamageFlags": [
+					"lobbed"
+				],
+				"InitialVelocity": [
+					{
+						"Min": 290.0,
+						"Max": 310.0
+					},
+					{
+						"Min": -10.0,
+						"Max": 10.0
+					},
+					{
+						"Min": 500.0,
+						"Max": 700.0
+					}
+				],
+				"InitialAcceleration": [
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": -10.0,
+						"Max": -10.0
+					}
+				],
+				"InitialRotation": {
+					"Min": 0.0,
+					"Max": 6.28318
+				},
+				"InitialAngularVelocity": {
+					"Min": 10.0,
+					"Max": 20.0
+				},
+				"InitialScale": {
+					"Min": 1.0,
+					"Max": 1.0
+				},
+				"RenderImage": "IMAGE_CABBAGEPULT_PROJECTILE",
+				"CollisionRect": {
+					"mX": -15.0,
+					"mY": -15.0,
+					"mWidth": 30.0,
+					"mHeight": 30.0
+				},
+				"ImpactPAM": "POPANIM_EFFECTS_SPLAT_CABBAGEPULT",
+				"ImpactPAMAnimationToPlay": "animation",
+				"ImpactOffset": [
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					}
+				],
+				"ImpactSoundEvent": "Play_CabbagePult_Impact"
+			}
+		},
+		{
+			"objclass": "ProjectilePropertySheet",
+			"aliases": [
+				"MegaCabbageDefault"
+			],
+			"objdata": {
+				"BaseDamage": 200,
+				"CollisionFlags": [
+					"griditems",
+					"ground_zombies",
+					"off_ground_zombies",
+					"ground"
+				],
+				"DamageFlags": [
+					"lobbed"
+				],
+				"InitialVelocity": [
+					{
+						"Min": 290.0,
+						"Max": 310.0
+					},
+					{
+						"Min": -10.0,
+						"Max": 10.0
+					},
+					{
+						"Min": 500.0,
+						"Max": 700.0
+					}
+				],
+				"InitialAcceleration": [
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": -10.0,
+						"Max": -10.0
+					}
+				],
+				"InitialScale": {
+					"Min": 1.0,
+					"Max": 1.0
+				},
+				"AttachedPAM": "POPANIM_EFFECTS_CABBAGEPULT_PLANTFOOD_PROJECTILE",
+				"AttachedPAMOffset": {
+					"x": -100,
+					"y": -100
+				},
+				"AttachedPAMAnimationToPlay": "plantfood_cabbage",
+				"CollisionRect": {
+					"mX": -15.0,
+					"mY": -15.0,
+					"mWidth": 30.0,
+					"mHeight": 30.0
+				},
+				"ImpactPAM": "POPANIM_EFFECTS_CABBAGEPULT_PLANTFOOD_PROJECTILE",
+				"ImpactPAMAnimationToPlay": "plantfood_cabbageExplode",
+				"ImpactSoundEvent": "Play_Plant_CabbagePult_Impact_Nitro",
+				"ImpactSoundThrottleTimer": 0.1
+			}
+		},
+		{
+			"objclass": "ProjectilePropertySheet",
+			"aliases": [
+				"MelonDefault"
+			],
+			"objdata": {
+				"BaseDamage": 80,
+				"SplashDamage": 40,
+				"SplashType": "3x3",
+				"CollisionFlags": [
+					"griditems",
+					"ground_zombies",
+					"off_ground_zombies",
+					"ground"
+				],
+				"DamageFlags": [
+					"lobbed"
+				],
+				"InitialVelocity": [
+					{
+						"Min": 290.0,
+						"Max": 310.0
+					},
+					{
+						"Min": -10.0,
+						"Max": 10.0
+					},
+					{
+						"Min": 500.0,
+						"Max": 700.0
+					}
+				],
+				"InitialAcceleration": [
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": -10.0,
+						"Max": -10.0
+					}
+				],
+				"InitialRotation": {
+					"Min": 0.0,
+					"Max": 6.28318
+				},
+				"InitialAngularVelocity": {
+					"Min": 10.0,
+					"Max": 20.0
+				},
+				"InitialScale": {
+					"Min": 1.0,
+					"Max": 1.0
+				},
+				"RenderImage": "IMAGE_MELONPULT_PROJECTILE",
+				"CollisionRect": {
+					"mX": -15.0,
+					"mY": -15.0,
+					"mWidth": 30.0,
+					"mHeight": 30.0
+				},
+				"ImpactPAM": "POPANIM_EFFECTS_SPLAT_MELONPULT",
+				"ImpactPAMAnimationToPlay": "animation",
+				"ImpactSoundEvent": "Play_Plant_MelonPult_Impact",
+				"ImpactOffset": [
+					{
+						"Min": 25.0,
+						"Max": 25.0
+					},
+					{
+						"Min": 15.0,
+						"Max": 15.0
+					}
+				]
+			}
+		},
+		{
+			"objclass": "ProjectilePropertySheet",
+			"aliases": [
+				"MegaMelonDefault"
+			],
+			"objdata": {
+				"BaseDamage": 200,
+				"SplashDamage": 20,
+				"SplashType": "3x3",
+				"CollisionFlags": [
+					"griditems",
+					"ground_zombies",
+					"off_ground_zombies",
+					"ground"
+				],
+				"DamageFlags": [
+					"lobbed"
+				],
+				"InitialVelocity": [
+					{
+						"Min": 290.0,
+						"Max": 310.0
+					},
+					{
+						"Min": -10.0,
+						"Max": 10.0
+					},
+					{
+						"Min": 500.0,
+						"Max": 700.0
+					}
+				],
+				"InitialAcceleration": [
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": -10.0,
+						"Max": -10.0
+					}
+				],
+				"InitialRotation": {
+					"Min": 0.0,
+					"Max": 6.28318
+				},
+				"InitialAngularVelocity": {
+					"Min": 1.0,
+					"Max": 20.0
+				},
+				"InitialScale": {
+					"Min": 1.0,
+					"Max": 1.2
+				},
+				"RenderImage": "IMAGE_MELONPULT_PROJECTILE",
+				"CollisionRect": {
+					"mX": -15.0,
+					"mY": -15.0,
+					"mWidth": 30.0,
+					"mHeight": 30.0
+				},
+				"ImpactPAM": "POPANIM_EFFECTS_MELON_EXPLODE",
+				"ImpactPAMAnimationToPlay": "plantfood_MelonExplode",
+				"ImpactSoundEvent": "Play_Plant_MelonPult_Impact",
+				"ImpactOffset": [
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": 40.0,
+						"Max": 40.0
+					}
+				]
+			}
+		},
+		{
+			"objclass": "ProjectilePropertySheet",
+			"aliases": [
+				"WinterMelonDefault"
+			],
+			"objdata": {
+				"BaseDamage": 80,
+				"SplashDamage": 40,
+				"SplashType": "3x3",
+				"CollisionFlags": [
+					"griditems",
+					"ground_zombies",
+					"off_ground_zombies",
+					"ground"
+				],
+				"DamageFlags": [
+					"lobbed"
+				],
+				"InitialVelocity": [
+					{
+						"Min": 290.0,
+						"Max": 310.0
+					},
+					{
+						"Min": -10.0,
+						"Max": 10.0
+					},
+					{
+						"Min": 500.0,
+						"Max": 700.0
+					}
+				],
+				"InitialAcceleration": [
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": -10.0,
+						"Max": -10.0
+					}
+				],
+				"InitialRotation": {
+					"Min": 0.0,
+					"Max": 6.28318
+				},
+				"InitialAngularVelocity": {
+					"Min": 10.0,
+					"Max": 20.0
+				},
+				"InitialScale": {
+					"Min": 1.0,
+					"Max": 1.0
+				},
+				"RenderImage": "IMAGE_WINTERMELON_PROJECTILE",
+				"CollisionRect": {
+					"mX": -15.0,
+					"mY": -15.0,
+					"mWidth": 30.0,
+					"mHeight": 30.0
+				},
+				"Conditions": [
+					{
+						"Condition": "chill",
+						"Duration": {
+							"Min": 10.0,
+							"Max": 10.0
+						}
+					}
+				],
+				"ImpactPAM": "POPANIM_EFFECTS_SPLAT_WINTERMELON",
+				"ImpactPAMAnimationToPlay": "animation",
+				"ImpactSoundEvent": "Play_Plant_WinterMelon_Impact",
+				"ImpactOffset": [
+					{
+						"Min": 25.0,
+						"Max": 25.0
+					},
+					{
+						"Min": 15.0,
+						"Max": 15.0
+					}
+				]
+			}
+		},
+		{
+			"objclass": "ProjectilePropertySheet",
+			"aliases": [
+				"WinterMegaMelonDefault"
+			],
+			"objdata": {
+				"BaseDamage": 200,
+				"SplashDamage": 20,
+				"SplashType": "3x3",
+				"CollisionFlags": [
+					"griditems",
+					"ground_zombies",
+					"off_ground_zombies",
+					"ground"
+				],
+				"DamageFlags": [
+					"lobbed"
+				],
+				"InitialVelocity": [
+					{
+						"Min": 290.0,
+						"Max": 310.0
+					},
+					{
+						"Min": -10.0,
+						"Max": 10.0
+					},
+					{
+						"Min": 500.0,
+						"Max": 700.0
+					}
+				],
+				"InitialAcceleration": [
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": -10.0,
+						"Max": -10.0
+					}
+				],
+				"InitialRotation": {
+					"Min": 0.0,
+					"Max": 6.28318
+				},
+				"InitialAngularVelocity": {
+					"Min": 1.0,
+					"Max": 20.0
+				},
+				"InitialScale": {
+					"Min": 1.0,
+					"Max": 1.2
+				},
+				"RenderImage": "IMAGE_WINTERMELON_PROJECTILE",
+				"CollisionRect": {
+					"mX": -15.0,
+					"mY": -15.0,
+					"mWidth": 30.0,
+					"mHeight": 30.0
+				},
+				"Conditions": [
+					{
+						"Condition": "chill",
+						"Duration": {
+							"Min": 10.0,
+							"Max": 10.0
+						}
+					}
+				],
+				"ImpactPAM": "POPANIM_EFFECTS_WINTERMELON_EXPLODE",
+				"ImpactPAMAnimationToPlay": "plantfood_WintermelonExplode",
+				"ImpactSoundEvent": "Play_Plant_WinterMelon_Impact",
+				"ImpactOffset": [
+					{
+						"Min": 10.0,
+						"Max": 10.0
+					},
+					{
+						"Min": -20.0,
+						"Max": -20.0
+					}
+				],
+				"ImpactShowsAtZombieFeet": true
+			}
+		},
+		{
+			"objclass": "ProjectilePropertySheet",
+			"aliases": [
+				"KernelDefault"
+			],
+			"objdata": {
+				"BaseDamage": 20,
+				"CollisionFlags": [
+					"griditems",
+					"ground_zombies",
+					"off_ground_zombies",
+					"ground"
+				],
+				"DamageFlags": [
+					"lobbed"
+				],
+				"InitialVelocity": [
+					{
+						"Min": 290.0,
+						"Max": 310.0
+					},
+					{
+						"Min": -10.0,
+						"Max": 10.0
+					},
+					{
+						"Min": 500.0,
+						"Max": 700.0
+					}
+				],
+				"InitialAcceleration": [
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": -10.0,
+						"Max": -10.0
+					}
+				],
+				"InitialRotation": {
+					"Min": 0.0,
+					"Max": 6.28318
+				},
+				"InitialAngularVelocity": {
+					"Min": 10.0,
+					"Max": 20.0
+				},
+				"InitialScale": {
+					"Min": 1.0,
+					"Max": 1.0
+				},
+				"RenderImage": "IMAGE_KERNELPULT_PROJECTILE",
+				"CollisionRect": {
+					"mX": -15.0,
+					"mY": -15.0,
+					"mWidth": 30.0,
+					"mHeight": 30.0
+				},
+				"ImpactPAM": "POPANIM_EFFECTS_SPLAT_KERNALPULT_KERNAL",
+				"ImpactPAMAnimationToPlay": "animation",
+				"ImpactSoundEvent": "Play_impact_kernelpult"
+			}
+		},
+		{
+			"objclass": "ProjectilePropertySheet",
+			"aliases": [
+				"ButterDefault"
+			],
+			"objdata": {
+				"BaseDamage": 40,
+				"CollisionFlags": [
+					"griditems",
+					"ground_zombies",
+					"off_ground_zombies",
+					"ground"
+				],
+				"DamageFlags": [
+					"lobbed"
+				],
+				"Conditions": [
+					{
+						"Condition": "butter",
+						"Duration": {
+							"Min": 8.0,
+							"Max": 8.0
+						}
+					}
+				],
+				"InitialVelocity": [
+					{
+						"Min": 290.0,
+						"Max": 310.0
+					},
+					{
+						"Min": -10.0,
+						"Max": 10.0
+					},
+					{
+						"Min": 500.0,
+						"Max": 700.0
+					}
+				],
+				"InitialAcceleration": [
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": -10.0,
+						"Max": -10.0
+					}
+				],
+				"InitialRotation": {
+					"Min": 0.0,
+					"Max": 6.28318
+				},
+				"InitialAngularVelocity": {
+					"Min": 10.0,
+					"Max": 20.0
+				},
+				"InitialScale": {
+					"Min": 1.0,
+					"Max": 1.0
+				},
+				"ImpactPAM": "POPANIM_EFFECTS_SPLAT_KERNALPULT_BUTTER",
+				"ImpactPAMAnimationToPlay": "animation",
+				"RenderImage": "IMAGE_KERNELPULT_PROJECTILE_BUTTER",
+				"CollisionRect": {
+					"mX": -15.0,
+					"mY": -15.0,
+					"mWidth": 30.0,
+					"mHeight": 30.0
+				},
+				"ImpactSoundEvent": "Play_Splat"
+			}
+		},
+		{
+			"objclass": "ProjectilePropertySheet",
+			"aliases": [
+				"MagnifyingGrassNormalShot"
+			],
+			"objdata": {
+				"BaseDamage": 10,
+				"CollisionFlags": [
+					"griditems",
+					"ground_zombies",
+					"off_ground_zombies"
+				],
+				"InitialVelocity": [
+					{
+						"Min": 650.0,
+						"Max": 650.0
+					},
+					{
+						"Min": 1.0,
+						"Max": 1.0
+					},
+					{
+						"Min": 1.0,
+						"Max": 1.0
+					}
+				],
+				"InitialScale": {
+					"Min": 1.0,
+					"Max": 1.0
+				},
+				"HasShadow": false,
+				"CollisionRect": {
+					"mX": -15.0,
+					"mY": -15.0,
+					"mWidth": 30.0,
+					"mHeight": 30.0
+				},
+				"AttachedPAM": "POPANIM_EFFECTS_MAGNIFYING_GRASS_BLAST",
+				"AttachedPAMOffset": {
+					"x": -100,
+					"y": -100
+				},
+				"AttachedPAMAnimationToPlay": "animation",
+				"ImpactSoundEvent": "Play_Splat",
+				"ImpactPAM": "POPANIM_EFFECTS_MAGNIFYING_GRASS_HIT",
+				"ImpactPAMAnimationToPlay": "animation",
+				"ImpactOffset": [
+					{
+						"Min": 34.0,
+						"Max": 40.0
+					},
+					{
+						"Min": -9.0,
+						"Max": -15.0
+					}
+				]
+			}
+		},
+		{
+			"objclass": "ProjectilePropertySheet",
+			"aliases": [
+				"MagnifyingGrassPoweredShot"
+			],
+			"objdata": {
+				"BaseDamage": 100,
+				"CollisionFlags": [
+					"griditems",
+					"ground_zombies",
+					"off_ground_zombies"
+				],
+				"InitialVelocity": [
+					{
+						"Min": 300.0,
+						"Max": 300.0
+					},
+					{
+						"Min": 1.0,
+						"Max": 1.0
+					},
+					{
+						"Min": 1.0,
+						"Max": 1.0
+					}
+				],
+				"InitialScale": {
+					"Min": 1.0,
+					"Max": 1.0
+				},
+				"HasShadow": false,
+				"CollisionRect": {
+					"mX": -30.0,
+					"mY": -30.0,
+					"mWidth": 60.0,
+					"mHeight": 60.0
+				},
+				"AttachedPAM": "POPANIM_EFFECTS_MAGNIFYING_GRASS_BLAST",
+				"AttachedPAMOffset": {
+					"x": -100,
+					"y": -100
+				},
+				"AttachedPAMAnimationToPlay": "animation2",
+				"ImpactSoundEvent": "Play_Splat",
+				"ImpactPAM": "POPANIM_EFFECTS_MAGNIFYING_GRASS_HIT",
+				"ImpactPAMAnimationToPlay": "animation",
+				"ImpactOffset": [
+					{
+						"Min": 34.0,
+						"Max": 40.0
+					},
+					{
+						"Min": -9.0,
+						"Max": -15.0
+					}
+				]
+			}
+		},
+		{
+			"objclass": "ProjectilePropertySheet",
+			"aliases": [
+				"StarFruitShot"
+			],
+			"objdata": {
+				"BaseDamage": 20,
+				"CollisionFlags": [
+					"griditems",
+					"ground_zombies",
+					"off_ground_zombies"
+				],
+				"InitialVelocity": [
+					{
+						"Min": 650.0,
+						"Max": 650.0
+					},
+					{
+						"Min": 1.0,
+						"Max": 1.0
+					},
+					{
+						"Min": 1.0,
+						"Max": 1.0
+					}
+				],
+				"CollisionRect": {
+					"mX": -15.0,
+					"mY": -15.0,
+					"mWidth": 30.0,
+					"mHeight": 30.0
+				},
+				"AttachedPAM": "POPANIM_ANIMATIONS_STARFRUIT_PROJECTILE",
+				"AttachedPAMOffset": {
+					"x": -100,
+					"y": -110
+				},
+				"AttachedPAMAnimationToPlay": "animation",
+				"ImpactSoundEvent": "Play_Splat",
+				"ImpactPAM": "POPANIM_EFFECTS_STARFRUIT_PROTO_HIT",
+				"ImpactPAMAnimationToPlay": "idle",
+				"ImpactOffset": [
+					{
+						"Min": 34.0,
+						"Max": 40.0
+					},
+					{
+						"Min": -9.0,
+						"Max": -15.0
+					}
+				]
+			}
+		},
+		{
+			"objclass": "ProjectilePropertySheet",
+			"aliases": [
+				"StarFruitGiantShot"
+			],
+			"objdata": {
+				"BaseDamage": 80,
+				"CollisionFlags": [
+					"griditems",
+					"ground_zombies",
+					"off_ground_zombies"
+				],
+				"InitialVelocity": [
+					{
+						"Min": 650.0,
+						"Max": 650.0
+					},
+					{
+						"Min": 1.0,
+						"Max": 1.0
+					},
+					{
+						"Min": 1.0,
+						"Max": 1.0
+					}
+				],
+				"InitialScale": {
+					"Min": 2.0,
+					"Max": 2.0
+				},
+				"RenderColor": {
+					"mRed": 255,
+					"mGreen": 220,
+					"mBlue": 150,
+					"mAlpha": 255
+				},
+				"CollisionRect": {
+					"mX": -15.0,
+					"mY": -15.0,
+					"mWidth": 30.0,
+					"mHeight": 30.0
+				},
+				"AttachedPAM": "POPANIM_EFFECTS_STARFRUIT_PROJECTILE_PLANTFOOD",
+				"AttachedPAMOffset": {
+					"x": -190,
+					"y": -210
+				},
+				"AttachedPAMAnimationToPlay": "animation",
+				"ImpactSoundEvent": "Play_Splat",
+				"ImpactPAM": "POPANIM_EFFECTS_STARFRUIT_PROTO_HIT",
+				"ImpactPAMAnimationToPlay": "idle",
+				"ImpactOffset": [
+					{
+						"Min": 34.0,
+						"Max": 40.0
+					},
+					{
+						"Min": -9.0,
+						"Max": -15.0
+					}
+				]
+			}
+		},
+		{
+			"objclass": "ProjectilePropertySheet",
+			"aliases": [
+				"ZombieBoneDefault"
+			],
+			"objdata": {
+				"ClassName": "TombraiserProjectile",
+				"CollisionFlags": [
+					"ground"
+				],
+				"DamageFlags": [
+					"lobbed"
+				],
+				"InitialAngularVelocity": {
+					"Min": -5.0,
+					"Max": -2.0
+				},
+				"InitialScale": {
+					"Min": 1.0,
+					"Max": 1.0
+				},
+				"RenderImage": "IMAGE_ZOMBIE_BONE_PROJECTILE",
+				"CollisionRect": {
+					"mX": -10.0,
+					"mY": -10.0,
+					"mWidth": 20.0,
+					"mHeight": 20.0
+				},
+				"ImpactSoundEvent": "Play_Splat"
+			}
+		},
+		{
+			"objclass": "ProjectilePropertySheet",
+			"aliases": [
+				"BloomerangDefault"
+			],
+			"objdata": {
+				"ClassName": "BloomerangProjectile",
+				"BaseDamage": 20,
+				"CollisionFlags": [
+					"griditems",
+					"all_zombies",
+					"plants"
+				],
+				"DamageFlags": [
+					"lobbed"
+				],
+				"DiesOnImpact": false,
+				"InitialVelocity": [
+					{
+						"Min": 400.0,
+						"Max": 450.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					}
+				],
+				"InitialAcceleration": [
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					}
+				],
+				"InitialScale": {
+					"Min": 1.0,
+					"Max": 1.0
+				},
+				"AttachedPAM": "POPANIM_EFFECTS_BLOOMERANG_PROJECTILE",
+				"AttachedPAMOffset": {
+					"x": -115,
+					"y": -115
+				},
+				"AttachedPAMAnimationToPlay": "animation",
+				"CollisionRect": {
+					"mX": -5.0,
+					"mY": -5.0,
+					"mWidth": 10.0,
+					"mHeight": 10.0
+				}
+			}
+		},
+		{
+			"objclass": "ProjectilePropertySheet",
+			"aliases": [
+				"SporeDefault"
+			],
+			"objdata": {
+				"ClassName": "RangedPlantProjectile",
+				"BaseDamage": 20,
+				"CollisionFlags": [
+					"griditems",
+					"ground_zombies"
+				],
+				"InitialVelocity": [
+					{
+						"Min": 333.0,
+						"Max": 333.0
+					},
+					{
+						"Min": 1.0,
+						"Max": 1.0
+					},
+					{
+						"Min": 1.0,
+						"Max": 1.0
+					}
+				],
+				"InitialScale": {
+					"Min": 0.95,
+					"Max": 1.05
+				},
+				"RenderImage": "IMAGE_SPORE_PROJECTILE",
+				"CollisionRect": {
+					"mX": -15.0,
+					"mY": -15.0,
+					"mWidth": 30.0,
+					"mHeight": 30.0
+				},
+				"ImpactSoundEvent": "Play_Splat",
+				"ImpactSoundThrottleTimer": 0.075,
+				"ImpactPAM": "POPANIM_EFFECTS_SPLAT_SPORE",
+				"ImpactPAMAnimationToPlay": "animation",
+				"ImpactOffset": [
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					}
+				]
+			}
+		},
+		{
+			"objclass": "ProjectilePropertySheet",
+			"aliases": [
+				"ScaredySpore"
+			],
+			"objdata": {
+				"BaseDamage": 20,
+				"CollisionFlags": [
+					"griditems",
+					"ground_zombies",
+					"off_ground_zombies"
+				],
+				"InitialVelocity": [
+					{
+						"Min": 333.0,
+						"Max": 333.0
+					},
+					{
+						"Min": 1.0,
+						"Max": 1.0
+					},
+					{
+						"Min": 1.0,
+						"Max": 1.0
+					}
+				],
+				"InitialScale": {
+					"Min": 0.95,
+					"Max": 1.05
+				},
+				"RenderImage": "IMAGE_SPORE_PROJECTILE",
+				"CollisionRect": {
+					"mX": -15.0,
+					"mY": -15.0,
+					"mWidth": 30.0,
+					"mHeight": 30.0
+				},
+				"ImpactSoundEvent": "Play_Splat",
+				"ImpactSoundThrottleTimer": 0.075,
+				"ImpactPAM": "POPANIM_EFFECTS_SPLAT_PEA",
+				"ImpactPAMAnimationToPlay": "animation",
+				"ImpactOffset": [
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					},
+					{
+						"Min": 0.0,
+						"Max": 0.0
+					}
+				]
+			}
+		}
+	]
+}

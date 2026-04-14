@@ -1,0 +1,242 @@
+{
+	"#comment": "Egypt 1 with some challenge thrown in!",
+	"objects": [
+		{
+			"objclass": "LevelDefinition",
+			"objdata": {
+				"Description": "Protect all the plants!",
+				"FirstIntroNarrative": 4000,
+				"Loot": "RTID(DefaultLoot@LevelModules)",
+				"GameOverDialogShowBrain": false,
+				"Modules": [
+					"RTID(StandardIntro@LevelModules)",
+					"RTID(DefaultSunDropper@LevelModules)",
+					"RTID(Egypt1Waves@CurrentLevel)",
+					"RTID(Egypt1SeedBank@CurrentLevel)",
+					"RTID(ProtectThePlant@CurrentLevel)",
+					"RTID(SpeedyZombies@LevelModules)",
+					"RTID(DefaultZombieWinCondition@LevelModules)"
+				],
+				"Name": "Challenge Test!",
+				"ReplayIntroNarrative": 4000,
+				"StageModule": "RTID(EgyptStage@LevelModules)"
+			}
+		},
+		{
+			"aliases": [
+				"Egypt1Waves"
+			],
+			"objclass": "WaveGeneratorProperties",
+			"objdata": {
+				"AddToZombiePool": [
+					{
+						"Type": "RTID(mummy@ZombieTypes)"
+					}
+				],
+				"FlagWaveInterval": 10,
+				"LevelXMLFilename": "egypt1.xml",
+				"WaveCount": 10,
+				"WaveSpendingPointIncrement": 30,
+				"WaveSpendingPoints": 100,
+				"Waves": [
+					{
+						"DisableRandomSpawns": true,
+						"Zombies": [
+							{
+								"Row": "?",
+								"Type": "RTID(mummy@ZombieTypes)"
+							}
+						]
+					},
+					{
+						"AddToZombiePool": [
+							{
+								"Type": "RTID(ra@ZombieTypes)"
+							}
+						],
+						"DisableRandomSpawns": true,
+						"Zombies": [
+							{
+								"Row": "?",
+								"Type": "RTID(ra@ZombieTypes)"
+							}
+						]
+					},
+					{
+						"DisableRandomSpawns": true,
+						"Zombies": [
+							{
+								"Row": "?",
+								"Type": "RTID(mummy@ZombieTypes)"
+							}
+						]
+					},
+					{
+						"DisableRandomSpawns": true,
+						"Zombies": [
+							{
+								"Row": "?",
+								"Type": "RTID(mummy@ZombieTypes)"
+							},
+							{
+								"Row": "?",
+								"Type": "RTID(mummy@ZombieTypes)"
+							}
+						]
+					},
+					{
+						"AddToZombiePool": [
+							{
+								"Type": "RTID(mummy_armor1@ZombieTypes)"
+							}
+						],
+						"DisableRandomSpawns": true,
+						"Zombies": [
+							{
+								"Row": "?",
+								"Type": "RTID(mummy_armor1@ZombieTypes)"
+							}
+						]
+					},
+					{
+						"DisableRandomSpawns": true,
+						"Zombies": [
+							{
+								"Row": "?",
+								"Type": "RTID(mummy@ZombieTypes)"
+							},
+							{
+								"Row": "?",
+								"Type": "RTID(mummy@ZombieTypes)"
+							}
+						]
+					},
+					{
+						"DisableRandomSpawns": true,
+						"Zombies": [
+							{
+								"Row": "?",
+								"Type": "RTID(mummy@ZombieTypes)"
+							},
+							{
+								"Row": "?",
+								"Type": "RTID(ra@ZombieTypes)"
+							}
+						]
+					},
+					{
+						"DisableRandomSpawns": true,
+						"Zombies": [
+							{
+								"Row": "?",
+								"Type": "RTID(mummy@ZombieTypes)"
+							},
+							{
+								"Row": "?",
+								"Type": "RTID(mummy_armor1@ZombieTypes)"
+							}
+						]
+					},
+					{
+						"DisableRandomSpawns": true,
+						"Zombies": [
+							{
+								"Row": "?",
+								"Type": "RTID(mummy@ZombieTypes)"
+							},
+							{
+								"Row": "?",
+								"Type": "RTID(ra@ZombieTypes)"
+							},
+							{
+								"Row": "?",
+								"Type": "RTID(mummy@ZombieTypes)"
+							}
+						]
+					},
+					{
+						"DisableRandomSpawns": true,
+						"Zombies": [
+							{
+								"Row": "?",
+								"Type": "RTID(mummy_armor1@ZombieTypes)"
+							},
+							{
+								"Row": "?",
+								"Type": "RTID(mummy_armor1@ZombieTypes)"
+							},
+							{
+								"Row": "?",
+								"Type": "RTID(ra@ZombieTypes)"
+							},
+							{
+								"Row": "?",
+								"Type": "RTID(mummy@ZombieTypes)"
+							},
+							{
+								"Row": "?",
+								"Type": "RTID(mummy@ZombieTypes)"
+							},
+							{
+								"Row": "?",
+								"Type": "RTID(mummy@ZombieTypes)"
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"aliases": [
+				"Egypt1SeedBank"
+			],
+			"objclass": "SeedBankProperties",
+			"objdata": {
+				"PresetPlantList": [
+					"sunflower",
+					"peashooter",
+					"wallnut",
+					"potatomine"
+				],
+				"SelectionMethod": "preset"
+			}
+		},
+		{
+			"aliases": [
+				"ProtectThePlant"
+			],
+			"objclass": "ProtectThePlantChallengeProperties",
+			"objdata": {
+				"MustProtectCount": 5,
+				"Plants": [
+					{
+						"GridX": 5,
+						"GridY": 0,
+						"PlantType": "potatomine"
+					},
+					{
+						"GridX": 5,
+						"GridY": 1,
+						"PlantType": "potatomine"
+					},
+					{
+						"GridX": 5,
+						"GridY": 2,
+						"PlantType": "potatomine"
+					},
+					{
+						"GridX": 5,
+						"GridY": 3,
+						"PlantType": "potatomine"
+					},
+					{
+						"GridX": 5,
+						"GridY": 4,
+						"PlantType": "potatomine"
+					}
+				]
+			}
+		}
+	],
+	"version": 1
+}

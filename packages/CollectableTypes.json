@@ -1,0 +1,609 @@
+{
+	"#comment": "Make new coin/sun types here!",
+	"version": 1,
+	"objects": [
+		{
+			"objclass": "CollectableCoinType",
+			"objdata": {
+				"TypeName": "coin_silver",
+				"CollectableClass": "CollectableCoin",
+				"PopAnim": "POPANIM_EFFECTS_COIN_SILVER",
+				"Scale": 0.78,
+				"Dimensions": {
+					"x": 60,
+					"y": 60
+				},
+				"GroundSound": "Play_MoneyFalls",
+				"CollectSound": "Play_UI_Game_Reward_Coin",
+				"ExpireDuration": 7.5,
+				"FadeOutDuration": 0.3,
+				"CoinValue": 10
+			}
+		},
+		{
+			"objclass": "CollectableCoinType",
+			"objdata": {
+				"TypeName": "coin_gold",
+				"CollectableClass": "CollectableCoin",
+				"PopAnim": "POPANIM_EFFECTS_COIN_GOLD",
+				"Scale": 0.78,
+				"Dimensions": {
+					"x": 60,
+					"y": 60
+				},
+				"GroundSound": "Play_MoneyFalls",
+				"CollectSound": "Play_UI_Game_Reward_Coin",
+				"ExpireDuration": 7.5,
+				"FadeOutDuration": 0.3,
+				"CoinValue": 100
+			}
+		},
+		{
+			"objclass": "CollectableCoinType",
+			"objdata": {
+				"TypeName": "coin_diamond",
+				"CollectableClass": "CollectableCoin",
+				"PopAnim": "POPANIM_EFFECTS_COIN_DIAMOND",
+				"Animation": "IDLE",
+				"Scale": 0.5,
+				"Dimensions": {
+					"x": 70,
+					"y": 70
+				},
+				"SpawnSound": "Play_Chime",
+				"GroundSound": "Play_GrassStep",
+				"CollectSound": "Play_UI_Game_Reward_Jewel",
+				"ExpireDuration": 7.5,
+				"FadeOutDuration": 0.3,
+				"CoinValue": 1000
+			}
+		},
+		{
+			"objclass": "CollectableCoinType",
+			"objdata": {
+				"TypeName": "coin_gold_fake",
+				"CollectableClass": "CollectableCoinFake",
+				"PopAnim": "POPANIM_EFFECTS_COIN_GOLD",
+				"Scale": 0.78,
+				"Dimensions": {
+					"x": 60,
+					"y": 60
+				},
+				"GroundSound": "Play_MoneyFalls",
+				"CollectSound": "Play_UI_Game_Reward_Coin",
+				"ExpireDuration": 7.5,
+				"FadeOutDuration": 0.3,
+				"CoinValue": 100
+			}
+		},
+		{
+			"objclass": "CollectableMoneyBagType",
+			"objdata": {
+				"TypeName": "moneybag",
+				"CollectableClass": "Collectable",
+				"StandaloneImage": "IMAGE_ENDLEVEL_MONEYBAG",
+				"Scale": 1.0,
+				"Dimensions": {
+					"x": 100,
+					"y": 100
+				},
+				"SpawnSound": "Play_Coin",
+				"GroundSound": "Play_UI_Game_Prize_MoneyBag_Drop",
+				"CollectSound": "Play_UI_Game_Reward_CoinBag",
+				"ContentsType": "coin_silver",
+				"ContentsCount": 5
+			}
+		},
+		{
+			"objclass": "CollectableSunType",
+			"objdata": {
+				"TypeName": "sun",
+				"CollectableClass": "CollectableSun",
+				"PopAnim": "POPANIM_EFFECTS_SUN",
+				"Animation": "animation",
+				"CollectSound": "Play_Spawn_Sun",
+				"ExpireDuration": 7.5,
+				"FadeOutDuration": 0.3,
+				"Dimensions": {
+					"x": 75,
+					"y": 75
+				},
+				"SunValue": 25
+			}
+		},
+		{
+			"objclass": "CollectableSunType",
+			"objdata": {
+				"TypeName": "sun_small",
+				"CollectableClass": "CollectableSun",
+				"PopAnim": "POPANIM_EFFECTS_SUN",
+				"Scale": 0.4,
+				"CollectSound": "Play_Spawn_Sun",
+				"ExpireDuration": 7.5,
+				"FadeOutDuration": 0.3,
+				"Dimensions": {
+					"x": 50,
+					"y": 50
+				},
+				"SunValue": 5
+			}
+		},
+		{
+			"objclass": "CollectableSunType",
+			"objdata": {
+				"TypeName": "sun_medium",
+				"CollectableClass": "CollectableSun",
+				"PopAnim": "POPANIM_EFFECTS_SUN",
+				"Scale": 0.7,
+				"CollectSound": "Play_Spawn_Sun",
+				"ExpireDuration": 7.5,
+				"FadeOutDuration": 0.3,
+				"Dimensions": {
+					"x": 60,
+					"y": 60
+				},
+				"SunValue": 15
+			}
+		},
+		{
+			"objclass": "CollectableSunType",
+			"objdata": {
+				"TypeName": "sun_large",
+				"CollectableClass": "CollectableSun",
+				"PopAnim": "POPANIM_EFFECTS_SUN",
+				"Scale": 1.3,
+				"CollectSound": "Play_Spawn_Sun",
+				"ExpireDuration": 7.5,
+				"FadeOutDuration": 0.3,
+				"Dimensions": {
+					"x": 75,
+					"y": 75
+				},
+				"SunValue": 35
+			}
+		},
+		{
+			"objclass": "CollectableNoteType",
+			"objdata": {
+				"TypeName": "note_tutorial",
+				"CollectableClass": "Collectable",
+				"StandaloneImage": "IMAGE_NOTES_ZOMBIENOTE_TUTORIAL",
+				"Scale": 1.0,
+				"GroundSound": "Play_UI_Prize_Drop_General",
+				"CollectSound": "Play_UI_Game_Reward_Map",
+				"Dimensions": {
+					"x": 75,
+					"y": 75
+				},
+				"LoadGroup": "TutorialNoteGroup",
+				"BackgroundImage": "IMAGE_NOTES_ZNOTE_LAWNBG",
+				"NoteNarrative": 1000450,
+				"RewardDoFancyCollect": true
+			}
+		},
+		{
+			"objclass": "CollectableNoteType",
+			"objdata": {
+				"TypeName": "note_egypt",
+				"CollectableClass": "Collectable",
+				"StandaloneImage": "IMAGE_NOTES_ZOMBIENOTE_EGYPT",
+				"Scale": 1.0,
+				"GroundSound": "Play_UI_Prize_Drop_General",
+				"CollectSound": "Play_UI_Game_Reward_Map",
+				"Dimensions": {
+					"x": 75,
+					"y": 75
+				},
+				"LoadGroup": "EgyptNoteGroup",
+				"BackgroundImage": "IMAGE_NOTES_ZNOTE_EGYPTBG",
+				"NoteNarrative": "EGYPT_ZOMBIENOTE",
+				"RewardDoFancyCollect": true
+			}
+		},
+		{
+			"objclass": "CollectableNoteType",
+			"objdata": {
+				"TypeName": "note_pirate",
+				"CollectableClass": "Collectable",
+				"StandaloneImage": "IMAGE_NOTES_ZOMBIENOTE_PIRATE",
+				"Scale": 1.0,
+				"GroundSound": "Play_UI_Prize_Drop_General",
+				"CollectSound": "Play_UI_Game_Reward_Map",
+				"Dimensions": {
+					"x": 75,
+					"y": 75
+				},
+				"LoadGroup": "PirateNoteGroup",
+				"BackgroundImage": "IMAGE_NOTES_ZNOTE_PIRATEBG",
+				"NoteNarrative": "PIRATE_ZOMBIENOTE",
+				"RewardDoFancyCollect": true
+			}
+		},
+		{
+			"objclass": "CollectableNoteType",
+			"objdata": {
+				"TypeName": "note_cowboy",
+				"CollectableClass": "Collectable",
+				"StandaloneImage": "IMAGE_NOTES_ZOMBIENOTE_COWBOY",
+				"Scale": 1.0,
+				"GroundSound": "Play_UI_Prize_Drop_General",
+				"CollectSound": "Play_UI_Game_Reward_Map",
+				"Dimensions": {
+					"x": 75,
+					"y": 75
+				},
+				"LoadGroup": "CowboyNoteGroup",
+				"BackgroundImage": "IMAGE_NOTES_ZNOTE_WESTBG",
+				"NoteNarrative": "COWBOY_ZOMBIENOTE",
+				"RewardDoFancyCollect": true
+			}
+		},
+		{
+			"objclass": "CollectableNoteType",
+			"objdata": {
+				"TypeName": "note_future",
+				"CollectableClass": "Collectable",
+				"StandaloneImage": "IMAGE_NOTES_ZOMBIENOTE_FUTURE",
+				"Scale": 1.0,
+				"GroundSound": "Play_UI_Prize_Drop_General",
+				"CollectSound": "Play_UI_Game_Reward_Map",
+				"Dimensions": {
+					"x": 75,
+					"y": 75
+				},
+				"LoadGroup": "FutureNoteGroup",
+				"BackgroundImage": "IMAGE_NOTES_ZNOTE_FUTUREBG",
+				"NoteNarrative": "FUTURE_ZOMBIENOTE",
+				"RewardDoFancyCollect": true
+			}
+		},
+		{
+			"objclass": "CollectablePlantfoodType",
+			"objdata": {
+				"TypeName": "plantfood",
+				"CollectableClass": "CollectablePlantfood",
+				"PopAnim": "POPANIM_EFFECTS_PLANTFOOD_PICKUP",
+				"Animation": "idle",
+				"SpawnSound": "Play_FoodDrop",
+				"CollectSound": "Play_FoodPickup",
+				"Dimensions": {
+					"x": 60,
+					"y": 60
+				},
+				"ExpireDuration": 11.5,
+				"FadeOutDuration": 1.0,
+				"BlinkOutDuration": 4.0
+			}
+		},
+		{
+			"objclass": "CollectableKeyType",
+			"objdata": {
+				"TypeName": "key_egypt",
+				"CollectableClass": "Collectable",
+				"StandaloneImage": "IMAGE_ENDLEVEL_KEY_EGYPT",
+				"Scale": 1.0,
+				"SpawnSound": "Play_Coin",
+				"GroundSound": "Play_UI_Game_Reward_KeyDrop",
+				"CollectSound": "Play_UI_Game_Reward_Key",
+				"Dimensions": {
+					"x": 50,
+					"y": 80
+				},
+				"RewardDialogTitle": "[AWARD_SCREEN_FIRSTKEY_TITLE]",
+				"RewardDialogDescription": "[AWARD_SCREEN_FIRSTKEY_DESCRIPTION]",
+				"RewardDialogImage": "IMAGE_ENDLEVEL_KEY_EGYPT",
+				"RewardDoFancyCollect": true
+			}
+		},
+		{
+			"objclass": "CollectableKeyType",
+			"objdata": {
+				"TypeName": "key_pirate",
+				"CollectableClass": "Collectable",
+				"StandaloneImage": "IMAGE_ENDLEVEL_KEY_PIRATE",
+				"Scale": 1.0,
+				"SpawnSound": "Play_Coin",
+				"GroundSound": "Play_UI_Game_Reward_KeyDrop",
+				"CollectSound": "Play_UI_Game_Reward_Key",
+				"Dimensions": {
+					"x": 50,
+					"y": 80
+				},
+				"RewardDoFancyCollect": true
+			}
+		},
+		{
+			"objclass": "CollectableKeyType",
+			"objdata": {
+				"TypeName": "key_cowboy",
+				"CollectableClass": "Collectable",
+				"StandaloneImage": "IMAGE_ENDLEVEL_KEY_COWBOY",
+				"Scale": 1.0,
+				"SpawnSound": "Play_Coin",
+				"GroundSound": "Play_UI_Game_Reward_KeyDrop",
+				"CollectSound": "Play_UI_Game_Reward_Key",
+				"Dimensions": {
+					"x": 50,
+					"y": 80
+				},
+				"RewardDoFancyCollect": true
+			}
+		},
+		{
+			"objclass": "CollectableKeyType",
+			"objdata": {
+				"TypeName": "key_future",
+				"CollectableClass": "Collectable",
+				"StandaloneImage": "IMAGE_ENDLEVEL_KEY_FUTURE",
+				"Scale": 1.0,
+				"SpawnSound": "Play_Coin",
+				"GroundSound": "Play_UI_Game_Reward_KeyDrop",
+				"CollectSound": "Play_UI_Game_Reward_Key",
+				"Dimensions": {
+					"x": 50,
+					"y": 80
+				},
+				"RewardDoFancyCollect": true
+			}
+		},
+		{
+			"objclass": "CollectableType",
+			"objdata": {
+				"TypeName": "endlevelreward",
+				"CollectableClass": "Collectable",
+				"GroundSound": "Play_GrassStep",
+				"StandaloneImage": "IMAGE_ENDLEVEL_TACO",
+				"Dimensions": {
+					"x": 50,
+					"y": 100
+				},
+				"RewardDoFancyCollect": true
+			}
+		},
+		{
+			"objclass": "CollectableType",
+			"objdata": {
+				"TypeName": "taco",
+				"CollectableClass": "Collectable",
+				"GroundSound": "Play_UI_Prize_Drop_General",
+				"CollectSound": "Play_UI_Game_Reward_Taco",
+				"StandaloneImage": "IMAGE_ENDLEVEL_TACO",
+				"Dimensions": {
+					"x": 50,
+					"y": 100
+				},
+				"RewardDoFancyCollect": true
+			}
+		},
+		{
+			"objclass": "CollectableType",
+			"objdata": {
+				"TypeName": "mapgadget",
+				"CollectableClass": "Collectable",
+				"GroundSound": "Play_UI_Prize_Drop_General",
+				"CollectSound": "Play_UI_Game_Reward_Map",
+				"StandaloneImage": "IMAGE_ENDLEVEL_MAPGADGET",
+				"Dimensions": {
+					"x": 100,
+					"y": 100
+				},
+				"RewardDialogTitle": "[AWARD_SCREEN_MAPGADGET_TITLE]",
+				"RewardDialogDescription": "[AWARD_SCREEN_MAPGADGET_DESCRIPTION]",
+				"RewardDialogImage": "IMAGE_ENDLEVEL_MAPGADGET",
+				"RewardDoFancyCollect": true
+			}
+		},
+		{
+			"objclass": "CollectableType",
+			"objdata": {
+				"TypeName": "powerupgadget",
+				"CollectableClass": "Collectable",
+				"GroundSound": "Play_UI_Game_Reward_PowerUp_Drop",
+				"CollectSound": "Play_UI_Game_Reward_PowerUp",
+				"StandaloneImage": "IMAGE_ENDLEVEL_POWERUPGADGET",
+				"Dimensions": {
+					"x": 100,
+					"y": 100
+				},
+				"RewardDialogTitle": "[AWARD_SCREEN_POWERUP_TITLE]",
+				"RewardDialogDescription": "[AWARD_SCREEN_POWERUPGADGET_DESCRIPTION]",
+				"RewardDialogImage": "IMAGE_ENDLEVEL_POWERUPGADGET",
+				"RewardDoFancyCollect": true
+			}
+		},
+		{
+			"objclass": "CollectableSeedPacketType",
+			"objdata": {
+				"TypeName": "seed_packet",
+				"CollectableClass": "CollectableSeedPacket",
+				"GroundSound": "Play_UI_Game_Reward_SeedPacket_Drop",
+				"CollectSound": "Play_UI_Game_Reward_SeedPacket",
+				"Dimensions": {
+					"x": 100,
+					"y": 80
+				},
+				"RewardDoFancyCollect": true
+			}
+		},
+		{
+			"objclass": "CollectablePresentType",
+			"objdata": {
+				"TypeName": "present",
+				"CollectableClass": "CollectablePresent",
+				"GroundSound": "Play_GrassStep",
+				"CollectSound": "Play_UI_Game_Reward_Lunchbox",
+				"PopAnim": "POPANIM_EFFECTS_LUNCHBOX",
+				"Scale": 1.25,
+				"Animation": "idle",
+				"SpawnSound": "Play_Chime",
+				"Dimensions": {
+					"x": 75,
+					"y": 75
+				},
+				"IsShiny": false,
+				"RewardDoFancyCollect": true
+			}
+		},
+		{
+			"objclass": "CollectablePresentType",
+			"objdata": {
+				"TypeName": "present_shiny",
+				"CollectableClass": "CollectablePresent",
+				"GroundSound": "Play_GrassStep",
+				"CollectSound": "Play_UI_Game_Reward_Lunchbox",
+				"PopAnim": "POPANIM_EFFECTS_LUNCHBOX_SPECIAL",
+				"Scale": 1.25,
+				"Animation": "idle",
+				"SpawnSound": "Play_Chime",
+				"Dimensions": {
+					"x": 75,
+					"y": 75
+				},
+				"IsShiny": true,
+				"RewardDoFancyCollect": true
+			}
+		},
+		{
+			"objclass": "CollectableType",
+			"objdata": {
+				"TypeName": "powerupwizardfinger",
+				"CollectableClass": "CollectablePowerup",
+				"GroundSound": "Play_GrassStep",
+				"StandaloneImage": "IMAGE_UI_POWERUPS_POWER_SHOCK",
+				"Dimensions": {
+					"x": 75,
+					"y": 75
+				},
+				"RewardDialogTitle": "[AWARD_SCREEN_POWERUP_TITLE]",
+				"RewardDialogDescription": "[AWARD_SCREEN_POWERUP_WIZARDFINGER_DESCRIPTION]"
+			}
+		},
+		{
+			"objclass": "CollectableType",
+			"objdata": {
+				"TypeName": "powerupflickzombie",
+				"CollectableClass": "CollectablePowerup",
+				"GroundSound": "Play_GrassStep",
+				"StandaloneImage": "IMAGE_UI_POWERUPS_POWER_SWEEP",
+				"Dimensions": {
+					"x": 75,
+					"y": 75
+				}
+			}
+		},
+		{
+			"objclass": "CollectableType",
+			"objdata": {
+				"TypeName": "poweruppinchzombie",
+				"CollectableClass": "CollectablePowerup",
+				"GroundSound": "Play_GrassStep",
+				"StandaloneImage": "IMAGE_UI_POWERUPS_POWER_PINCH",
+				"Dimensions": {
+					"x": 75,
+					"y": 75
+				}
+			}
+		},
+		{
+			"objclass": "CollectableUpgradeType",
+			"objdata": {
+				"TypeName": "upgrade_wallnut_firstaid",
+				"CollectableClass": "CollectableUpgrade",
+				"GroundSound": "Play_GrassStep",
+				"StandaloneImage": "IMAGE_ENDLEVEL_UPGRADE_WALLNUT_FIRSTAID",
+				"Dimensions": {
+					"x": 75,
+					"y": 75
+				},
+				"Upgrade": "wallnut_firstaid"
+			}
+		},
+		{
+			"objclass": "CollectableStarType",
+			"objdata": {
+				"TypeName": "star",
+				"CollectableClass": "CollectableStar",
+				"GroundSound": "Play_UI_Prize_Drop_General",
+				"CollectSound": "Play_UI_Game_Reward_StarprizePickUp",
+				"StandaloneImage": "IMAGE_ENDLEVEL_STAR_PICKUP",
+				"Dimensions": {
+					"x": 75,
+					"y": 75
+				},
+				"RewardDoFancyCollect": true
+			}
+		},
+		{
+			"objclass": "CollectableType",
+			"objdata": {
+				"TypeName": "worldtrophy_egypt",
+				"CollectableClass": "Collectable",
+				"GroundSound": "Play_UI_Prize_Drop_General",
+				"CollectSound": "Play_UI_Game_Reward_Pyramid",
+				"StandaloneImage": "IMAGE_ENDLEVEL_EGYPT_ACTIVATOR",
+				"Dimensions": {
+					"x": 75,
+					"y": 75
+				},
+				"RewardDialogImage": "IMAGE_ENDLEVEL_EGYPT_ACTIVATOR",
+				"RewardDialogTitle": "[AWARD_SCREEN_FINALDAY_COMPLETE]",
+				"RewardDialogDescription": "[AWARD_SCREEN_WORLDTROPHY_EGYPT]",
+				"RewardDoFancyCollect": true
+			}
+		},
+		{
+			"objclass": "CollectableType",
+			"objdata": {
+				"TypeName": "worldtrophy_pirate",
+				"CollectableClass": "Collectable",
+				"GroundSound": "Play_UI_Game_Reward_TreasureChest_Drop",
+				"CollectSound": "Play_UI_Game_Reward_TreasureChest",
+				"StandaloneImage": "IMAGE_ENDLEVEL_PIRATE_ACTIVATOR",
+				"Dimensions": {
+					"x": 75,
+					"y": 75
+				},
+				"RewardDialogImage": "IMAGE_ENDLEVEL_PIRATE_ACTIVATOR",
+				"RewardDialogTitle": "[AWARD_SCREEN_FINALDAY_COMPLETE]",
+				"RewardDialogDescription": "[AWARD_SCREEN_WORLDTROPHY_PIRATE]",
+				"RewardDoFancyCollect": true
+			}
+		},
+		{
+			"objclass": "CollectableType",
+			"objdata": {
+				"TypeName": "worldtrophy_cowboy",
+				"CollectableClass": "Collectable",
+				"GroundSound": "Play_UI_Prize_Drop_General",
+				"CollectSound": "Play_UI_Game_Reward_CowboyPlunger",
+				"StandaloneImage": "IMAGE_ENDLEVEL_COWBOY_ACTIVATOR",
+				"Dimensions": {
+					"x": 75,
+					"y": 75
+				},
+				"RewardDialogImage": "IMAGE_ENDLEVEL_COWBOY_ACTIVATOR",
+				"RewardDialogTitle": "[AWARD_SCREEN_FINALDAY_COMPLETE]",
+				"RewardDialogDescription": "[AWARD_SCREEN_WORLDTROPHY_COWBOY]",
+				"RewardDoFancyCollect": true
+			}
+		},
+		{
+			"objclass": "CollectableType",
+			"objdata": {
+				"TypeName": "worldtrophy_future",
+				"CollectableClass": "Collectable",
+				"GroundSound": "Play_UI_Prize_Drop_General",
+				"CollectSound": "Play_UI_Game_Reward_CowboyPlunger",
+				"StandaloneImage": "IMAGE_ENDLEVEL_FUTURE_ACTIVATOR",
+				"Dimensions": {
+					"x": 75,
+					"y": 75
+				},
+				"RewardDialogImage": "IMAGE_ENDLEVEL_FUTURE_ACTIVATOR",
+				"RewardDialogTitle": "[AWARD_SCREEN_FINALDAY_COMPLETE]",
+				"RewardDialogDescription": "[AWARD_SCREEN_WORLDTROPHY_FUTURE]",
+				"RewardDoFancyCollect": true
+			}
+		}
+	]
+}

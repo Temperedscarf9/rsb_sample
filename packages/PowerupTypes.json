@@ -1,0 +1,63 @@
+{
+	"#comment": "Make new powerup types here!",
+	"version": 1,
+	"objects": [
+		{
+			"objclass": "PowerupType",
+			"objdata": {
+				"TypeName": "powerupwizardfinger",
+				"ClassName": "PowerupWizardFinger",
+				"UIImageName": "IMAGE_UI_HUD_INGAME_POWERUP_SHOCK",
+				"UIBorderShortName": "SHOCK",
+				"BoardTimerColor": {
+					"mRed": 255,
+					"mGreen": 145,
+					"mBlue": 250,
+					"mAlpha": 125
+				},
+				"StringID": "POWERUP_WIZARDFINGER",
+				"Cost": 1000,
+				"TotalTime": 3.0,
+				"TimePerUse": 0.001
+			}
+		},
+		{
+			"objclass": "PowerupType",
+			"objdata": {
+				"TypeName": "powerupflickzombie",
+				"ClassName": "PowerupFlickZombie",
+				"UIImageName": "IMAGE_UI_HUD_INGAME_POWERUP_SWEEP",
+				"UIBorderShortName": "SWEEP",
+				"BoardTimerColor": {
+					"mRed": 255,
+					"mGreen": 230,
+					"mBlue": 60,
+					"mAlpha": 125
+				},
+				"StringID": "POWERUP_FLICK",
+				"Cost": 1200,
+				"TotalTime": 5.0,
+				"TimePerUse": 0.01
+			}
+		},
+		{
+			"objclass": "PowerupType",
+			"objdata": {
+				"TypeName": "poweruppinchzombie",
+				"ClassName": "PowerupPinchZombie",
+				"UIImageName": "IMAGE_UI_HUD_INGAME_POWERUP_PINCH",
+				"UIBorderShortName": "PINCH",
+				"BoardTimerColor": {
+					"mRed": 150,
+					"mGreen": 250,
+					"mBlue": 120,
+					"mAlpha": 125
+				},
+				"StringID": "POWERUP_PINCH",
+				"Cost": 800,
+				"TotalTime": 5.0,
+				"TimePerUse": 0.01
+			}
+		}
+	]
+}
