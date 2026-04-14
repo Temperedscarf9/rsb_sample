@@ -1,0 +1,45 @@
+{
+	"version": 1,
+	"objects": [
+		{
+			"objclass": "PVZLiveConfig",
+			"objdata": {
+				"ContentRefreshMinutes": 60,
+				"FacebookOpenGraphEnabled": true,
+				"SeasonalCostumeLayers": "custom_halloween",
+				"Toggles": [
+					{
+						"Key": "ZombieThreatAlert",
+						"Enabled": true,
+						"DisplayName": "Zombie Threat Alerts"
+					},
+					{
+						"Key": "SkipWorldMapOnLevelComplete",
+						"Enabled": true,
+						"DisplayName": "Skip World Map On Level Complete"
+					},
+					{
+						"Key": "SeasonalCostumes",
+						"Enabled": false,
+						"DisplayName": "Seasonal Costumes"
+					},
+					{
+						"Key": "Social",
+						"Enabled": false,
+						"DisplayName": "Social Invites/Gifting"
+					},
+					{
+						"Key": "LevelOfTheDay",
+						"Enabled": true,
+						"DisplayName": "Level of the Day"
+					},
+					{
+						"Key": "LoDCostumes",
+						"Enabled": true,
+						"DisplayName": "LoD Costumes"
+					}
+				]
+			}
+		}
+	]
+}

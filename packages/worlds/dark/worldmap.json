@@ -1,0 +1,25 @@
+{
+	"version": 1,
+	"objects": [
+		{
+			"uid": "1.0.900cf319",
+			"objclass": "WorldData",
+			"objdata": {
+				"m_mapPieces": [
+				],
+				"m_eventList": [
+				],
+				"m_worldName": "dark",
+				"m_creationTime": 2147483647,
+				"m_resGroupID": 6,
+				"m_boundingRect": {
+					"mX": 0,
+					"mY": -150,
+					"mWidth": 0,
+					"mHeight": 300
+				},
+				"m_worldId": 5
+			}
+		}
+	]
+}

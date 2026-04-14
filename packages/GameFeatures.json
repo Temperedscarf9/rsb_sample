@@ -1,0 +1,182 @@
+{
+	"#comment": "Make new game features here!",
+	"version": 1,
+	"objects": [
+		{
+			"objclass": "GameFeatureType",
+			"objdata": {
+				"TypeName": "upgrade_7_slots",
+				"LocalizedName": "[UPGRADE_7_SLOTS]",
+				"LocalizedInfo": "[UPGRADE_SEEDSLOT_DESCRIPTION]",
+				"UpgradeImage": "IMAGE_WORLDMAP_COMMON_UPGRADE_SEEDBANK_SLOT",
+				"Feature": "7_slots",
+				"HomeWorld": "pirate",
+				"IsAnUpgrade": true
+			}
+		},
+		{
+			"objclass": "GameFeatureType",
+			"objdata": {
+				"TypeName": "upgrade_8_slots",
+				"LocalizedName": "[UPGRADE_8_SLOTS]",
+				"LocalizedInfo": "[UPGRADE_SEEDSLOT_DESCRIPTION]",
+				"UpgradeImage": "IMAGE_WORLDMAP_COMMON_UPGRADE_SEEDBANK_SLOT",
+				"Feature": "seedslot2",
+				"IsAnUpgrade": true
+			}
+		},
+		{
+			"objclass": "GameFeatureType",
+			"objdata": {
+				"TypeName": "upgrade_shovel_2",
+				"LocalizedName": "[UPGRADE_SHOVEL_3]",
+				"LocalizedInfo": "[UPGRADE_SHOVEL_DESCRIPTION]",
+				"UpgradeImage": "IMAGE_WORLDMAP_COMMON_UPGRADE_SUN_SHOVEL",
+				"Feature": "sunshovel_lvl2",
+				"HomeWorld": "cowboy",
+				"IsAnUpgrade": true
+			}
+		},
+		{
+			"objclass": "GameFeatureType",
+			"objdata": {
+				"TypeName": "upgrade_shovel_1",
+				"LocalizedName": "[UPGRADE_SHOVEL_2]",
+				"LocalizedInfo": "[UPGRADE_SHOVEL_DESCRIPTION]",
+				"UpgradeImage": "IMAGE_WORLDMAP_COMMON_UPGRADE_SUN_SHOVEL",
+				"Feature": "sunshovel_lvl1",
+				"HomeWorld": "pirate",
+				"IsAnUpgrade": true
+			}
+		},
+		{
+			"objclass": "GameFeatureType",
+			"objdata": {
+				"TypeName": "upgrade_shovel_3",
+				"LocalizedName": "[UPGRADE_SHOVEL_1]",
+				"LocalizedInfo": "[UPGRADE_SHOVEL_DESCRIPTION]",
+				"UpgradeImage": "IMAGE_WORLDMAP_COMMON_UPGRADE_SUN_SHOVEL",
+				"Feature": "sunshovel3",
+				"IsAnUpgrade": true
+			}
+		},
+		{
+			"objclass": "GameFeatureType",
+			"objdata": {
+				"TypeName": "upgrade_pf_refresh",
+				"LocalizedName": "[UPGRADE_PF_REFRESH]",
+				"LocalizedInfo": "[UPGRADE_PF_REFRESH_INFO]",
+				"UpgradeImage": "IMAGE_WORLDMAP_COMMON_UPGRADE_PLANTFOOD_REFRESH",
+				"Feature": "pf_refresh",
+				"HomeWorld": "cowboy",
+				"IsAnUpgrade": true
+			}
+		},
+		{
+			"objclass": "GameFeatureType",
+			"objdata": {
+				"TypeName": "wallnut_firstaid",
+				"LocalizedName": "[UPGRADE_WALLNUT_FIRSTAID]",
+				"LocalizedInfo": "[UPGRADE_WALLNUT_FIRSTAID_INFO]",
+				"UpgradeImage": "IMAGE_WORLDMAP_COMMON_UPGRADE_WALLNUT_FIRSTAID",
+				"Feature": "wallnut_firstaid",
+				"HomeWorld": "cowboy",
+				"IsAnUpgrade": true
+			}
+		},
+		{
+			"objclass": "GameFeatureType",
+			"objdata": {
+				"TypeName": "plantfood_extra_slot_1",
+				"LocalizedName": "[UPGRADE_PLANTFOOD_EXTRA_SLOT_2]",
+				"LocalizedInfo": "[UPGRADE_PF_SLOT_DESCRIPTION]",
+				"UpgradeImage": "IMAGE_WORLDMAP_COMMON_UPGRADE_PLANTFOOD_SLOT",
+				"Feature": "pf_slots_lvl1",
+				"HomeWorld": "egypt",
+				"IsAnUpgrade": true
+			}
+		},
+		{
+			"objclass": "GameFeatureType",
+			"objdata": {
+				"TypeName": "plantfood_extra_slot_2",
+				"LocalizedName": "[UPGRADE_PLANTFOOD_EXTRA_SLOT_1]",
+				"LocalizedInfo": "[UPGRADE_PF_SLOT_DESCRIPTION]",
+				"UpgradeImage": "IMAGE_WORLDMAP_COMMON_UPGRADE_PLANTFOOD_SLOT",
+				"Feature": "pf_slots_lvl2",
+				"IsAnUpgrade": true
+			}
+		},
+		{
+			"objclass": "GameFeatureType",
+			"objdata": {
+				"TypeName": "starting_sun_1",
+				"LocalizedName": "[UPGRADE_STARTING_SUN_2]",
+				"LocalizedInfo": "[UPGRADE_STARTING_SUN_DESCRIPTION]",
+				"UpgradeImage": "IMAGE_WORLDMAP_COMMON_UPGRADE_STARTING_SUN",
+				"Feature": "starting_sun_lvl1",
+				"HomeWorld": "egypt",
+				"IsAnUpgrade": true
+			}
+		},
+		{
+			"objclass": "GameFeatureType",
+			"objdata": {
+				"TypeName": "starting_sun_2",
+				"LocalizedName": "[UPGRADE_STARTING_SUN_1]",
+				"LocalizedInfo": "[UPGRADE_STARTING_SUN_DESCRIPTION]",
+				"UpgradeImage": "IMAGE_WORLDMAP_COMMON_UPGRADE_STARTING_SUN",
+				"Feature": "startingsun2",
+				"IsAnUpgrade": true
+			}
+		},
+		{
+			"objclass": "GameFeatureType",
+			"objdata": {
+				"TypeName": "powerupwizardfinger",
+				"LocalizedName": "[POWERUP_WIZARDFINGER]",
+				"LocalizedInfo": "[POWERUP_WIZARDFINGER_DESCRIPTION]",
+				"UpgradeImage": "IMAGE_UI_POWERUPS_POWER_SHOCK",
+				"Feature": "feature_powerup_wizardfinger",
+				"HomeWorld": "egypt",
+				"IsAnUpgrade": true
+			}
+		},
+		{
+			"objclass": "GameFeatureType",
+			"objdata": {
+				"TypeName": "powerupflick",
+				"LocalizedName": "[POWERUP_FLICK]",
+				"LocalizedInfo": "[POWERUP_FLICK_DESCRIPTION]",
+				"UpgradeImage": "IMAGE_UI_POWERUPS_POWER_SWEEP",
+				"Feature": "feature_powerup_flick_zombie",
+				"HomeWorld": "egypt",
+				"IsAnUpgrade": true
+			}
+		},
+		{
+			"objclass": "GameFeatureType",
+			"objdata": {
+				"TypeName": "poweruppinch",
+				"LocalizedName": "[POWERUP_PINCH]",
+				"LocalizedInfo": "[POWERUP_PINCH_DESCRIPTION]",
+				"UpgradeImage": "IMAGE_UI_POWERUPS_POWER_PINCH",
+				"Feature": "feature_powerup_pinch",
+				"HomeWorld": "egypt",
+				"IsAnUpgrade": true
+			}
+		},
+		{
+			"objclass": "GameFeatureType",
+			"objdata": {
+				"TypeName": "manual_mowers_1",
+				"LocalizedName": "[UPGRADE_MANUAL_MOWERS_1]",
+				"LocalizedInfo": "[UPGRADE_MANUAL_MOWERS_DESCRIPTION_1]",
+				"UpgradeImage": "IMAGE_WORLDMAP_COMMON_UPGRADE_MANUAL_MOWERS",
+				"Feature": "manual_mowers_1",
+				"HomeWorld": "future",
+				"IsAnUpgrade": true
+			}
+		}
+	]
+}

@@ -1,0 +1,580 @@
+{
+	"lastUID": 18,
+	"objects": [
+		{
+			"objdata": {
+				"FirstTimeNarrative": "LOD_LEVEL_INTRO",
+				"ConsecutiveCostumeRewardConsolationCategory": "Fallback",
+				"SenorPinataInterval": 3,
+				"ConsecutiveCostumeRewards": [
+					{
+						"Category": "Costumes",
+						"AwardParam": "1",
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "2",
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "3",
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "4",
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "5",
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "6",
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "7",
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "8",
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "9",
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "10",
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "11",
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "12",
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "13",
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "14",
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "15",
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "16",
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "17",
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "18",
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "19",
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "20",
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "21",
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "22",
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "23",
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "24",
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "25",
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "26",
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "27",
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "28",
+						"Award": "costume"
+					}
+				],
+				"KilledZombieBlacklist": [
+					"RTID(cannon@ZombieTypes)",
+					"RTID(pirate_captain@ZombieTypes)",
+					"RTID(prospector@ZombieTypes)",
+					"RTID(chicken_farmer@ZombieTypes)",
+					"RTID(west_bull@ZombieTypes)"
+				],
+				"Rewards": [
+					{
+						"Category": "Common",
+						"AwardParam": "",
+						"Probability": 40,
+						"Award": "coins",
+						"AwardQuantity": 250
+					},
+					{
+						"Category": "Common",
+						"AwardParam": "",
+						"Probability": 20,
+						"Award": "coins",
+						"AwardQuantity": 500
+					},
+					{
+						"Category": "Common",
+						"AwardParam": "",
+						"Probability": 10,
+						"Award": "coins",
+						"AwardQuantity": 750
+					},
+					{
+						"Category": "Common",
+						"AwardParam": "poweruppinchzombie",
+						"Probability": 10,
+						"Award": "powerupuse",
+						"AwardQuantity": 1
+					},
+					{
+						"Category": "Common",
+						"AwardParam": "powerupflickzombie",
+						"Probability": 10,
+						"Award": "powerupuse",
+						"AwardQuantity": 1
+					},
+					{
+						"Category": "Common",
+						"AwardParam": "powerupwizardfinger",
+						"Probability": 10,
+						"Award": "powerupuse",
+						"AwardQuantity": 1
+					},
+					{
+						"Category": "Valuable",
+						"AwardParam": "",
+						"Probability": 20,
+						"Award": "coins",
+						"AwardQuantity": 5000
+					},
+					{
+						"Category": "Valuable",
+						"AwardParam": "",
+						"Probability": 20,
+						"Award": "coins",
+						"AwardQuantity": 7500
+					},
+					{
+						"Category": "Valuable",
+						"AwardParam": "",
+						"Probability": 20,
+						"Award": "coins",
+						"AwardQuantity": 10000
+					},
+					{
+						"Category": "Valuable",
+						"AwardParam": "egypt",
+						"Probability": 10,
+						"Award": "key",
+						"AwardQuantity": 1
+					},
+					{
+						"Category": "Valuable",
+						"AwardParam": "pirate",
+						"Probability": 10,
+						"Award": "key",
+						"AwardQuantity": 1
+					},
+					{
+						"Category": "Valuable",
+						"AwardParam": "cowboy",
+						"Probability": 10,
+						"Award": "key",
+						"AwardQuantity": 1
+					},
+					{
+						"Category": "Valuable",
+						"AwardParam": "costume",
+						"Probability": 10,
+						"Award": "costumegroup_lod",
+						"AwardQuantity": 1
+					},
+					{
+						"Category": "Fallback",
+						"AwardParam": "",
+						"Probability": 1,
+						"Award": "coins",
+						"AwardQuantity": 10000
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "1",
+						"Probability": 1,
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "2",
+						"Probability": 1,
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "3",
+						"Probability": 1,
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "4",
+						"Probability": 1,
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "5",
+						"Probability": 1,
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "6",
+						"Probability": 1,
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "7",
+						"Probability": 1,
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "8",
+						"Probability": 1,
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "9",
+						"Probability": 1,
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "10",
+						"Probability": 1,
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "11",
+						"Probability": 1,
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "12",
+						"Probability": 1,
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "13",
+						"Probability": 1,
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "14",
+						"Probability": 1,
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "15",
+						"Probability": 1,
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "16",
+						"Probability": 1,
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "17",
+						"Probability": 1,
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "18",
+						"Probability": 1,
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "19",
+						"Probability": 1,
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "20",
+						"Probability": 1,
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "21",
+						"Probability": 1,
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "22",
+						"Probability": 1,
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "23",
+						"Probability": 1,
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "24",
+						"Probability": 1,
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "25",
+						"Probability": 1,
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "26",
+						"Probability": 1,
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "27",
+						"Probability": 1,
+						"Award": "costume"
+					},
+					{
+						"Category": "Costumes",
+						"AwardParam": "28",
+						"Probability": 1,
+						"Award": "costume"
+					}
+				],
+				"Schedules": [
+					{
+						"StartDate": 1383588000,
+						"SecondaryLevelName": "lod_001",
+						"UID": 1,
+						"PrimaryLevelName": "lod_001",
+						"NumberOfDaysAvailable": 3,
+						"EnableLocalNotifications": false
+					},
+					{
+						"StartDate": 1383847200,
+						"SecondaryLevelName": "lod_002",
+						"UID": 2,
+						"PrimaryLevelName": "lod_002",
+						"NumberOfDaysAvailable": 1,
+						"EnableLocalNotifications": true
+					},
+					{
+						"StartDate": 1384192800,
+						"SecondaryLevelName": "lod_003",
+						"UID": 3,
+						"PrimaryLevelName": "lod_003",
+						"NumberOfDaysAvailable": 1,
+						"EnableLocalNotifications": true
+					},
+					{
+						"StartDate": 1384452000,
+						"SecondaryLevelName": "lod_004",
+						"UID": 4,
+						"PrimaryLevelName": "lod_004",
+						"NumberOfDaysAvailable": 1,
+						"EnableLocalNotifications": true
+					},
+					{
+						"StartDate": 1384797600,
+						"SecondaryLevelName": "lod_005",
+						"UID": 5,
+						"PrimaryLevelName": "lod_005",
+						"NumberOfDaysAvailable": 1,
+						"EnableLocalNotifications": true
+					},
+					{
+						"StartDate": 1385056800,
+						"SecondaryLevelName": "lod_006",
+						"UID": 6,
+						"PrimaryLevelName": "lod_006",
+						"NumberOfDaysAvailable": 1,
+						"EnableLocalNotifications": true
+					},
+					{
+						"StartDate": 1385402400,
+						"SecondaryLevelName": "lod_007",
+						"UID": 7,
+						"PrimaryLevelName": "lod_007",
+						"NumberOfDaysAvailable": 1,
+						"EnableLocalNotifications": true
+					},
+					{
+						"StartDate": 1385661600,
+						"SecondaryLevelName": "lod_008",
+						"UID": 8,
+						"PrimaryLevelName": "lod_008",
+						"NumberOfDaysAvailable": 1,
+						"EnableLocalNotifications": true
+					},
+					{
+						"StartDate": 1386007200,
+						"SecondaryLevelName": "lod_009",
+						"UID": 9,
+						"PrimaryLevelName": "lod_009",
+						"NumberOfDaysAvailable": 1,
+						"EnableLocalNotifications": true
+					},
+					{
+						"StartDate": 1386266400,
+						"SecondaryLevelName": "lod_010",
+						"UID": 10,
+						"PrimaryLevelName": "lod_010",
+						"NumberOfDaysAvailable": 1,
+						"EnableLocalNotifications": true
+					},
+					{
+						"StartDate": 1386612000,
+						"SecondaryLevelName": "lod_011",
+						"UID": 11,
+						"PrimaryLevelName": "lod_011",
+						"NumberOfDaysAvailable": 1,
+						"EnableLocalNotifications": true
+					},
+					{
+						"StartDate": 1386871200,
+						"SecondaryLevelName": "lod_012",
+						"UID": 12,
+						"PrimaryLevelName": "lod_012",
+						"NumberOfDaysAvailable": 1,
+						"EnableLocalNotifications": true
+					},
+					{
+						"StartDate": 1387216800,
+						"SecondaryLevelName": "lod_013",
+						"UID": 13,
+						"PrimaryLevelName": "lod_013",
+						"NumberOfDaysAvailable": 1,
+						"EnableLocalNotifications": true
+					},
+					{
+						"StartDate": 1387476000,
+						"SecondaryLevelName": "lod_014",
+						"UID": 14,
+						"PrimaryLevelName": "lod_014",
+						"NumberOfDaysAvailable": 1,
+						"EnableLocalNotifications": true
+					},
+					{
+						"StartDate": 1387821600,
+						"SecondaryLevelName": "lod_015",
+						"UID": 15,
+						"PrimaryLevelName": "lod_015",
+						"NumberOfDaysAvailable": 1,
+						"EnableLocalNotifications": true
+					},
+					{
+						"StartDate": 1388080800,
+						"SecondaryLevelName": "lod_016",
+						"UID": 16,
+						"PrimaryLevelName": "lod_016",
+						"NumberOfDaysAvailable": 1,
+						"EnableLocalNotifications": true
+					},
+					{
+						"StartDate": 1388426400,
+						"SecondaryLevelName": "lod_017",
+						"UID": 17,
+						"PrimaryLevelName": "lod_017",
+						"NumberOfDaysAvailable": 1,
+						"EnableLocalNotifications": true
+					},
+					{
+						"StartDate": 1388685600,
+						"SecondaryLevelName": "lod_018",
+						"UID": 18,
+						"PrimaryLevelName": "lod_018",
+						"NumberOfDaysAvailable": 1,
+						"EnableLocalNotifications": true
+					}
+				]
+			},
+			"objclass": "LevelOfTheDayPropertySheet",
+			"aliases": [
+				"LevelOfTheDayProps"
+			]
+		}
+	],
+	"version": 1
+}

@@ -1,0 +1,849 @@
+{
+	"#comment": "Make new plant types here!",
+	"version": 1,
+	"objects": [
+		{
+			"uid": "1.1.2",
+			"objclass": "PlantType",
+			"aliases": [
+				"sunflower"
+			],
+			"objdata": {
+				"TypeName": "sunflower",
+				"PlantFramework": "PlantSunflower",
+				"PlantAudioGroups": [
+				],
+				"Properties": "RTID(SunflowerDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig_Sunflower",
+				"PopAnim": "POPANIM_PLANT_SUNFLOWER",
+				"HomeWorld": "tutorial"
+			}
+		},
+		{
+			"uid": "1.2.2",
+			"objclass": "PlantType",
+			"aliases": [
+				"peashooter"
+			],
+			"objdata": {
+				"TypeName": "peashooter",
+				"PlantFramework": "PlantPeashooter",
+				"PlantAudioGroups": [
+					"PlantPeashooterAudio"
+				],
+				"Properties": "RTID(PeashooterDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig",
+				"PopAnim": "POPANIM_PLANT_PEASHOOTER",
+				"HomeWorld": "tutorial"
+			}
+		},
+		{
+			"uid": "1.3.2",
+			"objclass": "PlantType",
+			"aliases": [
+				"wallnut"
+			],
+			"objdata": {
+				"TypeName": "wallnut",
+				"PlantFramework": "PlantWallnut",
+				"PlantAudioGroups": [
+					"PlantWallnutAudio"
+				],
+				"Properties": "RTID(WallnutDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig_Wallnut",
+				"PopAnim": "POPANIM_PLANT_WALLNUT",
+				"HomeWorld": "tutorial"
+			}
+		},
+		{
+			"uid": "1.4.2",
+			"objclass": "PlantType",
+			"aliases": [
+				"tallnut"
+			],
+			"objdata": {
+				"TypeName": "tallnut",
+				"PlantFramework": "PlantTallnut",
+				"PlantAudioGroups": [
+					"PlantTallnutAudio"
+				],
+				"Properties": "RTID(TallnutDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig_Tallnut",
+				"PopAnim": "POPANIM_PLANT_TALLNUT",
+				"HomeWorld": "cowboy"
+			}
+		},
+		{
+			"uid": "1.5.2",
+			"objclass": "PlantType",
+			"aliases": [
+				"bonkchoy"
+			],
+			"objdata": {
+				"TypeName": "bonkchoy",
+				"PlantFramework": "PlantBonkchoy",
+				"PlantAudioGroups": [
+					"PlantBonkchoyAudio"
+				],
+				"Properties": "RTID(BonkchoyDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig_Bonkchoy",
+				"PopAnim": "POPANIM_PLANT_BONKCHOY",
+				"HomeWorld": "egypt"
+			}
+		},
+		{
+			"uid": "1.6.2",
+			"objclass": "PlantType",
+			"aliases": [
+				"cabbagepult"
+			],
+			"objdata": {
+				"TypeName": "cabbagepult",
+				"PlantFramework": "PlantCabbagepult",
+				"PlantAudioGroups": [
+					"PlantCabbagepultAudio"
+				],
+				"Properties": "RTID(CabbagepultDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig",
+				"PopAnim": "POPANIM_PLANT_CABBAGEPULT",
+				"HomeWorld": "egypt"
+			}
+		},
+		{
+			"uid": "1.7.2",
+			"objclass": "PlantType",
+			"aliases": [
+				"melonpult"
+			],
+			"objdata": {
+				"TypeName": "melonpult",
+				"PlantFramework": "PlantMelonpult",
+				"PlantAudioGroups": [
+					"PlantMelonpultAudio"
+				],
+				"Properties": "RTID(MelonpultDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig",
+				"PopAnim": "POPANIM_PLANT_MELONPULT",
+				"HomeWorld": "cowboy"
+			}
+		},
+		{
+			"uid": "1.8.2",
+			"objclass": "PlantType",
+			"aliases": [
+				"cherry_bomb"
+			],
+			"objdata": {
+				"TypeName": "cherry_bomb",
+				"PlantFramework": "PlantCherryBomb",
+				"PlantAudioGroups": [
+					"PlantCherryBombAudio"
+				],
+				"Properties": "RTID(CherryBombDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig",
+				"PopAnim": "POPANIM_PLANT_CHERRYBOMB",
+				"HomeWorld": "pirate"
+			}
+		},
+		{
+			"uid": "1.9.2",
+			"objclass": "PlantType",
+			"aliases": [
+				"coconutcannon"
+			],
+			"objdata": {
+				"TypeName": "coconutcannon",
+				"PlantFramework": "PlantCoconutCannon",
+				"PlantAudioGroups": [
+					"PlantCoconutCannonAudio"
+				],
+				"Properties": "RTID(CoconutCannonDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig_CoconutCannon",
+				"PopAnim": "POPANIM_PLANT_COCONUTCANNON",
+				"HomeWorld": "pirate"
+			}
+		},
+		{
+			"uid": "1.10.2",
+			"objclass": "PlantType",
+			"aliases": [
+				"gravebuster"
+			],
+			"objdata": {
+				"TypeName": "gravebuster",
+				"PlantFramework": "PlantGraveBuster",
+				"PlantAudioGroups": [
+					"PlantGraveBusterAudio"
+				],
+				"Properties": "RTID(GraveBusterDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig_GraveBuster",
+				"PopAnim": "POPANIM_PLANT_GRAVEBUSTER",
+				"HomeWorld": "egypt"
+			}
+		},
+		{
+			"uid": "1.11.2",
+			"objclass": "PlantType",
+			"aliases": [
+				"iceburg"
+			],
+			"objdata": {
+				"TypeName": "iceburg",
+				"PlantFramework": "PlantIceburg",
+				"PlantAudioGroups": [
+					"PlantIceburgAudio"
+				],
+				"Properties": "RTID(IceburgDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig",
+				"PopAnim": "POPANIM_PLANT_ICEBURG",
+				"HomeWorld": "egypt"
+			}
+		},
+		{
+			"uid": "1.12.2",
+			"objclass": "PlantType",
+			"aliases": [
+				"laser_bean"
+			],
+			"objdata": {
+				"TypeName": "laser_bean",
+				"PlantFramework": "PlantLaserBean",
+				"PlantAudioGroups": [
+					"PlantLaserBeanAudio"
+				],
+				"Properties": "RTID(LaserBeanDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig",
+				"PopAnim": "POPANIM_PLANT_LASERBEAN",
+				"HomeWorld": "future"
+			}
+		},
+		{
+			"uid": "1.13.2",
+			"objclass": "PlantType",
+			"aliases": [
+				"potatomine"
+			],
+			"objdata": {
+				"TypeName": "potatomine",
+				"PlantFramework": "PlantPotatomine",
+				"PlantAudioGroups": [
+					"PlantPotatomineAudio"
+				],
+				"Properties": "RTID(PotatomineDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig_PotatoMine",
+				"PopAnim": "POPANIM_PLANT_POTATOMINE",
+				"HomeWorld": "tutorial"
+			}
+		},
+		{
+			"uid": "1.14.2",
+			"objclass": "PlantType",
+			"aliases": [
+				"repeater"
+			],
+			"objdata": {
+				"TypeName": "repeater",
+				"PlantFramework": "PlantRepeater",
+				"PlantAudioGroups": [
+					"PlantRepeaterAudio"
+				],
+				"Properties": "RTID(RepeaterDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig",
+				"PopAnim": "POPANIM_PLANT_REPEATER",
+				"HomeWorld": "egypt"
+			}
+		},
+		{
+			"uid": "1.15.2",
+			"objclass": "PlantType",
+			"aliases": [
+				"snapdragon"
+			],
+			"objdata": {
+				"TypeName": "snapdragon",
+				"PlantFramework": "PlantSnapdragon",
+				"PlantAudioGroups": [
+					"PlantSnapdragonAudio"
+				],
+				"Properties": "RTID(SnapdragonDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig_Snapdragon",
+				"PopAnim": "POPANIM_PLANT_SNAPDRAGON",
+				"HomeWorld": "pirate"
+			}
+		},
+		{
+			"uid": "1.16.2",
+			"objclass": "PlantType",
+			"aliases": [
+				"spikeweed"
+			],
+			"objdata": {
+				"TypeName": "spikeweed",
+				"PlantFramework": "PlantSpikeweed",
+				"PlantAudioGroups": [
+					"PlantSpikeweedAudio"
+				],
+				"Properties": "RTID(SpikeweedDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig",
+				"PopAnim": "POPANIM_PLANT_SPIKEWEED",
+				"HomeWorld": "pirate"
+			}
+		},
+		{
+			"uid": "1.17.2",
+			"objclass": "PlantType",
+			"aliases": [
+				"threepeater"
+			],
+			"objdata": {
+				"TypeName": "threepeater",
+				"PlantFramework": "PlantThreepeater",
+				"PlantAudioGroups": [
+					"PlantThreepeaterAudio"
+				],
+				"Properties": "RTID(ThreepeaterDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig",
+				"PopAnim": "POPANIM_PLANT_THREEPEATER",
+				"HomeWorld": "pirate"
+			}
+		},
+		{
+			"uid": "1.18.2",
+			"objclass": "PlantType",
+			"aliases": [
+				"torchwood"
+			],
+			"objdata": {
+				"TypeName": "torchwood",
+				"PlantFramework": "PlantTorchwood",
+				"PlantAudioGroups": [
+					"PlantTorchwoodAudio"
+				],
+				"Properties": "RTID(TorchwoodDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig_Torchwood",
+				"PopAnim": "POPANIM_PLANT_TORCHWOOD"
+			}
+		},
+		{
+			"uid": "1.19.2",
+			"objclass": "PlantType",
+			"aliases": [
+				"kernelpult"
+			],
+			"objdata": {
+				"TypeName": "kernelpult",
+				"PlantFramework": "PlantKernelpult",
+				"PlantAudioGroups": [
+					"PlantKernelpultAudio"
+				],
+				"Properties": "RTID(KernelpultDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig_Kernelpult",
+				"PopAnim": "POPANIM_PLANT_KERNALPULT",
+				"HomeWorld": "pirate"
+			}
+		},
+		{
+			"uid": "1.20.2",
+			"objclass": "PlantType",
+			"aliases": [
+				"springbean"
+			],
+			"objdata": {
+				"TypeName": "springbean",
+				"PlantFramework": "PlantSpringbean",
+				"PlantAudioGroups": [
+					"PlantSpringbeanAudio"
+				],
+				"Properties": "RTID(SpringbeanDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig_Springbean",
+				"PopAnim": "POPANIM_PLANT_SPRINGBEAN",
+				"HomeWorld": "pirate"
+			}
+		},
+		{
+			"uid": "1.21.2",
+			"objclass": "PlantType",
+			"aliases": [
+				"snowpea"
+			],
+			"objdata": {
+				"TypeName": "snowpea",
+				"PlantFramework": "PlantSnowPea",
+				"PlantAudioGroups": [
+					"PlantSnowPeaAudio"
+				],
+				"Properties": "RTID(SnowPeaDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig",
+				"PopAnim": "POPANIM_PLANT_SNOWPEA"
+			}
+		},
+		{
+			"uid": "1.22.2",
+			"objclass": "PlantType",
+			"aliases": [
+				"chilibean"
+			],
+			"objdata": {
+				"TypeName": "chilibean",
+				"PlantFramework": "PlantChilibean",
+				"PlantAudioGroups": [
+					"PlantChilibeanAudio"
+				],
+				"Properties": "RTID(ChilibeanDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig_Chilibean",
+				"PopAnim": "POPANIM_PLANT_CHILIBEAN",
+				"HomeWorld": "cowboy"
+			}
+		},
+		{
+			"uid": "1.23.2",
+			"objclass": "PlantType",
+			"aliases": [
+				"splitpea"
+			],
+			"objdata": {
+				"TypeName": "splitpea",
+				"PlantFramework": "PlantSplitpea",
+				"PlantAudioGroups": [
+					"PlantSplitpeaAudio"
+				],
+				"Properties": "RTID(SplitpeaDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig",
+				"PopAnim": "POPANIM_PLANT_SPLITPEA",
+				"HomeWorld": "cowboy"
+			}
+		},
+		{
+			"uid": "1.24.2",
+			"objclass": "PlantType",
+			"aliases": [
+				"lightningreed"
+			],
+			"objdata": {
+				"TypeName": "lightningreed",
+				"PlantFramework": "PlantLightningReed",
+				"PlantAudioGroups": [
+					"PlantLightningReedAudio"
+				],
+				"Properties": "RTID(LightningReedDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig",
+				"PopAnim": "POPANIM_PLANT_LIGHTNINGREED",
+				"HomeWorld": "cowboy"
+			}
+		},
+		{
+			"uid": "1.25.2",
+			"objclass": "PlantType",
+			"aliases": [
+				"peapod"
+			],
+			"objdata": {
+				"TypeName": "peapod",
+				"PlantFramework": "PlantPeapod",
+				"PlantAudioGroups": [
+					"PlantPeapodAudio"
+				],
+				"Properties": "RTID(PeapodDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig_Peapod",
+				"PopAnim": "POPANIM_PLANT_PEAPOD",
+				"HomeWorld": "cowboy"
+			}
+		},
+		{
+			"uid": "1.26.2",
+			"objclass": "PlantType",
+			"aliases": [
+				"magnifyinggrass"
+			],
+			"objdata": {
+				"TypeName": "magnifyinggrass",
+				"PlantFramework": "PlantMagnifyingGrass",
+				"PlantAudioGroups": [
+					"PlantMagnifyingGrassAudio"
+				],
+				"Properties": "RTID(MagnifyingGrassDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig_MagnifyingGrass",
+				"PopAnim": "POPANIM_PLANT_MAGNIFYING_GRASS",
+				"HomeWorld": "future"
+			}
+		},
+		{
+			"uid": "1.27.2",
+			"objclass": "PlantType",
+			"aliases": [
+				"bloomerang"
+			],
+			"objdata": {
+				"TypeName": "bloomerang",
+				"PlantFramework": "PlantBloomerang",
+				"PlantAudioGroups": [
+					"PlantBloomerangAudio"
+				],
+				"Properties": "RTID(BloomerangDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig",
+				"PopAnim": "POPANIM_PLANT_BLOOMERANG",
+				"HomeWorld": "egypt"
+			}
+		},
+		{
+			"uid": "1.28.2",
+			"objclass": "PlantType",
+			"aliases": [
+				"holonut"
+			],
+			"objdata": {
+				"TypeName": "holonut",
+				"PlantFramework": "PlantHolonut",
+				"PlantAudioGroups": [
+					"PlantInfinutAudio"
+				],
+				"Properties": "RTID(HolonutDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig_Holonut",
+				"PopAnim": "POPANIM_PLANT_INFINUT",
+				"HomeWorld": "future"
+			}
+		},
+		{
+			"uid": "1.29.2",
+			"objclass": "PlantType",
+			"aliases": [
+				"empea"
+			],
+			"objdata": {
+				"TypeName": "empea",
+				"PlantFramework": "PlantEMPea",
+				"PlantAudioGroups": [
+					"PlantEMPeachAudio"
+				],
+				"Properties": "RTID(EMPeaDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig_EMPea",
+				"PopAnim": "POPANIM_PLANT_EMPEACH",
+				"HomeWorld": "future"
+			}
+		},
+		{
+			"uid": "1.30.2",
+			"objclass": "PlantType",
+			"aliases": [
+				"blover"
+			],
+			"objdata": {
+				"TypeName": "blover",
+				"PlantFramework": "PlantBlover",
+				"PlantAudioGroups": [
+					"PlantBloverAudio"
+				],
+				"Properties": "RTID(BloverDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig_Blover",
+				"PopAnim": "POPANIM_PLANT_BLOWVER",
+				"HomeWorld": "future"
+			}
+		},
+		{
+			"uid": "1.31.2",
+			"objclass": "PlantType",
+			"aliases": [
+				"starfruit"
+			],
+			"objdata": {
+				"TypeName": "starfruit",
+				"PlantFramework": "PlantStarFruit",
+				"PlantAudioGroups": [
+					"PlantStarfruitAudio"
+				],
+				"Properties": "RTID(StarFruitDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig",
+				"PopAnim": "POPANIM_PLANT_STARFRUIT",
+				"HomeWorld": "future"
+			}
+		},
+		{
+			"uid": "1.32.2",
+			"objclass": "PlantType",
+			"aliases": [
+				"imitater"
+			],
+			"objdata": {
+				"TypeName": "imitater",
+				"PlantFramework": "PlantImitater",
+				"PlantAudioGroups": [
+					"PlantImitaterAudio"
+				],
+				"Properties": "RTID(ImitaterDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig_Imitater",
+				"PopAnim": "POPANIM_PLANT_IMITATER"
+			}
+		},
+		{
+			"uid": "1.33.2",
+			"objclass": "PlantType",
+			"aliases": [
+				"jalapeno"
+			],
+			"objdata": {
+				"TypeName": "jalapeno",
+				"PlantFramework": "PlantJalapeno",
+				"PlantAudioGroups": [
+					"PlantJalapenoAudio"
+				],
+				"Properties": "RTID(JalapenoDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig",
+				"PopAnim": "POPANIM_PLANT_JALAPENO"
+			}
+		},
+		{
+			"uid": "1.34.2",
+			"objclass": "PlantType",
+			"aliases": [
+				"wintermelon"
+			],
+			"objdata": {
+				"TypeName": "wintermelon",
+				"PlantFramework": "PlantWinterMelon",
+				"PlantAudioGroups": [
+					"PlantWinterMelonAudio"
+				],
+				"Properties": "RTID(WinterMelonDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig",
+				"PopAnim": "POPANIM_PLANT_WINTERMELON",
+				"HomeWorld": "cowboy"
+			}
+		},
+		{
+			"uid": "1.35.2",
+			"objclass": "PlantType",
+			"aliases": [
+				"twinsunflower"
+			],
+			"objdata": {
+				"TypeName": "twinsunflower",
+				"PlantFramework": "PlantTwinSunflower",
+				"PlantAudioGroups": [
+				],
+				"Properties": "RTID(TwinSunflowerDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig_Sunflower",
+				"PopAnim": "POPANIM_PLANT_SUNFLOWER_TWIN",
+				"HomeWorld": "egypt"
+			}
+		},
+		{
+			"uid": "1.36.2",
+			"objclass": "PlantType",
+			"aliases": [
+				"marigold"
+			],
+			"objdata": {
+				"TypeName": "marigold",
+				"PlantFramework": "PlantMarigold",
+				"PlantAudioGroups": [
+				],
+				"Properties": "RTID(MarigoldDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig_Sunflower",
+				"PopAnim": "POPANIM_PLANT_MARIGOLD",
+				"Enabled": false
+			}
+		},
+		{
+			"uid": "1.37.2",
+			"objclass": "PlantType",
+			"aliases": [
+				"spikerock"
+			],
+			"objdata": {
+				"TypeName": "spikerock",
+				"PlantFramework": "PlantSpikerock",
+				"PlantAudioGroups": [
+					"PlantSpikerockAudio"
+				],
+				"Properties": "RTID(SpikerockDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig_Spikerock",
+				"PopAnim": "POPANIM_PLANT_SPIKEROCK",
+				"HomeWorld": "pirate"
+			}
+		},
+		{
+			"uid": "1.38.2",
+			"objclass": "PlantType",
+			"aliases": [
+				"powerlily"
+			],
+			"objdata": {
+				"TypeName": "powerlily",
+				"PlantFramework": "PlantPowerLily",
+				"PlantAudioGroups": [
+					"PlantPowerLilyAudio"
+				],
+				"Properties": "RTID(PowerLilyDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig_PowerLily",
+				"PopAnim": "POPANIM_PLANT_POWERLILY"
+			}
+		},
+		{
+			"uid": "1.39.2",
+			"objclass": "PlantType",
+			"aliases": [
+				"squash"
+			],
+			"objdata": {
+				"TypeName": "squash",
+				"PlantFramework": "PlantSquash",
+				"PlantAudioGroups": [
+					"PlantSquashAudio"
+				],
+				"Properties": "RTID(SquashDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig",
+				"PopAnim": "POPANIM_PLANT_SQUASH"
+			}
+		},
+		{
+			"objclass": "PlantType",
+			"aliases": [
+				"citron"
+			],
+			"objdata": {
+				"TypeName": "citron",
+				"PlantFramework": "PlantCitron",
+				"PlantAudioGroups": [
+				],
+				"Properties": "RTID(CitronDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig_Citron",
+				"PopAnim": "POPANIM_PLANT_CITRON",
+				"HomeWorld": "future"
+			}
+		},
+		{
+			"objclass": "PlantType",
+			"aliases": [
+				"powerplant"
+			],
+			"objdata": {
+				"TypeName": "powerplant",
+				"PlantFramework": "PlantPowerPlant",
+				"PlantAudioGroups": [
+				],
+				"Properties": "RTID(PowerPlantDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig",
+				"PopAnim": "POPANIM_PLANT_POWERPLANT_PROTO",
+				"HomeWorld": "future"
+			}
+		},
+		{
+			"objclass": "PlantType",
+			"aliases": [
+				"sunshroom"
+			],
+			"objdata": {
+				"TypeName": "sunshroom",
+				"PlantFramework": "PlantSunshroom",
+				"PlantAudioGroups": [
+				],
+				"Properties": "RTID(SunshroomSmall@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig_Sunflower",
+				"PopAnim": "POPANIM_PLANT_SUNSHROOM_SMALL",
+				"HomeWorld": "dark"
+			}
+		},
+		{
+			"objclass": "PlantType",
+			"aliases": [
+				"sunshroom_grown"
+			],
+			"objdata": {
+				"TypeName": "sunshroom_grown",
+				"PlantFramework": "PlantSunshroom",
+				"PlantAudioGroups": [
+				],
+				"Properties": "RTID(SunshroomGrown@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig_Sunflower",
+				"PopAnim": "POPANIM_PLANT_SUNSHROOM_GROWN",
+				"HomeWorld": "dark",
+				"Enabled": false
+			}
+		},
+		{
+			"objclass": "PlantType",
+			"aliases": [
+				"sunshroom_stage3"
+			],
+			"objdata": {
+				"TypeName": "sunshroom_stage3",
+				"PlantFramework": "PlantSunflower",
+				"PlantAudioGroups": [
+				],
+				"Properties": "RTID(SunshroomStage3@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig_Sunflower",
+				"PopAnim": "POPANIM_PLANT_SUNSHROOM_STAGE3",
+				"HomeWorld": "dark",
+				"Enabled": false
+			}
+		},
+		{
+			"objclass": "PlantType",
+			"aliases": [
+				"puffshroom"
+			],
+			"objdata": {
+				"TypeName": "puffshroom",
+				"PlantFramework": "PlantPuffshroom",
+				"PlantAudioGroups": [
+					"SporeProjectile"
+				],
+				"Properties": "RTID(PuffshroomDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig",
+				"PopAnim": "POPANIM_PLANT_PUFFSHROOM",
+				"HomeWorld": "dark"
+			}
+		},
+		{
+			"objclass": "PlantType",
+			"aliases": [
+				"scaredyshroom"
+			],
+			"objdata": {
+				"TypeName": "scaredyshroom",
+				"PlantFramework": "PlantScaredyshroom",
+				"PlantAudioGroups": [
+					"SporeProjectile"
+				],
+				"Properties": "RTID(ScaredyshroomDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig_Scaredyshroom",
+				"PopAnim": "POPANIM_PLANT_SCAREDYSHROOM",
+				"HomeWorld": "dark"
+			}
+		},
+		{
+			"objclass": "PlantType",
+			"aliases": [
+				"pultshroom"
+			],
+			"objdata": {
+				"TypeName": "pultshroom",
+				"PlantFramework": "PlantPultshroom",
+				"PlantAudioGroups": [
+					"PlantCabbagepultAudio"
+				],
+				"Properties": "RTID(PultshroomDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig_Pultshroom",
+				"PopAnim": "POPANIM_PLANT_PULTSHROOM",
+				"HomeWorld": "dark"
+			}
+		},
+		{
+			"objclass": "PlantType",
+			"aliases": [
+				"rotoshroom"
+			],
+			"objdata": {
+				"TypeName": "rotoshroom",
+				"PlantFramework": "PlantRotoshroom",
+				"PlantAudioGroups": [
+					"SporeProjectile"
+				],
+				"Properties": "RTID(RotoshroomDefault@PropertySheets)",
+				"AnimRigClass": "PlantAnimRig_Rotoshroom",
+				"PopAnim": "POPANIM_PLANT_ROTOSHROOM",
+				"HomeWorld": "dark"
+			}
+		}
+	]
+}

@@ -1,0 +1,77 @@
+{
+	"version": 1,
+	"objects": [
+		{
+			"uid": "1.0.77734805",
+			"objclass": "WorldData",
+			"objdata": {
+				"m_mapPieces": [
+					{
+						"m_position": {
+							"x": 10299.0,
+							"y": 922.0
+						},
+						"m_imageID": 19,
+						"m_eventType": "island",
+						"m_name": "",
+						"m_dataString": "",
+						"m_unlockedFrom": "",
+						"m_visibleFrom": "",
+						"m_parentEvent": "",
+						"m_displayText": "",
+						"m_cost": 0,
+						"m_autoVisible": false,
+						"m_completedNarrationID": "",
+						"m_unlockedNarrationID": "",
+						"m_worldMapTutorial": "none",
+						"m_worldMapTutorialVisibleWhen": "unlocked",
+						"m_isTimedEvent": false,
+						"m_isArtFlipped": false,
+						"m_isChallengeType": false,
+						"m_drawLayer": 0,
+						"m_rotationAngle": 0,
+						"m_eventId": 1
+					}
+				],
+				"m_eventList": [
+					{
+						"m_position": {
+							"x": 10315.0,
+							"y": 977.0
+						},
+						"m_imageID": 0,
+						"m_eventType": "doodad",
+						"m_name": "",
+						"m_dataString": "",
+						"m_unlockedFrom": "",
+						"m_visibleFrom": "",
+						"m_parentEvent": "",
+						"m_displayText": "",
+						"m_cost": 0,
+						"m_autoVisible": false,
+						"m_completedNarrationID": "",
+						"m_unlockedNarrationID": "",
+						"m_worldMapTutorial": "none",
+						"m_worldMapTutorialVisibleWhen": "unlocked",
+						"m_isTimedEvent": false,
+						"m_isArtFlipped": false,
+						"m_isChallengeType": false,
+						"m_drawLayer": 0,
+						"m_rotationAngle": 0,
+						"m_eventId": 1
+					}
+				],
+				"m_worldName": "ptt",
+				"m_creationTime": 2004150191,
+				"m_resGroupID": 5,
+				"m_boundingRect": {
+					"mX": 10220,
+					"mY": 772,
+					"mWidth": 160,
+					"mHeight": 459
+				},
+				"m_worldId": 6
+			}
+		}
+	]
+}

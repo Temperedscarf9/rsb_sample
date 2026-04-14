@@ -1,0 +1,213 @@
+{
+	"version": 1,
+	"objects": [
+		{
+			"aliases": [
+				"Dialog"
+			],
+			"objclass": "HotUIImageBorderProperties",
+			"objdata": {
+				"Name": "Dialog",
+				"Resources": [
+					"UI_Dialog"
+				],
+				"Width": {
+					"Value": "440.0"
+				},
+				"Height": {
+					"Value": "content_size"
+				},
+				"Anchor": {
+					"AnchorPoint": "center",
+					"Parent": ""
+				},
+				"Padding": {
+					"Left": {
+						"Value": "24.0"
+					},
+					"Top": {
+						"Value": "24.0"
+					},
+					"Right": {
+						"Value": "24.0"
+					},
+					"Bottom": {
+						"Value": "24.0"
+					}
+				},
+				"Children": [
+					"RTID(DialogTitle@CurrentUI)",
+					"RTID(DialogContentsBackground@CurrentUI)",
+					"RTID(DialogButton1@CurrentUI)"
+				],
+				"DrawType": "tiled",
+				"DrawStyle": "normal",
+				"Image": "IMAGE_UI_DIALOG_ASSET_DIALOGTEXTURE",
+				"ImageInsets": {
+					"Left": {
+						"Value": "12.0"
+					},
+					"Top": {
+						"Value": "10.0"
+					},
+					"Right": {
+						"Value": "12.0"
+					},
+					"Bottom": {
+						"Value": "13.0"
+					}
+				},
+				"BorderDrawType": "9slice",
+				"BorderDrawStyle": "normal",
+				"BorderImage": "IMAGE_UI_DIALOG_ASSET_DIALOGBORDER",
+				"BorderInsets": {
+					"Left": {
+						"Value": "0.0"
+					},
+					"Top": {
+						"Value": "0.0"
+					},
+					"Right": {
+						"Value": "0.0"
+					},
+					"Bottom": {
+						"Value": "0.0"
+					}
+				}
+			}
+		},
+		{
+			"aliases": [
+				"DialogTitle"
+			],
+			"objclass": "HotUILabelProperties",
+			"objdata": {
+				"Name": "DialogTitle",
+				"Width": {
+					"Value": "100.0%"
+				},
+				"Height": {
+					"Value": "48.0"
+				},
+				"Anchor": {
+					"AnchorPoint": "top",
+					"Parent": "RTID(Dialog@CurrentUI)"
+				},
+				"Label": "Dialog Title #1!",
+				"HorizontalJustification": "centered",
+				"VerticalJustification": "centered",
+				"Font": "Dialog_Header_Font_36",
+				"Color": "Dialog_Header_Color"
+			}
+		},
+		{
+			"aliases": [
+				"DialogContentsBackground"
+			],
+			"objclass": "HotUIImageProperties",
+			"objdata": {
+				"Name": "DialogContentsBackground",
+				"Resources": [
+					"UI_Dialog"
+				],
+				"Width": {
+					"Value": "100.0%"
+				},
+				"Height": {
+					"Value": "content_size"
+				},
+				"Padding": {
+					"Left": {
+						"Value": "16.0"
+					},
+					"Top": {
+						"Value": "16.0"
+					},
+					"Right": {
+						"Value": "16.0"
+					},
+					"Bottom": {
+						"Value": "16.0"
+					}
+				},
+				"Anchor": {
+					"AnchorPoint": "top",
+					"ParentAnchorPoint": "bottom",
+					"Parent": "RTID(DialogTitle@CurrentUI)"
+				},
+				"Children": [
+					"RTID(DialogContentsLabel@CurrentUI)"
+				],
+				"DrawType": "9slice",
+				"DrawStyle": "normal",
+				"Image": "IMAGE_UI_DIALOG_ASSET_TINT_ROUNDED_BOX_9SLICE"
+			}
+		},
+		{
+			"aliases": [
+				"DialogContentsLabel"
+			],
+			"objclass": "HotUILabelProperties",
+			"objdata": {
+				"Name": "DialogContentsLabel",
+				"Width": {
+					"Value": "100.0%"
+				},
+				"Height": {
+					"Value": "164.0"
+				},
+				"Anchor": {
+					"AnchorPoint": "top",
+					"Parent": "RTID(DialogContentsBackground@CurrentUI)"
+				},
+				"Label": "Notice, the button below here is now 100% of the dialog's width! The dialog is also not as wide.",
+				"HorizontalJustification": "centered",
+				"VerticalJustification": "centered",
+				"Font": "Dialog_Contents_Font_24",
+				"Color": "Dialog_Contents_Color"
+			}
+		},
+		{
+			"aliases": [
+				"DialogButton1"
+			],
+			"objclass": "HotUIButtonProperties",
+			"objdata": {
+				"Name": "DialogButton1",
+				"Resources": [
+					"UI_Dialog"
+				],
+				"Width": {
+					"Value": "100.0%"
+				},
+				"Height": {
+					"Value": "36.0"
+				},
+				"MinWidth": {
+					"Value": "64.0"
+				},
+				"MaxWidth": {
+					"Value": "320.0"
+				},
+				"Anchor": {
+					"AnchorPoint": "top",
+					"ParentAnchorPoint": "bottom",
+					"Parent": "RTID(DialogContentsBackground@CurrentUI)",
+					"OffsetX": {
+						"Value": "0.0"
+					},
+					"OffsetY": {
+						"Value": "20.0"
+					}
+				},
+				"Label": "$BUTTON_1_LABEL",
+				"Font": "Dialog_Button_Label_Font_24",
+				"Color": "Dialog_Button_Label_Color",
+				"ColorTouched": "Dialog_Button_Label_Touched_Color",
+				"ButtonImageType": "3slice",
+				"ButtonImage": "$IMAGE_BUTTON_IMAGE",
+				"TappedEvent": "DialogButton1Tapped"
+			}
+		}
+	]
+}

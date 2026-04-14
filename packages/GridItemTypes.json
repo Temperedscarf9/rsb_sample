@@ -1,0 +1,509 @@
+{
+	"#comment": "Make new grid item types here!",
+	"version": 1,
+	"objects": [
+		{
+			"####### ... ########": 0
+		},
+		{
+			"objclass": "GridItemType",
+			"aliases": [
+				"gravestone_egypt"
+			],
+			"objdata": {
+				"TypeName": "gravestone_egypt",
+				"GridItemClass": "GridItemGravestone",
+				"ResourceGroups": [
+					"Egypt_Gravestone"
+				],
+				"Properties": "RTID(GridItemGravestoneDefault@PropertySheets)"
+			}
+		},
+		{
+			"objclass": "GridItemType",
+			"aliases": [
+				"gravestone_tutorial"
+			],
+			"objdata": {
+				"TypeName": "gravestone_tutorial",
+				"GridItemClass": "GridItemGravestone",
+				"ResourceGroups": [
+					"Tutorial_Gravestone"
+				],
+				"Properties": "RTID(GridItemGravestoneTutorial@PropertySheets)"
+			}
+		},
+		{
+			"objclass": "GridItemType",
+			"aliases": [
+				"gravestone_pirate"
+			],
+			"objdata": {
+				"TypeName": "gravestone_pirate",
+				"GridItemClass": "GridItemGravestone",
+				"ResourceGroups": [
+					"Pirate_Gravestone"
+				],
+				"Properties": "RTID(GridItemGravestonePirate@PropertySheets)"
+			}
+		},
+		{
+			"objclass": "GridItemType",
+			"aliases": [
+				"gravestone_cowboy"
+			],
+			"objdata": {
+				"TypeName": "gravestone_cowboy",
+				"GridItemClass": "GridItemGravestone",
+				"ResourceGroups": [
+					"Cowboy_Gravestone"
+				],
+				"Properties": "RTID(GridItemGravestoneCowboy@PropertySheets)"
+			}
+		},
+		{
+			"objclass": "GridItemType",
+			"aliases": [
+				"gravestone_future"
+			],
+			"objdata": {
+				"TypeName": "gravestone_future",
+				"GridItemClass": "GridItemGravestone",
+				"ResourceGroups": [
+					"Future_Gravestone"
+				],
+				"Properties": "RTID(GridItemGravestoneFuture@PropertySheets)"
+			}
+		},
+		{
+			"objclass": "GridItemType",
+			"aliases": [
+				"gravestone_dark"
+			],
+			"objdata": {
+				"TypeName": "gravestone_dark",
+				"GridItemClass": "GridItemGravestone",
+				"ResourceGroups": [
+					"Tombstone_Dark_Base"
+				],
+				"Properties": "RTID(GridItemGravestoneDarkDefault@PropertySheets)"
+			}
+		},
+		{
+			"objclass": "GridItemType",
+			"aliases": [
+				"gravestoneSunOnDestruction"
+			],
+			"objdata": {
+				"TypeName": "gravestoneSunOnDestruction",
+				"GridItemClass": "GridItemGravestoneSunOnDestruction",
+				"ResourceGroups": [
+					"Tombstone_Dark_Special"
+				],
+				"Properties": "RTID(GridItemGravestoneSunOnDestruction@PropertySheets)"
+			}
+		},
+		{
+			"objclass": "GridItemType",
+			"aliases": [
+				"gravestoneZombieOnDestruction"
+			],
+			"objdata": {
+				"TypeName": "gravestoneZombieOnDestruction",
+				"GridItemClass": "GridItemGravestoneZombieOnDestruction",
+				"ResourceGroups": [
+					"Tombstone_Dark_Special"
+				],
+				"Properties": "RTID(GridItemGravestoneZombieOnDestruction@PropertySheets)"
+			}
+		},
+		{
+			"objclass": "GridItemType",
+			"aliases": [
+				"gravestoneMysteryZombieOnDestruction"
+			],
+			"objdata": {
+				"TypeName": "gravestoneMysteryZombieOnDestruction",
+				"GridItemClass": "GridItemGravestoneZombieOnDestruction",
+				"ResourceGroups": [
+					"Tombstone_Dark_Special"
+				],
+				"Properties": "RTID(GridItemGravestoneMysteryZombieOnDestruction@PropertySheets)"
+			}
+		},
+		{
+			"objclass": "GridItemType",
+			"aliases": [
+				"gravestoneMysterySunOnDestruction"
+			],
+			"objdata": {
+				"TypeName": "gravestoneMysterySunOnDestruction",
+				"GridItemClass": "GridItemGravestoneSunOnDestruction",
+				"ResourceGroups": [
+					"Tombstone_Dark_Special"
+				],
+				"Properties": "RTID(GridItemGravestoneMysterySunOnDestruction@PropertySheets)"
+			}
+		},
+		{
+			"objclass": "GridItemType",
+			"aliases": [
+				"gravestoneZombieTimeSpawner"
+			],
+			"objdata": {
+				"TypeName": "gravestoneZombieTimeSpawner",
+				"GridItemClass": "GridItemGravestoneZombieTimeSpawner",
+				"ResourceGroups": [
+					"Tombstone_Dark_Special"
+				],
+				"Properties": "RTID(GridItemGravestoneZombieTimeSpawner@PropertySheets)"
+			}
+		},
+		{
+			"objclass": "GridItemType",
+			"aliases": [
+				"gravestoneZombieTimeSpawner_cone"
+			],
+			"objdata": {
+				"TypeName": "gravestoneZombieTimeSpawner_cone",
+				"GridItemClass": "GridItemGravestoneZombieTimeSpawner",
+				"ResourceGroups": [
+					"Tombstone_Dark_Special"
+				],
+				"Properties": "RTID(GridItemGravestoneZombieTimeSpawner_Cone@PropertySheets)"
+			}
+		},
+		{
+			"objclass": "GridItemType",
+			"aliases": [
+				"gravestoneZombieTimeSpawner_bucket"
+			],
+			"objdata": {
+				"TypeName": "gravestoneZombieTimeSpawner_bucket",
+				"GridItemClass": "GridItemGravestoneZombieTimeSpawner",
+				"ResourceGroups": [
+					"Tombstone_Dark_Special"
+				],
+				"Properties": "RTID(GridItemGravestoneZombieTimeSpawner_Bucket@PropertySheets)"
+			}
+		},
+		{
+			"objclass": "GridItemType",
+			"aliases": [
+				"gravestoneZombieTimeSpawner_wide"
+			],
+			"objdata": {
+				"TypeName": "gravestoneZombieTimeSpawner_wide",
+				"GridItemClass": "GridItemGravestoneZombieTimeSpawner",
+				"ResourceGroups": [
+					"Tombstone_Dark_Special"
+				],
+				"Properties": "RTID(GridItemGravestoneZombieTimeSpawner_Wide@PropertySheets)"
+			}
+		},
+		{
+			"objclass": "GridItemType",
+			"aliases": [
+				"gravestoneZombieTimeSpawner_wideCone"
+			],
+			"objdata": {
+				"TypeName": "gravestoneZombieTimeSpawner_wideCone",
+				"GridItemClass": "GridItemGravestoneZombieTimeSpawner",
+				"ResourceGroups": [
+					"Tombstone_Dark_Special"
+				],
+				"Properties": "RTID(GridItemGravestoneZombieTimeSpawner_WideCone@PropertySheets)"
+			}
+		},
+		{
+			"objclass": "GridItemType",
+			"aliases": [
+				"gravestoneZombieTimeSpawner_wideBucket"
+			],
+			"objdata": {
+				"TypeName": "gravestoneZombieTimeSpawner_wideBucket",
+				"GridItemClass": "GridItemGravestoneZombieTimeSpawner",
+				"ResourceGroups": [
+					"Tombstone_Dark_Special"
+				],
+				"Properties": "RTID(GridItemGravestoneZombieTimeSpawner_WideBucket@PropertySheets)"
+			}
+		},
+		{
+			"objclass": "GridItemType",
+			"aliases": [
+				"gravestoneZombieTimeSpawner_wideImp"
+			],
+			"objdata": {
+				"TypeName": "gravestoneZombieTimeSpawner_wideImp",
+				"GridItemClass": "GridItemGravestoneZombieTimeSpawner",
+				"ResourceGroups": [
+					"Tombstone_Dark_Special"
+				],
+				"Properties": "RTID(GridItemGravestoneZombieTimeSpawner_WideImp@PropertySheets)"
+			}
+		},
+		{
+			"objclass": "GridItemType",
+			"aliases": [
+				"gravestoneZombieTimeSpawner_wideImpCone"
+			],
+			"objdata": {
+				"TypeName": "gravestoneZombieTimeSpawner_wideImpCone",
+				"GridItemClass": "GridItemGravestoneZombieTimeSpawner",
+				"ResourceGroups": [
+					"Tombstone_Dark_Special"
+				],
+				"Properties": "RTID(GridItemGravestoneZombieTimeSpawner_WideImpCone@PropertySheets)"
+			}
+		},
+		{
+			"objclass": "GridItemType",
+			"aliases": [
+				"gravestoneZombieTimeSpawner_wideImpBucket"
+			],
+			"objdata": {
+				"TypeName": "gravestoneZombieTimeSpawner_wideImpBucket",
+				"GridItemClass": "GridItemGravestoneZombieTimeSpawner",
+				"ResourceGroups": [
+					"Tombstone_Dark_Special"
+				],
+				"Properties": "RTID(GridItemGravestoneZombieTimeSpawner_WideImpBucket@PropertySheets)"
+			}
+		},
+		{
+			"objclass": "GridItemType",
+			"aliases": [
+				"gravestoneZombieTimeSpawner_wideImpCrown"
+			],
+			"objdata": {
+				"TypeName": "gravestoneZombieTimeSpawner_wideImpCrown",
+				"GridItemClass": "GridItemGravestoneZombieTimeSpawner",
+				"ResourceGroups": [
+					"Tombstone_Dark_Special"
+				],
+				"Properties": "RTID(GridItemGravestoneZombieTimeSpawner_WideImpCrown@PropertySheets)"
+			}
+		},
+		{
+			"objclass": "GridItemType",
+			"aliases": [
+				"gravestoneShortcut"
+			],
+			"objdata": {
+				"TypeName": "gravestoneShortcut",
+				"GridItemClass": "GridItemGravestoneShortcut",
+				"ResourceGroups": [
+					"Tombstone_Dark_Special"
+				],
+				"Properties": "RTID(GridItemGravestoneShortcut@PropertySheets)"
+			}
+		},
+		{
+			"objclass": "GridItemType",
+			"aliases": [
+				"gravestonePeashooterOnDestruction"
+			],
+			"objdata": {
+				"TypeName": "gravestonePeashooterOnDestruction",
+				"GridItemClass": "GridItemGravestonePlantOnDestruction",
+				"ResourceGroups": [
+					"Tombstone_Dark_Special"
+				],
+				"Properties": "RTID(GridItemGravestonePeashooterOnDestruction@PropertySheets)"
+			}
+		},
+		{
+			"objclass": "GridItemType",
+			"aliases": [
+				"gravestonePlantfoodOnDestruction"
+			],
+			"objdata": {
+				"TypeName": "gravestonePlantfoodOnDestruction",
+				"GridItemClass": "GridItemGravestonePlantfoodOnDestruction",
+				"ResourceGroups": [
+					"Tombstone_Dark_Special"
+				],
+				"Properties": "RTID(GridItemGravestonePlantfoodOnDestruction@PropertySheets)"
+			}
+		},
+		{
+			"objclass": "GridItemType",
+			"aliases": [
+				"barricade_up"
+			],
+			"objdata": {
+				"TypeName": "barricade_up",
+				"GridItemClass": "GridItemBarricade",
+				"ResourceGroups": [
+					"Barricades"
+				],
+				"Properties": "RTID(BarricadeUp@PropertySheets)"
+			}
+		},
+		{
+			"objclass": "GridItemType",
+			"aliases": [
+				"barricade_down"
+			],
+			"objdata": {
+				"TypeName": "barricade_down",
+				"GridItemClass": "GridItemBarricade",
+				"ResourceGroups": [
+					"Barricades"
+				],
+				"Properties": "RTID(BarricadeDown@PropertySheets)"
+			}
+		},
+		{
+			"objclass": "GridItemType",
+			"aliases": [
+				"barricade_up_noncolliding"
+			],
+			"objdata": {
+				"TypeName": "barricade_up_noncolliding",
+				"GridItemClass": "GridItemBarricade",
+				"ResourceGroups": [
+					"Barricades"
+				],
+				"Properties": "RTID(BarricadeUpNonColliding@PropertySheets)"
+			}
+		},
+		{
+			"objclass": "GridItemType",
+			"aliases": [
+				"barricade_down_noncolliding"
+			],
+			"objdata": {
+				"TypeName": "barricade_down_noncolliding",
+				"GridItemClass": "GridItemBarricade",
+				"ResourceGroups": [
+					"Barricades"
+				],
+				"Properties": "RTID(BarricadeDownNonColliding@PropertySheets)"
+			}
+		},
+		{
+			"objclass": "GridItemType",
+			"aliases": [
+				"railcart_tutorial"
+			],
+			"objdata": {
+				"TypeName": "railcart_tutorial",
+				"GridItemClass": "GridItemRailcart",
+				"ResourceGroups": [
+					"Railcart_Tutorial_Group"
+				],
+				"Properties": "RTID(GridItemRailcartTutorial@PropertySheets)"
+			}
+		},
+		{
+			"objclass": "GridItemType",
+			"aliases": [
+				"railcart_egypt"
+			],
+			"objdata": {
+				"TypeName": "railcart_egypt",
+				"GridItemClass": "GridItemRailcart",
+				"ResourceGroups": [
+					"Railcart_Egypt_Group",
+					"CowboyRailcartAudio"
+				],
+				"Properties": "RTID(GridItemRailcartEgyptDefault@PropertySheets)"
+			}
+		},
+		{
+			"objclass": "GridItemType",
+			"aliases": [
+				"railcart_pirate"
+			],
+			"objdata": {
+				"TypeName": "railcart_pirate",
+				"GridItemClass": "GridItemRailcart",
+				"ResourceGroups": [
+					"Railcart_Pirate_Group",
+					"CowboyRailcartAudio"
+				],
+				"Properties": "RTID(GridItemRailcartPirateDefault@PropertySheets)"
+			}
+		},
+		{
+			"objclass": "GridItemType",
+			"aliases": [
+				"railcart_cowboy"
+			],
+			"objdata": {
+				"TypeName": "railcart_cowboy",
+				"GridItemClass": "GridItemRailcart",
+				"ResourceGroups": [
+					"Railcart_Cowboy_Group",
+					"CowboyRailcartAudio"
+				],
+				"Properties": "RTID(GridItemRailcartCowboyDefault@PropertySheets)"
+			}
+		},
+		{
+			"objclass": "GridItemType",
+			"aliases": [
+				"railcart_future"
+			],
+			"objdata": {
+				"TypeName": "railcart_future",
+				"GridItemClass": "GridItemRailcart",
+				"ResourceGroups": [
+					"Railcart_Future_Group",
+					"CowboyRailcartAudio"
+				],
+				"Properties": "RTID(GridItemRailcartFutureDefault@PropertySheets)"
+			}
+		},
+		{
+			"objclass": "GridItemType",
+			"objdata": {
+				"TypeName": "plank",
+				"GridItemClass": "GridItemPlank",
+				"Properties": "RTID(GridItemDefault@PropertySheets)"
+			}
+		},
+		{
+			"objclass": "GridItemType",
+			"objdata": {
+				"TypeName": "futureshift",
+				"GridItemClass": "GridItemFutureShift",
+				"Properties": "RTID(GridItemDefault@PropertySheets)"
+			}
+		},
+		{
+			"objclass": "GridItemType",
+			"objdata": {
+				"TypeName": "futureclone",
+				"GridItemClass": "GridItemFutureClone",
+				"Properties": "RTID(GridItemDefault@PropertySheets)"
+			}
+		},
+		{
+			"objclass": "GridItemType",
+			"objdata": {
+				"TypeName": "holoshield",
+				"GridItemClass": "GridItemInfinutShieldSegment",
+				"Properties": "RTID(HoloShieldDefault@PropertySheets)"
+			}
+		},
+		{
+			"objclass": "GridItemType",
+			"objdata": {
+				"TypeName": "protectorshield",
+				"GridItemClass": "GridItemProtectorShield",
+				"Properties": "RTID(ProtectorShieldDefault@PropertySheets)"
+			}
+		},
+		{
+			"objclass": "GridItemType",
+			"objdata": {
+				"TypeName": "protectorshieldsegment",
+				"GridItemClass": "GridItemProtectorShieldSegment",
+				"Properties": "RTID(GridItemDefault@PropertySheets)"
+			}
+		}
+	]
+}
